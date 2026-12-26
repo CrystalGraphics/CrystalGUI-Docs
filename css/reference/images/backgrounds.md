@@ -534,7 +534,7 @@ The same cards as above, in teal, with the map repeating. `border-box` paints un
 | `border-box` | cut off at the border's outer edge | `background-clip: border-box` |
 | `padding-box` | cut off at the border's inner edge | `background-clip: padding-box` |
 | `content-box` | cut off at the padding's inner edge | `background-clip: content-box` |
-| `text` | on a text element, shows the background through its letters and nowhere else | `background-clip: text` |
+| `text` | shows the background through the letters of the element's text, and nowhere else | `background-clip: text` |
 
 **How it combines:** it cuts off the colour as well as the pictures. A solid border hides what's under it either way.
 
@@ -550,7 +550,9 @@ Here the letters show a gradient, a picture and stripes:
 }
 ```
 
-- **Put it on the element that has the text,** a `UIText` in Java. On a container, the background is drawn as usual.
+- **On a container, one gradient or picture stretches across the container,** and the text of every element inside it
+  shows its own slice. To stretch it across just the words, put it on the `UIText`. A `material()` fills each piece of
+  text on its own.
 - **A gradient with positions in pixels can't fill letters.** Use percentages.
 - [fill-image](../text/effects.md#fill-image) fills letters too, and keeps the element's background.
 
