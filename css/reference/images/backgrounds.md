@@ -545,8 +545,9 @@ Here the letters show a gradient, a picture and stripes:
 }
 ```
 
-- **On a container, the text of every element inside it shows the background.** Each piece of text gets the whole
-  gradient or picture to itself. To stretch one across a single line of words, put it on the `UIText`.
+- **On a container, one gradient or picture stretches across the container,** and the text of every element inside it
+  shows its own slice. To stretch it across just the words, put it on the `UIText`. A `material()` fills each piece of
+  text on its own.
 - **A gradient with positions in pixels can't fill letters.** Use percentages.
 - [fill-image](../text/effects.md#fill-image) fills letters too, and keeps the element's background.
 
