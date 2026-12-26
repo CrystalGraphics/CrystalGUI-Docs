@@ -44,10 +44,19 @@ And without `-start` or `-end`, a name means both sides: `block` is the top and 
 the right. `padding-inline: 16px` puts `16px` on the left and `16px` on the right. With two values, the start comes first,
 so `padding-inline: 16px 4px` is `16px` on the left and `4px` on the right.
 
-**Why have two names?** A website in Arabic runs from right to left, so the start of a line is on the right, and one
-stylesheet written with logical names works for both languages. **CrystalGUI always lays out from left to right and top to
-bottom, so here the two names never differ.** Use whichever you find easier to read. You'll mostly meet logical names in
-CSS copied from the web.
+**Why have two names?** Arabic runs from right to left, so the start of a line is on the right, and one stylesheet written
+with logical names works for both languages. **They only differ in text that doesn't run across from left to right:**
+
+| In an element with | inline-start | inline-end | block-start | block-end |
+|---|---|---|---|---|
+| neither of these | left | right | top | bottom |
+| [direction](#direction): `rtl` | right | left | top | bottom |
+| [writing-mode](text/vertical-text.md#writing-mode): `vertical-rl` or `sideways-rl` | top | bottom | right | left |
+| [writing-mode](text/vertical-text.md#writing-mode): `vertical-lr` | top | bottom | left | right |
+| [writing-mode](text/vertical-text.md#writing-mode): `sideways-lr` | bottom | top | left | right |
+
+**The rest of this page is about ordinary text,** the first row. There, use whichever name you find easier to read. You'll
+mostly meet logical names in CSS copied from the web.
 
 ---
 

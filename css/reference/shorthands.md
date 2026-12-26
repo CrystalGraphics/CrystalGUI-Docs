@@ -87,8 +87,9 @@ For an element with [position](layout/positioning/position.md#position): `absolu
 
 ### Names for one side
 
-CSS also has names that say *inline* (across the line you read) and *block* (down the page). CrystalGUI lays text out
-left to right and top to bottom, so each is another name for one side. They're handy in CSS copied from a website:
+CSS also has names that say *inline* (along the line you read) and *block* (the way lines stack up). In text that runs
+across from left to right, each is another name for one side. [Logical properties](logical-properties.md) has the
+others. They're handy in CSS copied from a website:
 
 | Name | Is the same as |
 |---|---|

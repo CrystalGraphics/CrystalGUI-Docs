@@ -384,8 +384,7 @@ with one edge of the anchor, which is what a menu under a button wants:
 
 ### The other words for the same places
 
-CSS from the web often names the sides differently. CrystalGUI always lays out from left to right and top to bottom, so
-each of these is one of the words above. [Logical properties](../../logical-properties.md) explains *block* and *inline*.
+CSS from the web often names the sides differently. Each of these is one of the words above. [Logical properties](../../logical-properties.md) explains *block* and *inline*.
 
 | Value | Is the same as |
 |---|---|

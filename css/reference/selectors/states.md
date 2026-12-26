@@ -218,8 +218,8 @@ can't reach the window that the app is in.
 | State | An element has it while | Set by | Try |
 |---|---|---|---|
 | `:lang(ja)` | its language is Japanese. `:lang()` takes any language tag, or several with commas, and `en` also matches `en-GB` | `set(Attribute.LANG, "ja")` on the element, or on anything it's inside. The nearest one counts | `text:lang(ja) { font-size: 24px; }` |
-| `:dir(ltr)` | always, because CrystalGUI lays every element out from left to right | nothing | `text:dir(ltr) { text-align: left; }` |
-| `:dir(rtl)` | never, for the same reason. The rule is read and not used | nothing | `text:dir(rtl) { text-align: right; }` |
+| `:dir(ltr)` | always. [direction](../logical-properties.md#direction) doesn't change that, on the web either | nothing | `text:dir(ltr) { text-align: left; }` |
+| `:dir(rtl)` | never. The rule is read and not used | nothing | `text:dir(rtl) { text-align: right; }` |
 
 ---
 

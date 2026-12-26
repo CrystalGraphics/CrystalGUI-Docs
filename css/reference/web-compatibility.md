@@ -88,16 +88,14 @@ changes. You can delete the line or leave it.
 | <a id="shape-margin"></a>`shape-margin` | text wraps round the rectangle of a floated element, never round a shape |
 | <a id="shape-outside"></a>`shape-outside` | text wraps round the rectangle of a floated element, never round a shape |
 | <a id="speak"></a>`speak` | CrystalGUI has no screen reader that speaks the UI |
-| <a id="text-combine-upright"></a>`text-combine-upright` | CrystalGUI only lays text out in lines from left to right |
+| <a id="text-combine-upright"></a>`text-combine-upright` | it fits a short number into one character of a [vertical line](text/vertical-text.md). Here, the number takes its own room |
 | <a id="text-decoration-skip-spaces"></a>`text-decoration-skip-spaces` | it keeps an underline off the spaces at the ends of a line |
 | <a id="text-fit"></a>`text-fit` | CrystalGUI doesn't resize text to fit its element. Set [font-size](text/fonts.md#font-size) |
-| <a id="text-orientation"></a>`text-orientation` | CrystalGUI only lays text out in lines from left to right |
 | <a id="text-rendering"></a>`text-rendering` | [text-raster](text/fonts.md#text-raster) is the setting for how letters are drawn here |
 | <a id="text-size-adjust"></a>`text-size-adjust` | it stops a phone's browser from enlarging text. Minecraft's GUI scale sets the size here |
 | <a id="touch-action"></a>`touch-action` | it chooses what a finger does on a touch screen |
 | <a id="widows"></a>`widows` | CrystalGUI doesn't split anything into printed pages |
 | <a id="window-drag"></a>`window-drag` | CrystalGUI's windows have their own title bars |
-| <a id="writing-mode"></a>`writing-mode` | CrystalGUI only lays text out in lines from left to right |
 
 ---
 
@@ -218,10 +216,10 @@ it. When you write CSS of your own, use the name on the right.
 | `-epub-text-emphasis` | [text-emphasis](text/chinese-and-japanese.md#text-emphasis) |
 | `-epub-text-emphasis-color` | [text-emphasis-color](text/chinese-and-japanese.md#text-emphasis-color) |
 | `-epub-text-emphasis-style` | [text-emphasis-style](text/chinese-and-japanese.md#text-emphasis-style) |
-| `-epub-text-orientation` | [text-orientation](#properties-that-are-accepted-and-do-nothing) |
+| `-epub-text-orientation` | [text-orientation](text/vertical-text.md#text-orientation) |
 | `-epub-text-transform` | [text-transform](text/fonts.md#text-transform) |
 | `-epub-word-break` | [word-break](text/lines-and-wrapping.md#word-break) |
-| `-epub-writing-mode` | [writing-mode](#properties-that-are-accepted-and-do-nothing) |
+| `-epub-writing-mode` | [writing-mode](text/vertical-text.md#writing-mode) |
 | `-webkit-align-content` | [align-content](layout/basics/flexbox.md#align-content) |
 | `-webkit-align-items` | [align-items](layout/basics/flexbox.md#align-items) |
 | `-webkit-align-self` | [align-self](layout/basics/flexbox.md#align-self) |
@@ -341,7 +339,7 @@ it. When you write CSS of your own, use the name on the right.
 | `-webkit-text-emphasis-position` | [text-emphasis-position](text/chinese-and-japanese.md#text-emphasis-position) |
 | `-webkit-text-emphasis-style` | [text-emphasis-style](text/chinese-and-japanese.md#text-emphasis-style) |
 | `-webkit-text-fill-color` | [fill-color](text/effects.md#fill-color) |
-| `-webkit-text-orientation` | [text-orientation](#properties-that-are-accepted-and-do-nothing) |
+| `-webkit-text-orientation` | [text-orientation](text/vertical-text.md#text-orientation) |
 | `-webkit-text-size-adjust` | [text-size-adjust](#properties-that-are-accepted-and-do-nothing) |
 | `-webkit-text-stroke` | [stroke](text/effects.md#stroke) |
 | `-webkit-text-stroke-color` | [stroke-color](text/effects.md#stroke-color) |
@@ -358,7 +356,7 @@ it. When you write CSS of your own, use the name on the right.
 | `-webkit-transition-property` | [transition-property](motion/transitions.md) |
 | `-webkit-transition-timing-function` | [transition-timing-function](motion/transitions.md) |
 | `-webkit-user-select` | [user-select](text/text-boxes.md#user-select) |
-| `-webkit-writing-mode` | [writing-mode](#properties-that-are-accepted-and-do-nothing) |
+| `-webkit-writing-mode` | [writing-mode](text/vertical-text.md#writing-mode) |
 | `clip` | [clip-path](images/masks-and-clipping.md#clip-path) |
 | `font-stretch` | [font-width](text/font-variants.md#font-width) |
 | `grid-column-gap` | [column-gap](layout/basics/flexbox.md#gap) |

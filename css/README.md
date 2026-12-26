@@ -373,7 +373,7 @@ They can also be neon, ice, or look as if they're cut from gold:
 <p><a href="reference/text/gradients.md"><img src="../images/css/reference/text/gradients/overview.avif" alt="The word Wolf in gold, neon pink, ice blue and the stripes of a retro sunset" width="46.8%"></a>
 <a href="reference/text/effects-2.md"><img src="../images/css/reference/text/effects-2/overview.avif" alt="The word Wolf six times: carved gold, soft ruby, blue with a gold rim, cut emerald, raised white and glowing blue" width="51.0%"></a></p>
 
-**All the pages about text:** [fonts](reference/text/fonts.md) · [font variants](reference/text/font-variants.md) · [lines and wrapping](reference/text/lines-and-wrapping.md) · [effects](reference/text/effects.md) · [effects, part 2](reference/text/effects-2.md) · [gradients](reference/text/gradients.md) · [emoji](reference/text/emoji.md) · [text boxes](reference/text/text-boxes.md) · [line boxes](reference/text/line-boxes.md) · [Chinese and Japanese](reference/text/chinese-and-japanese.md)
+**All the pages about text:** [fonts](reference/text/fonts.md) · [font variants](reference/text/font-variants.md) · [lines and wrapping](reference/text/lines-and-wrapping.md) · [effects](reference/text/effects.md) · [effects, part 2](reference/text/effects-2.md) · [gradients](reference/text/gradients.md) · [emoji](reference/text/emoji.md) · [text boxes](reference/text/text-boxes.md) · [line boxes](reference/text/line-boxes.md) · [Chinese and Japanese](reference/text/chinese-and-japanese.md) · [vertical text](reference/text/vertical-text.md)
 
 ### Pictures and backgrounds
 
