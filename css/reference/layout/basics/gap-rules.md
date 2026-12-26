@@ -226,7 +226,8 @@ It takes what a [border](../../borders/borders-and-corners.md#border) takes, in 
 - **It needs something to draw between.** A grid gets rules in its gaps, and a flexbox between the elements in a line and
   between its lines when it [wraps](flexbox.md#flex-wrap). [Columns](../flow/columns.md) get column rules and no row rules.
 
-**Default:** `medium none currentcolor`, so no rules · **Inherited:** no · **Animates:** no
+**Default:** `medium none currentcolor`, so no rules · **Inherited:** no · **Animates:** yes, its widths and
+colours. A new style changes all at once
 
 ---
 
@@ -273,7 +274,8 @@ Leaving out the background and the captions:
 
 **How it combines:** a width only shows with a [rule-style](#rule-style) other than `none`. [rule](#rule) sets it too, so write it after `rule` to change only the width.
 
-**Default:** `medium`, which is `3px` · **Inherited:** no · **Animates:** no
+**Default:** `medium`, which is `3px` · **Inherited:** no · **Animates:** yes, if both widths use the same unit. In a list,
+each gap's width changes to its new one
 
 ---
 
@@ -379,7 +381,8 @@ Leaving out the background and the captions:
 **How it combines:** `currentcolor` is the container's own [color](../../text/effects.md#color), so the rules in a panel with gold text
 are gold. [rule](#rule) sets it too, so write it after `rule` to change only the colour.
 
-**Default:** `currentcolor` · **Inherited:** no · **Animates:** no
+**Default:** `currentcolor` · **Inherited:** no · **Animates:** yes. In a list, each gap's colour changes to its new
+one
 
 ---
 
@@ -569,7 +572,7 @@ one value and moves that one end.
 **How it combines:** which ends a rule has comes from [rule-break](#rule-break). A positive length pulls an end in even if that leaves
 no rule at all.
 
-**Default:** `0` · **Inherited:** no · **Animates:** no
+**Default:** `0` · **Inherited:** no · **Animates:** yes, if both lengths use the same unit, or one is `0`
 
 ---
 
