@@ -482,7 +482,7 @@ Here, only the small word changes. The blue line is the text's `y`:
 |---|---|---|
 | `baseline` | follows [dominant-baseline](#dominant-baseline) | `alignment-baseline: baseline` |
 | `middle`, `central`, `mathematical`, `text-top`, `text-bottom` or `alphabetic` | puts that height of its letters on the line, as in the table above | `alignment-baseline: middle` |
-| `ideographic`, `top`, `center` or `bottom` | the same as `baseline` at the moment | `alignment-baseline: top` |
+| `ideographic` | the same as `baseline` at the moment | `alignment-baseline: ideographic` |
 
 **How it combines:** if you want the word higher or lower than its line, rather than lined up with it, use
 [baseline-shift](#baseline-shift).
