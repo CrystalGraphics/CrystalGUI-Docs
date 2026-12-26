@@ -14,7 +14,16 @@ A **HUD** is everything a game shows you on top of its world: your health, the m
 
 Now you hit a giant. His health goes from `100` to `90`, and you feel nothing. The game *knows* that it was a great hit. It just hasn't told you. You'll make the five things that do.
 
-**Ours is based on the HUD of *Genshin Impact*,** where nearly everything is white and lies straight on the world, and only what's *ready* gets a colour. The bay, the spirits and all the pictures are our own. You come to the shore of a frozen bay, and it isn't empty:
+**Ours is based on the HUD of *Genshin Impact*,** where nearly everything is white and lies straight on the world, and only what's *ready* gets a colour. The bay, the spirits and all the pictures are our own.
+
+> [!IMPORTANT]
+> **DISCLAIMER**
+>
+> **This guide is for learning, and isn't connected to *Genshin Impact* or HoYoverse, who make it.** Nothing in it comes from the game's files: we drew the pictures ourselves, and the font is a free one. It's here to teach the conceptual ideas behind the visuals of today's biggest games, and its HUD isn't meant to be shipped in a mod. Take the ideas, and give yours a look of its own.
+>
+> **It isn't how the game does it, either.** We watched its fights, and worked out our own way to get close to that look in CrystalGUI, with help from AI models.
+
+You come to the shore of a frozen bay, and it isn't empty:
 
 <p><img src="../../../images/css/animations/guides/09-game-hud/film.avif" alt="A clip of a boss fight on a frozen bay at sunset, with a round map, a quest, a team of four and round skill buttons over the world. A horned giant of ice rises out of the water, and his name and red bar open from the middle. Slashes land and numbers jump up, a skill counts down, and a round button fills with energy like water. A wolf takes over from a fox, her button catches fire, and she fills the screen. Lightning strikes for 68,213, the giant's bar breaks into pieces, and the words The Bay Is Calm appear as the sunset comes back. His loot lands under pillars of coloured light, and flies into the bag one piece at a time" width="1000"></p>
 

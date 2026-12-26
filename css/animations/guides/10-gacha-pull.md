@@ -14,7 +14,16 @@ You press a button, a light falls out of the sky, and you hold your breath. Is i
 
 Without its animation, it's a line of text. *You got: 1 sword*, and they press *OK*. What a waste! You'll make the five things that turn that line into a moment nobody forgets.
 
-**Ours is based on the wish screen of *Genshin Impact*,** where a comet falls and its colour tells you how lucky you've been. The world, the spirits and all the pictures are our own. In this game, you call into the sky, and something answers. So here, a pull is a *call*:
+**Ours is based on the wish screen of *Genshin Impact*,** where a comet falls and its colour tells you how lucky you've been. The world, the spirits and all the pictures are our own.
+
+> [!IMPORTANT]
+> **DISCLAIMER**
+>
+> **This guide is for learning, and isn't connected to *Genshin Impact* or HoYoverse, who make it.** Nothing in it comes from the game's files: we drew the pictures ourselves, and the font is a free one. It's here to teach the conceptual ideas behind the visuals of today's biggest games, and its calls aren't meant to be shipped in a mod. Take the ideas, and give yours a look of its own.
+>
+> **It isn't how the game does it, either.** We watched its wishes, and worked out our own way to get close to that look in CrystalGUI, with help from AI models.
+
+In this game, you call into the sky, and something answers. So here, a pull is a *call*:
 
 <p><img src="../../../images/css/animations/guides/10-gacha-pull/film.avif" alt="A clip of ten calls. A banner shows Hrímgarð, a horned spirit of ice, above the clouds. Call ×10 is pressed, and a comet falls: blue, then gold, with a rainbow round it. It breaks into ten lights that dive past, and everything goes white. A sword and a spear come, then the wolf Úlfa, out of a black shadow. Skip is pressed, and a huge shadow stands in golden light. It turns into Hrímgarð, and five stars slam in. At the end, ten tall cards glide in one after another, and light flames up from their ends" width="1000"></p>
 
