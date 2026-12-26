@@ -406,9 +406,10 @@ purple and pink:
 
 <p><img src="../../../images/css/reference/borders/outline-images/change.avif" alt="A clip of the pointer moving onto two cards with gold to orange-red outlines, then away. The first turns blue to green. The second turns purple and pink. Both turn back when the pointer leaves" width="500"></p>
 
-A picture fades into whatever replaces it. Going to `none`, it fades into the ordinary outline:
+A picture fades into an image that replaces it. Going to or from `none`, it switches to the ordinary outline straight
+away, with no fade:
 
-<p><img src="../../../images/css/reference/borders/outline-images/fade.avif" alt="A clip of the pointer moving onto two cards with the jewel frame, then away. The first frame fades into a gold to orange-red outline. The second fades into a plain brown outline. Both fade back when the pointer leaves" width="500"></p>
+<p><img src="../../../images/css/reference/borders/outline-images/fade.avif" alt="A clip of the pointer moving onto two cards with the jewel frame, then away. The first frame fades into a gold to orange-red outline. The second switches to a plain brown outline at once. Both go back when the pointer leaves" width="500"></p>
 
 A [transition](../motion/transitions.md#transition) can also draw the change with a material of your own, such as
 `mymod:wipe`, which sweeps the new image across:

@@ -306,13 +306,15 @@ How the images change depends on what they are:
 |---|---|---|
 | a gradient | another gradient with the same direction and number of colours | the colours and their positions change gradually. For radial gradients, the shape, size and position have to match instead of the direction |
 | a hex colour or `rgb()` | another hex colour or `rgb()` | it changes gradually |
-| any other image, or `none` | a different image, or `none` | the first fades out while the second fades in |
+| any other image | a different image | the first fades out while the second fades in |
+| `none` | an image | the image appears straight away, with no fade |
+| an image | `none` | the image disappears straight away, with no fade |
 
 In this clip, each card starts with the same gradient, and the label is the CSS for while the mouse is over the card. In
 the first, the colours change. In the second, the gradient fades out while the treasure map from [image()](image-values.md#image)
-fades in. In the third, the gradient fades out:
+fades in. In the third, the gradient disappears straight away, because there's nothing for it to fade into:
 
-<p><img src="../../../images/css/reference/images/backgrounds/background-image-change.avif" alt="A clip of the mouse moving onto three cards with a gold and orange-red gradient, then away. The first card's colours gradually change to dark blue and blue-green. The second fades into a picture of a treasure map. The third fades out completely. They all go back when the mouse leaves" width="724"></p>
+<p><img src="../../../images/css/reference/images/backgrounds/background-image-change.avif" alt="A clip of the mouse moving onto three cards with a gold and orange-red gradient, then away. The first card's colours gradually change to dark blue and blue-green. The second fades into a picture of a treasure map. The third loses its gradient at once. They all go back when the mouse leaves" width="724"></p>
 
 <details>
 <summary>The rest of the CSS in this clip</summary>
@@ -330,6 +332,9 @@ All three cards have this CSS:
 ```
 
 </details>
+
+**To fade a picture in from nothing,** put it on an element of its own, and change that element's
+[opacity](filters.md#opacity) from `0` to `1`.
 
 **Used in:** [Add backgrounds and gradients](../../styling/backgrounds-and-gradients.md), [Use images and Minecraft's
 sprites](../../styling/images-and-sprites.md) and [Add icons](../../styling/icons.md)

@@ -362,10 +362,10 @@ the image that's already there, so the border looks like one unbroken picture:
 
 <p><img src="../../../images/css/reference/borders/border-images/border-image-change.avif" alt="A clip of the pointer moving onto two cards with gold to orange-red borders, then away. The first border gradually turns blue to green. The second gradually turns purple at the bottom and pink at the top. Both turn back when the pointer leaves" width="480"></p>
 
-A picture fades into whatever replaces it, with its pieces staying their own size. Going to or from `none`, it fades
-into the ordinary border:
+A picture fades into an image that replaces it, with its pieces staying their own size. Going to or from `none`, it
+switches to the ordinary border straight away, with no fade:
 
-<p><img src="../../../images/css/reference/borders/border-images/border-image-fade.avif" alt="A clip of the pointer moving onto two cards with the jewel frame, then away. The first frame fades into a gold to orange-red border. The second fades into a plain brown border. Both fade back when the pointer leaves" width="480"></p>
+<p><img src="../../../images/css/reference/borders/border-images/border-image-fade.avif" alt="A clip of the pointer moving onto two cards with the jewel frame, then away. The first frame fades into a gold to orange-red border. The second switches to a plain brown border at once. Both go back when the pointer leaves" width="480"></p>
 
 <details>
 <summary>The rest of the CSS in these clips</summary>
