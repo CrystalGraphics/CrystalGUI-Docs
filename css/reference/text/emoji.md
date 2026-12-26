@@ -468,6 +468,7 @@ A theme like these changes many colour numbers, so [a script writes the rule for
 | `light` | the font's palette for light backgrounds | `font-palette: light` |
 | `dark` | the font's palette for dark backgrounds | `font-palette: dark` |
 | a name that starts with `--` | the palette you made with [@font-palette-values](#font-palette-values) | `font-palette: --frost` |
+| `palette-mix()` | two palettes mixed, colour by colour, in the colour space after `in`. A percentage says how much of one there is, and without one it's half of each | `font-palette: palette-mix(in oklab, normal, --frost 30%)` |
 
 **`light` and `dark` change nothing in Twemoji,** which has only one palette. They're for fonts that come with more.
 

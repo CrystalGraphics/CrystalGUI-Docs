@@ -638,6 +638,8 @@ Says whether the small text goes over its word or under it.
 | `under` | below the word | `ruby-position: under` |
 | `inter-character` | at the moment, the same as `over` | `ruby-position: inter-character` |
 
+**How it combines:** set it on the `ruby` element, or on one `ruby-text` in it to move only that one.
+
 **Default:** `over` · **Inherited:** yes · **Animates:** no
 
 **Used in:** no guides at the moment
@@ -663,6 +665,9 @@ The word and its small text are rarely the same width. This says where the narro
 | `center` | keeps the characters together, in the middle | `ruby-align: center` |
 | `start` | keeps them together, at the start | `ruby-align: start` |
 
+**How it combines:** it moves whichever is narrower, the word or its small text. If they're the same width, it changes
+nothing.
+
 **Default:** `space-around` · **Inherited:** yes · **Animates:** no
 
 **Used in:** no guides at the moment
@@ -687,8 +692,8 @@ word, by reaching over it.
 | `auto` | reaches over the text on each side, by at most half the small text's own size | `ruby-overhang: auto` |
 | `spaces` or `none` | never reaches over the text beside it | `ruby-overhang: none` |
 
-It only reaches over text that's no bigger than the word, and never past the start or end of a line. With
-`ruby-align: space-between` it doesn't reach at all.
+**How it combines:** it only reaches over text that's no bigger than the word, and never past the start or end of a line.
+With a [ruby-align](#ruby-align) of `space-between`, it doesn't reach at all.
 
 **Default:** `auto` · **Inherited:** yes · **Animates:** no
 

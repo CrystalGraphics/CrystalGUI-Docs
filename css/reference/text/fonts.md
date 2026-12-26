@@ -151,6 +151,8 @@ That's italic, bold, `24px` text with lines `36px` tall, in the plain sans font.
 | a style or a weight in front | [font-style](#font-style) and [font-weight](#font-weight), in either order | `font: bold 20px sans-serif` |
 | `small-caps`, or a width such as `condensed`, in front | [font-variant-caps](font-variants.md#font-variant-caps) and [font-width](font-variants.md#font-width) | `font: small-caps 20px sans-serif` |
 | `/` and a number after the size | [line-height](lines-and-wrapping.md#line-height) too. `1.5` on `24px` text is `36px` lines | `font: 24px/1.5 sans-serif` |
+| `caption`, `icon` or `message-box`, on its own | the computer's own font, `system-ui`, at the size `medium` | `font: caption` |
+| `menu`, `small-caption` or `status-bar`, on its own | the same font, at `12px` | `font: menu` |
 
 **How it combines:** what you leave out goes back to `normal`, so `font: 20px sans-serif` un-bolds a bold title. To change
 one of them, write that property.

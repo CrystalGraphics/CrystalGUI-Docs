@@ -67,12 +67,12 @@ changes. You can delete the line or leave it.
 | <a id="contain-intrinsic-size"></a>`contain-intrinsic-size` | CrystalGUI measures contents as they are, so it never needs an estimated size |
 | <a id="contain-intrinsic-width"></a>`contain-intrinsic-width` | CrystalGUI measures contents as they are, so it never needs an estimated size |
 | <a id="continue"></a>`continue` | [line-clamp](text/lines-and-wrapping.md#line-clamp) does this job on its own |
-| <a id="dynamic-range-limit"></a>`dynamic-range-limit` | it limits how bright an HDR picture can get on a web page |
+| <a id="dynamic-range-limit"></a>`dynamic-range-limit` | it limits how bright an HDR picture can get on a web page. `dynamic-range-limit-mix()` is one of its values |
 | <a id="forced-color-adjust"></a>`forced-color-adjust` | it opts out of a system's high-contrast colours. Players choose a theme here |
 | <a id="frame-sizing"></a>`frame-sizing` | it sizes an embedded web page |
 | <a id="image-orientation"></a>`image-orientation` | it turns a photo the way up its file says it was taken |
 | <a id="initial-letter"></a>`initial-letter` | CrystalGUI doesn't draw drop capitals |
-| <a id="link-parameters"></a>`link-parameters` | it passes values into a linked web file |
+| <a id="link-parameters"></a>`link-parameters` | it passes values into a linked web file, written with `param()` |
 | <a id="list-style-image"></a>`list-style-image` | it puts a picture in front of each list item instead of a bullet. For a picture there, give [::before](selectors/pseudo-elements.md) a background |
 | <a id="margin-trim"></a>`margin-trim` | margins stay as you wrote them. Set the first or last margin to `0` yourself |
 | <a id="math-depth"></a>`math-depth` | CrystalGUI doesn't lay out mathematical formulas |

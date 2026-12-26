@@ -357,6 +357,7 @@ Leaving out the background and the captions:
 | `all` | the same as `column` | `break-before: all` |
 | `avoid` | accepted, and nothing changes | `break-before: avoid` |
 | `avoid-column` | accepted, and nothing changes | `break-before: avoid-column` |
+| `avoid-page`, `page`, `left`, `right`, `recto` or `verso` | for printed pages, so nothing changes | `break-before: page` |
 
 **How it combines:**
 

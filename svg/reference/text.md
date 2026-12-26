@@ -587,5 +587,5 @@ characters stay upright:
 
 - **`text-orientation="upright"`** stands every letter up, and `sideways` lays every one down.
 - **Write both as attributes, or in `style=""`.** In an SVG, a rule in a stylesheet doesn't change them at the
-  moment. Text outside an SVG
-  [can't go downwards](../../css/reference/web-compatibility.md#writing-mode).
+  moment. For text outside an SVG, they're
+  [CSS properties](../../css/reference/text/vertical-text.md).

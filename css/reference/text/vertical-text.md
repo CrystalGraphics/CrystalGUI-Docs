@@ -181,6 +181,7 @@ The same words in a `vertical-rl` line. Look at 月, then at the letters:
 | `mixed` | Japanese, Chinese and Korean characters, and emoji. Other letters and numbers lie on their side | `text-orientation: mixed` |
 | `upright` | everything, one character under another, as on a hotel's sign. It takes a lot more room | `text-orientation: upright` |
 | `sideways` | nothing | `text-orientation: sideways` |
+| `sideways-right` | an old name for `sideways` | `text-orientation: sideways-right` |
 
 **How it combines:** it only changes text with a [writing-mode](#writing-mode) of `vertical-rl` or `vertical-lr`.
 
