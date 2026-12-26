@@ -380,7 +380,8 @@ the **container**. To give one element its own point of view, use the `perspecti
 **How it combines:** [perspective-origin](#perspective-origin) moves the point of view. It only changes elements that
 are turned or moved in depth, and any value except `none` makes the element a stacking context.
 
-**Default:** `none` · **Inherited:** no · **Animates:** yes
+**Default:** `none` · **Inherited:** no · **Animates:** yes, between two lengths. Going to or from `none`, it
+changes all at once
 
 **Used in:** [Lesson 2: Transforms: move, turn, grow and flip an element](../../animations/core/02-transforms.md)
 
