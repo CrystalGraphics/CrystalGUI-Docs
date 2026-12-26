@@ -195,7 +195,7 @@ Leaving out the background and the captions:
 - **To set one direction on its own,** there are Chrome's `-webkit-border-horizontal-spacing` for across and
   `-webkit-border-vertical-spacing` for down.
 
-**Default:** `0` · **Inherited:** yes · **Animates:** no
+**Default:** `0` · **Inherited:** yes · **Animates:** yes
 
 ---
 

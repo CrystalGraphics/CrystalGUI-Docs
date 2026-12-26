@@ -251,5 +251,5 @@ Leaving out the background and the captions:
 **How it combines:** [visibility](#visibility) keeps the room the contents take, and an element inside can show itself
 again. `content-visibility: hidden` keeps no room for them, and nothing inside can.
 
-**Default:** `visible` · **Inherited:** no · **Animates:** no
+**Default:** `visible` · **Inherited:** no · **Animates:** yes, with [allow-discrete](../../motion/transitions.md#transition-behavior). The contents then stay shown until the end when they're hiding, and appear at the start when they're coming back
 

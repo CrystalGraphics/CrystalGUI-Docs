@@ -405,7 +405,6 @@ couldn't use. They're listed here so you know it isn't a typing mistake of yours
 | `device-cmyk()` | writes a colour as printer inks | the colour in [any other way](values/colours.md) |
 | `attr()` with a type | uses an element's attribute as a length or a colour | a [CSS variable](../core/13-variables.md) set from Java. `attr()` on its own works in [content](selectors/pseudo-elements.md#content) |
 | `display: contents` | takes an element away but keeps what's inside it | put those elements in the container itself, in Java | <!-- wrong -->
-| `white-space: pre-line` | keeps line breaks and joins spaces | [white-space](text/lines-and-wrapping.md#white-space): `pre-wrap`, which keeps both | <!-- wrong -->
 | `@supports font-tech()` | asks whether a kind of font file works | nothing. The condition is false, so the rules inside aren't used |
 
 **Used in:** no guides at the moment

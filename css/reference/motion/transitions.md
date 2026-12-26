@@ -356,7 +356,7 @@ more slowly:
 
 ## transition-behavior
 
-Chooses whether a property that can't change gradually, such as `display`, takes part in a transition.
+Chooses whether a property that can't change gradually, such as `display` or [text-align](../text/lines-and-wrapping.md#text-align), takes part in a transition.
 
 A property such as [opacity](../images/filters.md#opacity) has every value between two others. `display` doesn't: there's
 nothing between `flex` and `none`. With `normal`, such a property changes at once, and a transition does nothing to it. With

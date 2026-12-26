@@ -805,7 +805,7 @@ distance in from it, such as `right 4px bottom`.
 
 **How it combines:** it needs [object-fit](#object-fit) or a picture smaller than its element to show. A picture that fills the element exactly has nowhere to move.
 
-**Default:** `center` · **Inherited:** no · **Animates:** no
+**Default:** `center` · **Inherited:** no · **Animates:** yes
 
 **Used in:** no guides at the moment
 

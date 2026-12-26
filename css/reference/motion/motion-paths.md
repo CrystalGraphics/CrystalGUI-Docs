@@ -185,7 +185,7 @@ lengths and percentages of a position such as `right` or `20px 10px`.
 
 The position words work here too: `offset-anchor: center` puts the element's middle on the line, and `bottom` the middle of its bottom edge.
 
-**Default:** `auto` · **Inherited:** no · **Animates:** no
+**Default:** `auto` · **Inherited:** no · **Animates:** yes. `auto` swaps halfway
 
 **Used in:** no guides at the moment
 
@@ -215,7 +215,7 @@ The ray leaves the containing block's top left corner, heading down and right.
 
 **How it combines:** it does nothing to a `path()` or a shape with its own `at`.
 
-**Default:** `normal` · **Inherited:** no · **Animates:** no
+**Default:** `normal` · **Inherited:** no · **Animates:** yes. `normal` and `auto` swap halfway
 
 **Used in:** no guides at the moment
 

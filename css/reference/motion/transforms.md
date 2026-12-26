@@ -407,7 +407,7 @@ The same words, lengths and percentages as [transform-origin](#transform-origin)
 
 **How it combines:** it does nothing without a `perspective` on the same element.
 
-**Default:** `50% 50%`, the middle · **Inherited:** no · **Animates:** no
+**Default:** `50% 50%`, the middle · **Inherited:** no · **Animates:** yes
 
 **Used in:** no guides at the moment
 

@@ -843,7 +843,7 @@ The font is Roboto Flex, from the file `assets/mymod/ui/fonts/RobotoFlex.ttf`:
 
 **How it combines:** it wins over [font-weight](fonts.md#font-weight) and [font-width](#font-width) for the axes it names. Use those where they're enough.
 
-**Default:** `normal` · **Inherited:** yes · **Animates:** no
+**Default:** `normal` · **Inherited:** yes · **Animates:** yes, if both values set the same axes. If not, it swaps halfway
 
 **Used in:** no guides at the moment
 

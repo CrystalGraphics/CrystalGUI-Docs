@@ -437,7 +437,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 **How it combines:** the indent takes room from its line, so the text may need another line.
 
-**Default:** `0` · **Inherited:** yes · **Animates:** no
+**Default:** `0` · **Inherited:** yes · **Animates:** yes. Adding or removing `hanging` or `each-line` swaps halfway
 
 **Used in:** no guides at the moment
 
@@ -495,7 +495,7 @@ UIText prices = new UIText("sword\t12\nlamp\t3");
 **How it combines:** a stop is counted from the start of the line, so a word longer than one stop moves the rest of its
 line to the next one.
 
-**Default:** `8` · **Inherited:** yes · **Animates:** no
+**Default:** `8` · **Inherited:** yes · **Animates:** yes. A number of spaces and a length swap halfway
 
 **Used in:** no guides at the moment
 
@@ -661,17 +661,18 @@ This keeps *Feed the wolves* on one line, however narrow the card is.
 |---|---|---|
 | `normal` | starts a new line when the text reaches the element's edge | `white-space: normal` |
 | `nowrap` | keeps the text on one line, even if it goes past the element's edge | `white-space: nowrap` |
-| `pre-wrap` | the same as `normal` here | `white-space: pre-wrap` |
-| `pre` | the same as `nowrap` here | `white-space: pre` |
+| `pre-wrap` | wraps as `normal` does, and keeps every space and line break as written | `white-space: pre-wrap` |
+| `pre` | stays on one line as `nowrap` does, and keeps every space and line break as written | `white-space: pre` |
+| `pre-line` | wraps, keeps the line breaks, and turns each run of spaces into one | `white-space: pre-line` |
 
 **How it combines:** with `nowrap`, the text past the edge is still drawn, unless a container's
 [overflow](../layout/scrolling/scrolling.md#overflow) cuts it off. To end it with *…* instead, use
 [text-overflow](#text-overflow).
 
-- **Your text's spaces and line breaks are kept as you wrote them,** with every value. A web browser only keeps them
-  with `pre` and `pre-wrap`, so those two do nothing extra here. To join them up as a browser does, use
-  [white-space-collapse](#white-space-collapse).
-- **At the moment, `pre-line` doesn't work.**
+- **`normal` and `nowrap` keep your text's spaces and line breaks too,** unless
+  [white-space-collapse](#white-space-collapse) joins them up. A web browser always joins them with those two.
+- **`pre`, `pre-wrap` and `pre-line` set [white-space-collapse](#white-space-collapse) as well,** so they win over one
+  you've set in an earlier rule, or on a container.
 - **At the moment, text boxes and the code editor don't use `white-space`.** A text box always keeps its text on one
   line.
 
@@ -1735,7 +1736,7 @@ A line is always a whole number of pixels thick, and never less than `1px`, so i
 
 **How it combines:** it changes overlines and line-throughs too.
 
-**Default:** `auto` · **Inherited:** no · **Animates:** no
+**Default:** `auto` · **Inherited:** no · **Animates:** yes. `auto` and `from-font` swap halfway
 
 **Used in:** no guides at the moment
 
@@ -1789,7 +1790,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 **How it combines:** it only moves underlines.
 
-**Default:** `auto` · **Inherited:** yes · **Animates:** no
+**Default:** `auto` · **Inherited:** yes · **Animates:** yes. `auto` swaps halfway
 
 **Used in:** no guides at the moment
 
