@@ -734,7 +734,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 | `preserve` | *The wolves*, three spaces, *came*, then *at*, three spaces, *night.* on a second line. Everything as written | `white-space-collapse: preserve` |
 | `collapse` | *The wolves came at night.* Every run of spaces and line breaks becomes one space, and there are none at the two ends | `white-space-collapse: collapse` |
 | `preserve-breaks` | *The wolves came*, then *at night.* on a second line. Line breaks stay, and runs of spaces become one | `white-space-collapse: preserve-breaks` |
-| `break-spaces` | the same as `preserve` | `white-space-collapse: break-spaces` |
+| `break-spaces` | as `preserve`, but spaces at the end of a line take up room too, and a line can break after any one of them. With `preserve`, they hang past the edge | `white-space-collapse: break-spaces` |
 
 **How it combines:**
 

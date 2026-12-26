@@ -107,7 +107,8 @@ A **length** is a distance, such as how wide an element is or how much space is 
 | `%` | a percentage of another size. [What that size is](#what-a-percentage-measures) depends on the property | `50%` |
 | `em` | a multiple of the element's own [font-size](../text/fonts.md#font-size). If its `font-size` is `20px`, `1.5em` is `30px`. [Only some properties accept it](#where-em-works) | `1.5em` |
 | `rem` | a multiple of the **root element's** [font-size](../text/fonts.md#font-size), which is `20px` unless a `:root` rule changes it. Unlike `em`, it's the same everywhere in your app. It works in every length property | `1.5rem` |
-| `ex`, `ch` | half an `em`: about the height of an `x`, and the width of a `0` | `20ch` |
+| `ch` | how wide a `0` is in the element's own font, so `20ch` fits about 20 letters. In IBM Plex Sans it's `0.6em`, so on `20px` text it's `12px` | `20ch` |
+| `ex` | how tall a small `x` is in the element's own font. In IBM Plex Sans that's just over half an `em`, so on `20px` text it's about `10px` | `2ex` |
 | `cap`, `ic` | `0.7em`, about the height of a capital letter, and `1em` | `2cap` |
 | `lh`, `rlh` | a line of text, counted as `1.2em`, or `1.2rem` for `rlh`, whatever [line-height](../text/lines-and-wrapping.md#line-height) says | `3lh` |
 | `cqw`, `cqh` | a percentage of a panel around the element: `1cqw` is a hundredth of its width. [Sizes from a panel](#sizes-from-a-panel) has more | `50cqw` |
@@ -119,14 +120,14 @@ A **length** is a distance, such as how wide an element is or how much space is 
 | `cm` | **centimetres**, counted from the inch, so `1cm` is about `37.8px` | `2cm` |
 | `mm` | **millimetres**. `10mm` is `1cm` | `5mm` |
 | `Q` or `q` | **quarter-millimetres**. `40Q` is `1cm` | `40Q` |
-| `rch` | `ch` of the root element's text instead of this one's: half a `rem`. With the usual `20px`, `20rch` is `200px`. The web's `rex`, `ric` and `rcap` don't work | `20rch` |
+| `rch` | always half a `rem`, whatever the root element's font is. With the usual `20px`, `20rch` is `200px`. The web's `rex`, `ric` and `rcap` don't work | `20rch` |
 | `0` | no distance. It doesn't need a unit, but it can have one. **In most properties, every other length needs a unit.** A property's entry says if it's different | `0` |
 
-Here's a gold bar set to nine of them, with `20px` text, under a grey bar `100px` long. `4em` is `80px`, `6ex` is `60px`,
-`7ch` is `70px`, `4cap` is `56px`, `3lh` is `72px` and `20rch` is `200px`. Of the print units, `60pt` is `80px`, `1in`
+Here's a gold bar set to nine of them, with `20px` text, under a grey bar `100px` long. `4em` is `80px`, `6ex` is about `62px`,
+`7ch` is `84px`, `4cap` is `56px`, `3lh` is `72px` and `20rch` is `200px`. Of the print units, `60pt` is `80px`, `1in`
 is `96px` and `2cm` is about `75.6px`:
 
-<p><img src="../../../images/css/reference/values/units/lengths.avif" alt="Nine cards, each with a grey bar 100 pixels long and a gold bar under it. 4em: four fifths of the grey bar. 6ex: three fifths. 7ch: seven tenths. 4cap: a little over half. 3lh: nearly three quarters. 20rch: twice as long as the grey bar. 60pt: four fifths, like 4em. 1in: almost as long as the grey bar. 2cm: about three quarters" width="880"></p>
+<p><img src="../../../images/css/reference/values/units/lengths.avif" alt="Nine cards, each with a grey bar 100 pixels long and a gold bar under it. 4em: four fifths of the grey bar. 6ex: three fifths. 7ch: just over four fifths. 4cap: a little over half. 3lh: nearly three quarters. 20rch: twice as long as the grey bar. 60pt: four fifths, like 4em. 1in: almost as long as the grey bar. 2cm: about three quarters" width="880"></p>
 
 Numbers can have a decimal point. They can also be negative, such as `-4px`, in properties that accept negative lengths.
 
