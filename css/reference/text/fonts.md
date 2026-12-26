@@ -598,8 +598,9 @@ web:
 
 **Where it works**
 
-- **A family you declare works in every app and window,** like a font installed on the player's computer, and it wins
-  over an installed font with the same name. So give your families names that only your mod uses.
+- **A family you declare works in the app whose stylesheet declares it,** in all of its windows and pages. Another app
+  can use the same name for a different font.
+- **It wins over an installed font with the same name,** so an app that declares its own `Arial` gets its own file.
 - **Capital letters don't matter** in the family's name: `"quest sans"` is the same family.
 - **When a stylesheet is loaded again, its `@font-face` rules replace the old ones,** so changes to them show.
 - **If your files don't have a letter,** the next font in [font-family](#font-family)'s list gives it, as for any font.

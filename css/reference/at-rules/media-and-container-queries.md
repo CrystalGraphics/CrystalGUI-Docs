@@ -291,8 +291,8 @@ The first line names the condition. The name starts with two hyphens, and `@medi
 
 **How it combines:**
 
-- **Every stylesheet can use the name,** so it can live in one shared file. If two declare the same name, the later one
-  wins.
+- **Every stylesheet in your app can use the name,** so it can live in one shared file. If two of them declare the same
+  name, the later one wins.
 - **A name nothing has declared is false,** and so is one that refers to itself.
 
 **Used in:** no guides at the moment

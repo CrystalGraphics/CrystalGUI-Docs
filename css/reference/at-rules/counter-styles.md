@@ -142,11 +142,11 @@ A style that can't work is skipped whole, with a message in the game's log, such
 
 ---
 
-### One name for the whole game
+### One name for the whole app
 
-A style's name is shared by every stylesheet, in every app, as a [@font-face](../text/fonts.md#font-face) family is. If
-two stylesheets declare `@counter-style medal`, the one read last is used everywhere. Give your styles names only your
-mod would use, such as `mymod-medal`.
+A style's name works in every stylesheet of the app that declares it, as a [@font-face](../text/fonts.md#font-face)
+family does. If two of them declare `@counter-style medal`, the one read last is used. Another app can have a `medal` of
+its own.
 
 ---
 
