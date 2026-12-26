@@ -482,6 +482,8 @@ what you gave it.
 **How it combines:** one of the first three cases can be written with `full-width`, `full-size-kana` or both. Two cases
 can't be written together.
 
+- **Some letters have no capital of their own,** so `uppercase` writes them as two or more: the German `ß` becomes `SS`, and
+  the joined letters `ﬁ` become `FI`.
 - **At the moment, text boxes and the code editor don't use `text-transform`.**
 
 **Default:** `none` · **Inherited:** yes · **Animates:** no

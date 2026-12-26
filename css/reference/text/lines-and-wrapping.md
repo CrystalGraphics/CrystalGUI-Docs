@@ -550,6 +550,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 **How it combines:** it makes the text wider, so a wrapped text may need another line.
 
+- **Letters that the font joins come apart,** such as the `fi` in *five*, so that every gap is the same.
 - **At the moment, the code editor doesn't use `letter-spacing`.**
 
 **Default:** `normal` · **Inherited:** yes · **Animates:** yes
@@ -1688,7 +1689,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 Sets how thick the lines that [text-decoration-line](#text-decoration-line) draws are.
 
-An underline as thick as the font says, then `10px`, then `18px`:
+An underline as thick as it is with no value, then `10px`, then `18px`:
 
 <p><img src="../../../images/css/reference/text/lines-and-wrapping/text-decoration-thickness.avif" alt="Three slate cards with the word Wolves underlined, with a thin line, a thicker one and a very thick one" width="880"></p>
 
@@ -1725,9 +1726,12 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 | Value | What it does | Try |
 |---|---|---|
-| `auto` | as thick as the font says | `text-decoration-thickness: auto` |
-| `from-font` | the same as `auto` | `text-decoration-thickness: from-font` |
-| A length | that thick | `text-decoration-thickness: 0.2em` |
+| `auto` | a tenth of the [font-size](fonts.md#font-size), so `2px` on `20px` text | `text-decoration-thickness: auto` |
+| `from-font` | as thick as the font itself says | `text-decoration-thickness: from-font` |
+| A length | that thick | `text-decoration-thickness: 3px` |
+| A percentage | that much of the font size. `20%` of `20px` text is `4px` | `text-decoration-thickness: 20%` |
+
+A line is always a whole number of pixels thick, and never less than `1px`, so it stays sharp.
 
 **How it combines:** it changes overlines and line-throughs too.
 
@@ -1742,7 +1746,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 Chooses how far below the letters an underline is. It's measured from the **baseline**, the line that letters such as
 *a* and *x* sit on, down to the top of the underline.
 
-The font's own place, then `0px`, then `22px`:
+The usual place, then `0px`, then `22px`:
 
 <p><img src="../../../images/css/reference/text/lines-and-wrapping/text-underline-offset.avif" alt="Three slate cards with the word Wolves underlined. The first line is a little below the letters, the second touches their bottoms, and the third is well below them" width="880"></p>
 
@@ -1779,8 +1783,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 | Value | What it does | Try |
 |---|---|---|
-| `auto` | where the font puts its underline | `text-underline-offset: auto` |
-| A length | that far below the baseline. A negative one moves it up into the letters | `text-underline-offset: 0.3em` |
+| `auto` | a little below the baseline: half the line's thickness, and at least `1px` | `text-underline-offset: auto` |
+| A length | that far below the baseline. A negative one moves it up into the letters | `text-underline-offset: 6px` |
+| A percentage | that much of the [font-size](fonts.md#font-size). `30%` of `20px` text is `6px` | `text-underline-offset: 30%` |
 
 **How it combines:** it only moves underlines.
 
@@ -1792,7 +1797,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ### text-underline-position
 
-Says where an underline starts from: the font's own place, or below the lowest letters.
+Says where an underline starts from: just below the baseline, the font's own place, or below the lowest letters.
 
 The same word with the font's place, then with `under`, which puts the line below the tails of *g* and *y*:
 
@@ -1831,7 +1836,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 | Value | What it does | Try |
 |---|---|---|
-| `auto` or `from-font` | where the font puts it | `text-underline-position: auto` |
+| `auto` | just below the baseline | `text-underline-position: auto` |
+| `from-font` | where the font itself puts it | `text-underline-position: from-font` |
 | `under` | below the letters' tails | `text-underline-position: under` |
 | `left` or `right` | for text written downwards, which CrystalGUI doesn't draw, so they change nothing | `text-underline-position: left` |
 
