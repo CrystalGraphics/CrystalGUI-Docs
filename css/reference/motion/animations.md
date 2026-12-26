@@ -1041,6 +1041,7 @@ A card has `transform: scale(1.5)`, and `grow` goes from `scale(1)` to `scale(2)
 | The value is | `add` | `accumulate` |
 |---|---|---|
 | a number, a length, a colour | the two added (a colour per channel, up to the most it can be) | the same |
+| a position or a size, such as [background-position](../images/backgrounds.md#background-position) | the two added, left to right and top to bottom each on their own. With several layers, layer by layer | the same |
 | a `transform` | the animation's functions after the element's: `scale(1.5) scale(2)` is `3` | functions of one kind combine: `scale(1.5)` with `scale(2)` is `scale(2.5)`, and `translate(10px)` with `translate(20px)` is `translate(30px)`. Any that don't match are joined as `add` does |
 | a `filter` | the functions joined, the element's first | functions of one kind combine, from what changes nothing: `brightness(1.5)` and `brightness(1.2)` make `brightness(1.7)` |
 | a `box-shadow`, `text-shadow` or `picture-shadow` | the shadows joined | shadows of one kind (both inset, or both not) combine: offsets, blur and spread added. The rest are joined |
