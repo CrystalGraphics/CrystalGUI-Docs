@@ -89,7 +89,7 @@ or the picture itself written as text.
 - [url()](../values/url.md) shows each way, and what players see if the file can't
 be read.
 - **Does an enlarged picture look blocky?** [image-rendering](#image-rendering) can smooth it.
-- **An `.svg` file is drawn as [icon()](#icon) draws it,** so it stays sharp and never stretches.
+- **An `.svg` file stays sharp at any size,** as an [icon()](#icon) does. [Use a file](../../../svg/reference/files.md#use-a-file) says how big it's drawn.
 - **To use only part of a picture, or to change its colours,** write [image()](#image) instead.
 
 ---

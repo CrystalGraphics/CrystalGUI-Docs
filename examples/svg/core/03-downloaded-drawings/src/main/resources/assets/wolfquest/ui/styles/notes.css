@@ -31,20 +31,21 @@
 .icon {
     width: 24px;
     height: 24px;
+    background-size: contain;
 }
 
 .save {
-    background: url("wolfquest:textures/gui/save.svg");
+    background-image: url("wolfquest:textures/gui/save.svg");
 }
 
 .undo {
-    background: url("wolfquest:textures/gui/undo.svg");
+    background-image: url("wolfquest:textures/gui/undo.svg");
 }
 
 .search {
-    background: url("wolfquest:textures/gui/search.svg");
+    background-image: url("wolfquest:textures/gui/search.svg");
 }
 
 .settings {
-    background: url("wolfquest:textures/gui/settings.svg");
+    background-image: url("wolfquest:textures/gui/settings.svg");
 }

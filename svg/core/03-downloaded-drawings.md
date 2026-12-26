@@ -60,13 +60,22 @@ You'll use both. A picture is less work, and it's nearly always enough for an ic
 
 <p><img src="../../images/svg/core/03-downloaded-drawings/start.avif" alt="The Notes window. The toolbar has four icons that don't match, and a gap where the fifth should be. Below it is a note called Saturday, and a checkbox that says Light theme" width="460"></p>
 
-Each button has an empty element in it, and the stylesheet gives that element its picture. Four of them have one already. This is the one for *save*:
+Each button has an empty element in it, and the stylesheet gives that element its size and its picture. Four of them have a picture already. These are the two rules for *save*:
 
 ```css
+.icon {
+    width: 24px;
+    height: 24px;
+    background-size: contain;
+}
+
 .save {
-    background: url("wolfquest:textures/gui/save.svg");
+    background-image: url("wolfquest:textures/gui/save.svg");
 }
 ```
+
+- **`.icon`** is for all five. **`background-size: contain`** makes a drawing as big as it can be in there. You need it because a file can ask to be any size, and some ask to be huge.
+- **`.save`** says which drawing it is.
 
 The fifth button is there too. It has no picture yet, so you can't see it.
 
@@ -87,7 +96,7 @@ The file is `heart.svg`, and it's in `textures/gui` already. Show it like the ot
 
 ```css
 .heart {
-    background: url("wolfquest:textures/gui/heart.svg");
+    background-image: url("wolfquest:textures/gui/heart.svg");
 }
 ```
 
@@ -142,7 +151,7 @@ It looks like a lot, but nearly all of it can stay as it is:
 | Piece | What it is |
 |---|---|
 | `<?xml version="1.0" …?>` | says what kind of file this is. Drawing programs always write it |
-| `width="800" height="800"` | the size it asks for in other programs. CrystalGUI goes by the `viewBox` if there is one |
+| `width="800" height="800"` | the size it asks to be: 800 pixels, on a button that's 48. `background-size: contain` is why it fits anyway |
 | `<title>heart</title>` | its name |
 | `<!-- … -->` | a note, as in your own drawings |
 | `<g transform="translate(12 6.4)">` | moves everything in the group 12 across and 6.4 down. [Lesson 8, Groups and transforms: move shapes together](08-groups-and-transforms.md) is all about these |
@@ -170,7 +179,7 @@ stroke="currentColor"
 
 The heart is white because nobody has told it anything else. Let's have it take the button's own `color`, just as the button's words would. That needs two changes.
 
-A **`background`** is painted behind an element, and it doesn't look at `color`. An [overlay](../../css/reference/images/overlays.md#overlay) is painted in front, and it does. So use that instead, in the rule for `.heart`:
+A **`background-image`** is painted behind an element, and it doesn't look at `color`. An [overlay](../../css/reference/images/overlays.md#overlay) is painted in front, and it does. So use that instead, in the rule for `.heart`:
 
 ```css
 .heart {
@@ -206,7 +215,7 @@ Save it, and move your pointer over the heart. Then try the other four.
 
 <p><img src="../../images/svg/core/03-downloaded-drawings/step-4.avif" alt="A clip of the toolbar. The pointer goes along the icons. The first four keep their own colours, and the heart turns gold" width="560"></p>
 
-**If you don't:** if the heart has gone, check that you wrote `overlay`, and that `background` isn't in the same rule any more.
+**If you don't:** if the heart has gone, check that you wrote `overlay`, and that `background-image` isn't in the same rule any more.
 
 ---
 
@@ -222,7 +231,7 @@ what you'll meet in real downloads:
 | `search.svg` | in a `style="…"`, as `stroke:#4dabf7` |
 | `settings.svg` | in a `<style>` at the top, as `stroke: #9775fa` |
 
-Then, in `notes.css`, change `background` to `overlay` in all four of their rules:
+Then, in `notes.css`, change `background-image` to `overlay` in all four of their rules:
 
 ```css
 .save {
@@ -246,7 +255,7 @@ Then, in `notes.css`, change `background` to `overlay` in all four of their rule
 
 <p><img src="../../images/svg/core/03-downloaded-drawings/step-5.avif" alt="The toolbar with all five icons in light grey. Save has thick lines, and undo and settings have thin ones" width="560"></p>
 
-**If you don't:** if one still has its old colour, its file has a second colour that you missed. If one is white and doesn't change, its rule still says `background`.
+**If you don't:** if one still has its old colour, its file has a second colour that you missed. If one is white and doesn't change, its rule still says `background-image`.
 
 ---
 
@@ -505,6 +514,7 @@ These are the files you changed. The rest are the same as in the mod you started
 .icon {
     width: 24px;
     height: 24px;
+    background-size: contain;
 }
 
 .save {

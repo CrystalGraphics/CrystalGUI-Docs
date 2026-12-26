@@ -69,7 +69,7 @@ All six cards share this:
 .icon {
     width: 52px;
     height: 52px;
-    background: url("mymod:textures/gui/lantern.svg");
+    background: url("mymod:textures/gui/lantern.svg") 50% 50% / contain no-repeat;
 }
 ```
 
@@ -113,7 +113,7 @@ All six cards share this:
 }
 
 .tiny, .small, .medium, .large {
-    background: url("mymod:textures/gui/lantern.svg");
+    background: url("mymod:textures/gui/lantern.svg") 50% 50% / contain no-repeat;
 }
 
 .tiny { width: 16px; height: 16px; }
@@ -165,7 +165,7 @@ Save it as `src/main/resources/assets/mymod/textures/gui/lantern.svg`:
 - **`xmlns="http://www.w3.org/2000/svg"`** says that this is an SVG. CrystalGUI can read a file without it, but web browsers
   and drawing programs can't.
 - **`viewBox="0 0 48 48"`** is [the grid the shapes are on](shapes.md#how-the-numbers-work).
-- **`width` and `height`** are the size it asks for in other programs. CrystalGUI goes by the `viewBox` if there is one.
+- **`width` and `height`** are the size it's drawn at when your CSS doesn't choose one.
 - **[style](elements.md#style)** holds CSS for this drawing, which the next sections use.
 
 ---
@@ -207,8 +207,10 @@ Save it as `src/main/resources/assets/mymod/textures/gui/lantern.svg`:
 | `icon("mymod:potion")` | `assets/mymod/ui/icons/potion.svg` | icons. It can pick [another file in dark themes](../../css/styling/icons.md#draw-a-different-version-for-dark-themes) |
 | `new UIImage("mymod:textures/gui/lantern.svg")` in Java | `assets/mymod/textures/gui/lantern.svg` | a picture that's an element of its own, with a place on your page |
 
-**It never stretches.** It's as big as it can be, in the middle of the space it's given. If a file isn't found, the log says
-`SVG mymod:textures/gui/lantern.svg could not be read`, with your file's name.
+**Say how big a background is.** `50% 50% / contain no-repeat` after the `url()` puts the whole drawing in the middle, as big as it can be. Without a size,
+it's as big as the file's `width` and `height`, from the top left corner, and it repeats. A file that doesn't have those is as big as it can be.
+
+If a file isn't found, the log says `SVG mymod:textures/gui/lantern.svg could not be read`, with your file's name.
 
 **A file or an [SvgElement](java.md)?** They're drawn the same way. Use a file when the drawing is a picture. Use an
 `SvgElement` when your stylesheet, your Java or the pointer has to reach the shapes inside it.
@@ -226,8 +228,8 @@ What if the space is wide, and the drawing is square? How you change that depend
 | `new UIImage("…")` | [object-fit](../../css/reference/images/backgrounds.md#object-fit) |
 | an [SvgElement](java.md), with its shapes in Java or from a file | `preserveAspectRatio`, which goes on the `svg` |
 
-**At the moment, the `preserveAspectRatio` on a file's own `svg` only works in an `SvgElement`.** Shown any other way, the file ignores
-it, and it's never stretched.
+**A file's own `preserveAspectRatio` works in all of them.** Your CSS decides how big the drawing's space is, and then `preserveAspectRatio` decides how the
+drawing fits in it. So a drawing is never stretched, unless its file says `none`.
 
 Here's what it does. Each card is a wide `SvgElement`, and its drawing is a square with a gold edge:
 
@@ -351,7 +353,7 @@ Put each drawing in a [symbol](elements.md#symbol) with an `id`. Then write `#` 
 .card {
     width: 200px;
     height: 110px;
-    background: url("mymod:textures/gui/loot.svg#gem") #22262d;
+    background: url("mymod:textures/gui/loot.svg#gem") 50% 50% / contain no-repeat #22262d;
 }
 ```
 
