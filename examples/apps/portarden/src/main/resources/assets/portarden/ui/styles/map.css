@@ -1,0 +1,231 @@
+/* Port Arden Transit: a city at night, and the trains on its lines */
+
+@font-face {
+    font-family: "Instrument Sans";
+    src: url("portarden:ui/fonts/InstrumentSans.ttf");
+    font-weight: 400 700;
+    font-stretch: 75% 100%;
+}
+
+.city {
+    --land: #1c232d;
+    --shore: #2e3947;
+    --water: #0a1420;
+    --ink: #f2f4f6;
+    --quiet: #9ba6b2;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--water);
+    color: var(--ink);
+    font-family: "Instrument Sans";
+}
+
+.of-coast { --line: #ff5b3a; }
+.of-cross { --line: #3ea6ff; }
+.of-cedar { --line: #ffc52e; }
+.of-island { --line: #2fcf93; }
+.of-summit { --line: #ff9ec4; }
+
+.map {
+    width: 100%;
+    height: 100%;
+}
+
+.land {
+    fill: var(--land);
+    stroke: var(--shore);
+    stroke-width: 1.5px;
+}
+
+.way {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 8px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    cursor: pointer;
+}
+
+/* One dash, as long as a train, and then nothing for the rest of the line. The number in Java slides it along */
+.train, .edge {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 11px;
+    stroke-linecap: round;
+    stroke-dasharray: 19px 4000px;
+    pointer-events: none;
+}
+
+/* The same dash, wider and dark, keeps a train apart from its line and its stations */
+.edge {
+    stroke: var(--water);
+    stroke-width: 19px;
+}
+
+.stop, .change {
+    fill: var(--land);
+    stroke: #ffffff;
+    stroke-width: 3px;
+    cursor: pointer;
+    transition: r 0.35s cubic-bezier(0.3, 1.5, 0.5, 1), fill 0.2s;
+}
+
+.change {
+    stroke-width: 3.5px;
+}
+
+.stop:hover, .stop.open { r: 11px; stroke-width: 4px; }
+.change:hover, .change.open { r: 17px; stroke-width: 5px; }
+
+.name {
+    font-family: "Instrument Sans";
+    font-size: 16px;
+    font-weight: 500;
+    fill: var(--ink);
+    stroke: var(--land);
+    stroke-width: 4px;
+    stroke-linejoin: round;
+    paint-order: stroke;
+    pointer-events: none;
+}
+
+.name.big { font-size: 19px; font-weight: 700; }
+.after { text-anchor: start; }
+.before { text-anchor: end; }
+.centred { text-anchor: middle; }
+
+.near-it {
+    fill: none;
+    pointer-events: none;
+}
+
+/* Point at a line, on the map or in the list, and the rest of the city goes quiet */
+.way, .train, .edge, .stop, .change, .name, .entry {
+    transition: opacity 0.25s;
+}
+
+.city:has(:is(.way, .entry).of-coast:hover) :is(.way, .train, .edge, .stop, .change, .name, .entry):not(.of-coast),
+.city:has(:is(.way, .entry).of-cross:hover) :is(.way, .train, .edge, .stop, .change, .name, .entry):not(.of-cross),
+.city:has(:is(.way, .entry).of-cedar:hover) :is(.way, .train, .edge, .stop, .change, .name, .entry):not(.of-cedar),
+.city:has(:is(.way, .entry).of-island:hover) :is(.way, .train, .edge, .stop, .change, .name, .entry):not(.of-island),
+.city:has(:is(.way, .entry).of-summit:hover) :is(.way, .train, .edge, .stop, .change, .name, .entry):not(.of-summit) {
+    opacity: 0.16;
+    /* Not for a pointer that's only passing over */
+    transition-delay: 0.14s;
+}
+
+/* The city, and the time there */
+
+.title {
+    position: absolute;
+    left: 40px;
+    top: 28px;
+}
+
+.city-name {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.clock {
+    font-size: 30px;
+    line-height: 1.15;
+    color: var(--quiet);
+    font-variant-numeric: tabular-nums;
+}
+
+/* The lines' names, over the bay */
+
+.legend {
+    position: absolute;
+    right: 28px;
+    bottom: 24px;
+    gap: 2px;
+}
+
+.entry {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.city .entry text {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.mark {
+    width: 26px;
+    height: 8px;
+    border-radius: 4px;
+    background-color: var(--line);
+}
+
+.city.near :is(.legend, .title) {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.legend, .title {
+    transition: opacity 0.3s;
+}
+
+/* The next trains from the station that's open */
+
+.times {
+    position: absolute;
+    right: 40px;
+    top: 40px;
+    width: 500px;
+    padding: 22px 24px 18px;
+    border-radius: 18px;
+    background-color: rgb(8 13 20 / 0.86);
+    backdrop-filter: blur(10px);
+    transition: opacity 0.35s 0.35s, translate 0.45s 0.35s cubic-bezier(0.2, 0, 0, 1);
+}
+
+@starting-style {
+    .times {
+        opacity: 0;
+        translate: 0 -24px;
+    }
+}
+
+.city .station-name {
+    margin-bottom: 14px;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.departure {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    height: 50px;
+    border-top: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.city .departure text {
+    font-size: 21px;
+}
+
+.end {
+    flex-grow: 1;
+    width: 0;
+}
+
+.time {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.here .time {
+    color: var(--line);
+}

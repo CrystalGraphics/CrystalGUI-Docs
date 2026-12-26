@@ -1,0 +1,22 @@
+modLoader = "lowcodefml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "portarden"
+version = "1.0.0"
+displayName = "Port Arden Transit"
+
+[[dependencies.portarden]]
+modId = "crystalgui"
+mandatory = true
+versionRange = "[0.0.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.portarden]]
+modId = "crystalgraphics"
+mandatory = true
+versionRange = "[0.0.1,)"
+ordering = "AFTER"
+side = "BOTH"
