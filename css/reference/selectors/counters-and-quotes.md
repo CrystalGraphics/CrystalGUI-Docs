@@ -211,6 +211,17 @@ write its name where a style goes. These places are numbered like winners:
   third *Bronze*. A fourth reads *4*, because the style has run out. `cyclic` starts again from the first symbol instead,
   so a fourth would read *Gold*.
 
+**For a style you only need once, write `symbols()` where its name would go.** It takes the same symbols, in quotes, with
+no `@counter-style`:
+
+```css
+.note::before { content: counter(note, symbols("*")) " "; }
+```
+
+The first note gets `*`, the second `**` and the third `***`. That's how it counts when you don't name a system:
+it goes through the symbols, then goes through them again with each one doubled. To choose another way, write its name
+first, such as `symbols(cyclic "a" "b")` or `symbols(fixed "Gold" "Silver")`.
+
 At the moment, you can't count down with `reversed()`.
 
 **Used in:** no guides at the moment
