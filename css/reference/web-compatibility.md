@@ -83,7 +83,6 @@ changes. You can delete the line or leave it.
 | <a id="overscroll-container-type"></a>`overscroll-container-type` | it is an experiment in browsers |
 | <a id="page"></a>`page` | CrystalGUI doesn't split anything into printed pages |
 | <a id="print-color-adjust"></a>`print-color-adjust` | CrystalGUI doesn't split anything into printed pages |
-| <a id="ruby-overhang"></a>`ruby-overhang` | the small text of a [ruby](text/chinese-and-japanese.md#display-ruby-and-ruby-text) never reaches over its neighbours here |
 | <a id="scroll-axis-lock"></a>`scroll-axis-lock` | it keeps a slanted swipe on a touch screen to one direction. The mouse wheel scrolls one direction at a time here |
 | <a id="shape-image-threshold"></a>`shape-image-threshold` | text wraps round the rectangle of a floated element, never round a shape |
 | <a id="shape-margin"></a>`shape-margin` | text wraps round the rectangle of a floated element, never round a shape |

@@ -62,6 +62,7 @@ Each label is the CSS that's different in that panel. The `UIText`'s own edges a
 | [display: ruby](#display-ruby-and-ruby-text) | writes small text above a word, such as how to read it |
 | [ruby-position](#ruby-position) | puts the small text over or under |
 | [ruby-align](#ruby-align) | lines up whichever of the two is narrower |
+| [ruby-overhang](#ruby-overhang) | lets long small text reach over its neighbours |
 
 ---
 
@@ -612,8 +613,8 @@ container's top padding and the margin above.
 **A line can end inside a `ruby` element,** between one word with its reading and the next. A word and its reading
 always stay together. A word too long for a whole line wraps above and below its own reading.
 
-**At the moment, the small text never reaches over the words beside its own,** so a long reading over a short word
-leaves room on both sides.
+**A long reading may reach a little over the text beside its word,** so it leaves less of a gap there.
+[ruby-overhang](#ruby-overhang) says whether it does.
 
 **Used in:** no guides at the moment
 
@@ -663,5 +664,32 @@ The word and its small text are rarely the same width. This says where the narro
 | `start` | keeps them together, at the start | `ruby-align: start` |
 
 **Default:** `space-around` · **Inherited:** yes · **Animates:** no
+
+**Used in:** no guides at the moment
+
+---
+
+### ruby-overhang
+
+Small text wider than its word needs room. This says whether it may take some of that room from the text beside the
+word, by reaching over it.
+
+```css
+.word {
+    ruby-overhang: none;
+}
+```
+
+**Values**
+
+| Value | What it does | Try |
+|---|---|---|
+| `auto` | reaches over the text on each side, by at most half the small text's own size | `ruby-overhang: auto` |
+| `spaces` or `none` | never reaches over the text beside it | `ruby-overhang: none` |
+
+It only reaches over text that's no bigger than the word, and never past the start or end of a line. With
+`ruby-align: space-between` it doesn't reach at all.
+
+**Default:** `auto` · **Inherited:** yes · **Animates:** no
 
 **Used in:** no guides at the moment
