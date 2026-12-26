@@ -392,8 +392,6 @@ couldn't use. They're listed here so you know it isn't a typing mistake of yours
 
 | You wrote | What it does in a browser | What to write here |
 |---|---|---|
-| `anchor()` | places an edge against another element's edge | [position-area](layout/positioning/anchor-positioning.md#position-area) |
-| `anchor-size()` | sizes an element from another element's size | a size of its own |
 | `env()` | reads a value from the device, such as the space a phone's camera takes | the value itself |
 | `random()` | picks a random number | pick it in Java, and set it as a [CSS variable](../core/13-variables.md) |
 | `progress()` | says how far a value is between two others | work it out with [calc()](values/units.md#sums-calc-min-max-and-clamp) |

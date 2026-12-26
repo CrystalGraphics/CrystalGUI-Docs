@@ -452,6 +452,7 @@ Here are common ways to use them:
 | A length | that far in from the edge. A negative length goes out past it | `top: -12px` |
 | A percentage | that part of the container's height, for `top` and `bottom`, or its width, for `left` and `right`. In a container `200px` wide, `left: 50%` is `100px` | `left: 50%` |
 | A number of `em` | that many times the element's [font-size](../../text/fonts.md#font-size) | `top: 1em` |
+| [anchor()](anchor-positioning.md#anchor) | against an edge of another element, for an element with `position: absolute` | `top: anchor(--map bottom)` |
 
 **How it combines:**
 

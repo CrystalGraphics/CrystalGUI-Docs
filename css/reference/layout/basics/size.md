@@ -237,6 +237,7 @@ container:
 | `max-content` | as wide as its words on one line | `width: max-content` |
 | `min-content` | as wide as its longest word | `width: min-content` |
 | `fit-content` | as wide as its words, up to the container's width | `width: fit-content` |
+| [anchor-size()](../positioning/anchor-positioning.md#anchor-size) | as wide as another element, for an element with `position: absolute` | `width: anchor-size(--map width)` |
 
 **To make an element only as wide as its words,** use `width: fit-content`, or
 [align-self](flexbox.md#align-self): `flex-start` in a container that stacks from top to bottom.

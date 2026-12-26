@@ -208,8 +208,8 @@ any of this: [a tooltip](../../motion/tooltips.md) places itself.
 | the element that follows | [position-visibility](#position-visibility) | when to hide it |
 | a container of both | [anchor-scope](#anchor-scope) | keeps a name to that container |
 
-**A position is always one of the areas around the anchor.** The web's `anchor()` and `anchor-size()`, which place a
-single edge or copy the anchor's size, don't work here.
+**If none of the areas is the place you want,** write the place yourself. [anchor()](#anchor) puts one edge of your
+element against an edge of another one, and [anchor-size()](#anchor-size) copies the other one's width or height.
 
 ---
 
@@ -725,3 +725,188 @@ Leaving out the background and the captions:
 
 **Default:** `none` · **Inherited:** no · **Animates:** no
 
+---
+
+## anchor()
+
+Puts one edge of your element against an edge of another one. You write it as the value of
+[top, right, bottom or left](position.md#top). It can do what [position-area](#position-area) can't: each edge can follow
+a different element, so yours can reach from one to another.
+
+```css
+.link {
+    position: absolute;
+    left: anchor(--wood right);
+    right: anchor(--iron left);
+}
+```
+
+Read the second line as *my left edge goes to the right edge of `--wood`*. The third puts the right edge against the left
+edge of `--iron`, so the element fills the space between the two. That's the first card below. The frame, the sign and the
+list in the others are placed the same way:
+
+<p><img src="../../../../images/css/reference/layout/positioning/anchor-positioning/anchor-function.avif" alt="Four cards. A gold line from the right edge of Wood to the left edge of Iron. A gold frame round Luna, Fang and Moss but not Rex. A gold Level 7 sign over the point where a bar is 70% full. A list with a gold border that starts under the Sort by button and reaches the bottom of the card" width="720"></p>
+
+<details>
+<summary>The CSS in this picture</summary>
+
+Leaving out the text, the colours of everything but the line, and the round corners of all but the frame:
+
+```css
+.field {
+    position: relative;
+    width: 330px; height: 180px;
+}
+
+/* from one tool to the next */
+.tool { position: absolute; top: 60px; width: 84px; height: 60px; }
+.wood { left: 14px; anchor-name: --wood; }
+.iron { right: 14px; anchor-name: --iron; }
+.link {
+    position: absolute;
+    left: anchor(--wood right); right: anchor(--iron left);
+    top: anchor(--wood center);
+    height: 6px; margin-top: -3px;
+    background: #ffd257;
+}
+
+/* round three rows */
+.row { position: absolute; left: 60px; width: 210px; height: 34px; }
+.rex { top: 6px; }
+.luna { top: 50px; anchor-name: --first; }
+.fang { top: 92px; }
+.moss { top: 134px; anchor-name: --last; }
+.frame {
+    position: absolute;
+    left: anchor(--first left); right: anchor(--first right);
+    top: anchor(--first top); bottom: anchor(--last bottom);
+    margin: -6px;
+    border: 3px solid #ffd257; border-radius: 12px;
+}
+
+/* at 70% of the bar */
+.bar {
+    position: absolute; left: 20px; right: 20px; top: 110px;
+    height: 26px;
+    anchor-name: --bar;
+}
+.fill { width: 70%; height: 100%; }
+.goal {
+    position: absolute;
+    left: anchor(--bar 70%); bottom: anchor(--bar top);
+    width: 120px; margin-left: -60px; margin-bottom: 8px;
+}
+
+/* from the button to the bottom */
+.sort {
+    position: absolute; left: 60px; top: 8px;
+    width: 210px; height: 44px;
+    anchor-name: --sort;
+}
+.list {
+    position: absolute;
+    left: anchor(--sort left); right: anchor(--sort right);
+    top: anchor(--sort bottom); bottom: 0;
+    margin-top: 8px;
+}
+```
+
+</details>
+
+**Values**
+
+Inside the brackets, write the [name](#anchor-name) of the element to follow, a space, then which of its edges.
+
+| Edge | Which one it is | Try |
+|---|---|---|
+| `top` or `bottom` | that edge, for your own `top` and `bottom` | `top: anchor(--map bottom)` |
+| `left` or `right` | that edge, for your own `left` and `right` | `left: anchor(--map right)` |
+| `center` | half way along | `top: anchor(--map center)` |
+| a percentage | that far along: `0%` is its left or top edge, and `100%` its right or bottom one | `left: anchor(--bar 70%)` |
+| `start` or `self-start` | its left or top edge | `left: anchor(--map start)` |
+| `end` or `self-end` | its right or bottom edge | `left: anchor(--map end)` |
+| `inside` | the same edge as the one you're placing, so the two line up | `top: anchor(--map inside)` |
+| `outside` | the opposite edge, so yours is beside it | `top: anchor(--map outside)` |
+
+| You can also | Try |
+|---|---|
+| leave the name out, to follow the element's [position-anchor](#position-anchor) | `top: anchor(bottom)` |
+| do a sum, such as for a gap | `top: calc(anchor(--map bottom) + 4px)` |
+| add a fallback after a comma, for when no element has that name | `top: anchor(--map bottom, 10px)` |
+
+**How it combines:** the element needs [position](position.md#position): `absolute`. It goes with the other element when
+that one moves or scrolls. If no element has the name and there's no fallback, the line does nothing. So does one that
+mixes the two directions, such as `left: anchor(--map top)`. If the element has a [position-area](#position-area) too,
+that decides where it goes instead.
+
+**Used in:** no guides at the moment
+
+---
+
+## anchor-size()
+
+Copies another element's width or height. It's for a menu that's as wide as its button, or a mark that's as tall as the
+row beside it.
+
+```css
+.menu {
+    position: absolute;
+    position-anchor: --sort;
+    position-area: bottom;
+    width: anchor-size(width);
+}
+```
+
+Without it, the menu is only as wide as its words need. With it, the menu is exactly as wide as the button:
+
+<p><img src="../../../../images/css/reference/layout/positioning/anchor-positioning/anchor-size-function.avif" alt="A Sort by button with a menu of Name and Price under it, twice. With width auto, the menu is much narrower than the button. With width anchor-size(width), they're exactly as wide as each other" width="720"></p>
+
+<details>
+<summary>The CSS in this picture</summary>
+
+Leaving out the text, the backgrounds and the button's round corners:
+
+```css
+.field {
+    position: relative;
+    width: 330px; height: 180px;
+}
+.sort {
+    position: absolute; left: 60px; top: 10px;
+    width: 210px; height: 48px;
+    anchor-name: --sort;
+}
+.menu {
+    position: absolute;
+    position-anchor: --sort; position-area: bottom;
+    margin-top: 8px; padding: 10px; gap: 6px;
+    align-items: center;
+    border: 3px solid #ffd257; border-radius: 12px;
+}
+```
+
+</details>
+
+**Values**
+
+| Value | What it copies | Try |
+|---|---|---|
+| `anchor-size(width)` | the other element's width | `width: anchor-size(width)` |
+| `anchor-size(height)` | its height | `height: anchor-size(height)` |
+| `anchor-size(inline)` or `anchor-size(self-inline)` | its width | `width: anchor-size(inline)` |
+| `anchor-size(block)` or `anchor-size(self-block)` | its height | `height: anchor-size(block)` |
+| `anchor-size()` | whichever goes with the property: its width in `min-width`, and its height in `min-height` | `min-width: anchor-size()` |
+
+| You can also | Try |
+|---|---|
+| name the element to copy, instead of using [position-anchor](#position-anchor) | `width: anchor-size(--sort width)` |
+| do a sum | `width: calc(anchor-size(width) / 2)` |
+| add a fallback after a comma, for when no element has that name | `width: anchor-size(--sort width, 80px)` |
+
+It works in [width](../basics/size.md#width), `height` and their `min-` and `max-` forms, in each side of
+[margin](../basics/spacing.md#margin), and in [top, right, bottom and left](position.md#top).
+
+**How it combines:** the element needs [position](position.md#position): `absolute`. When the other element's size
+changes, this one's does too.
+
+**Used in:** no guides at the moment
