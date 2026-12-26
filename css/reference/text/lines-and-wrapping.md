@@ -241,8 +241,8 @@ The `UIText` is as wide as the card, and its text is in the middle of that width
 | `left` | puts the text against the element's left edge | `text-align: left` |
 | `center` | puts it in the middle | `text-align: center` |
 | `right` | puts it against the right edge | `text-align: right` |
-| `start` | the same as `left` here | `text-align: start` |
-| `end` | the same as `right` here | `text-align: end` |
+| `start` | the left edge, or the right one under `direction: rtl`. The default | `text-align: start` |
+| `end` | the other edge from `start` | `text-align: end` |
 | `justify` | fills each line from edge to edge, except a paragraph's last | `text-align: justify` |
 | `justify-all` | fills every line, the last one too | `text-align: justify-all` |
 
@@ -267,7 +267,7 @@ containers stretch each element to their own width unless [align-items](../layou
   It has one line, so `justify` does nothing there.
 - **At the moment, the code editor doesn't use `text-align`.**
 
-**Default:** `left` · **Inherited:** yes · **Animates:** no
+**Default:** `start` · **Inherited:** yes · **Animates:** no
 
 **Used in:** no guides at the moment
 
