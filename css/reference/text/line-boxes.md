@@ -134,7 +134,8 @@ edges, and the gold frame is the button around it:
 | `trim-end` | below the last line | `text-box-trim: trim-end` |
 | `trim-both` | both | `text-box-trim: trim-both` |
 
-**How it combines:** it works on a `UIText`, not on text boxes or the code editor.
+**How it combines:** set it on a `UIText`, or on a `display: block` container to cut above its first line of text and
+below its last, however many elements are between. It doesn't work on text boxes or the code editor.
 
 **Default:** `none` · **Inherited:** no · **Animates:** no
 
