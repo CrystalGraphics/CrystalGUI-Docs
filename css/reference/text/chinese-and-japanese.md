@@ -609,9 +609,11 @@ reading, write them in turn: 漢, かん, 字, じ.
 leaves above the line, and the line only grows by what doesn't fit. On the first line, it can also reach into the
 container's top padding and the margin above.
 
-**At the moment, one `ruby` element never breaks across two lines.** In a long sentence, give each word a `ruby`
-element of its own, and lines can end between them. The small text also never reaches over the words beside its own, so
-a long reading over a short word leaves room on both sides.
+**A line can end inside a `ruby` element,** between one word with its reading and the next. A word and its reading
+always stay together. A word too long for a whole line wraps above and below its own reading.
+
+**At the moment, the small text never reaches over the words beside its own,** so a long reading over a short word
+leaves room on both sides.
 
 **Used in:** no guides at the moment
 
