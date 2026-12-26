@@ -23,7 +23,7 @@ star, used in six ways:
 <details>
 <summary>The CSS in these pictures</summary>
 
-The first cards have this:
+All six cards share this:
 
 ```css
 .card {
@@ -101,13 +101,34 @@ The first cards have this:
 }
 ```
 
+**The four sizes.** Each lantern is an element of its own, and they're all inside `.row`:
+
+```css
+.row {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 26px;
+    padding: 16px 24px;
+    background: #22262d;
+}
+
+.tiny, .small, .medium, .large {
+    background: url("mymod:textures/gui/lantern.svg");
+}
+
+.tiny { width: 16px; height: 16px; }
+.small { width: 48px; height: 48px; }
+.medium { width: 110px; height: 110px; }
+.large { width: 200px; height: 200px; }
+```
+
 </details>
 
 | To | Where it is |
 |---|---|
 | save a drawing as a file | [Write a file](#write-a-file) |
 | show it as a background, an icon or an element | [Use a file](#use-a-file) |
-| choose what happens when its space has another shape | [Fit a file into its element](#fit-a-file-into-its-element) |
+| choose what happens when its space has another shape | [Fit a drawing into its element](#fit-a-file-into-its-element) |
 | change its colour from your stylesheet | [Colour a file from CSS](#colour-a-file-from-css) |
 | make it move | [Use CSS and animations in a file](#use-css-and-animations-in-a-file) |
 | keep all your icons together | [Keep several drawings in one file](#keep-several-drawings-in-one-file) |
@@ -194,12 +215,25 @@ Save it as `src/main/resources/assets/mymod/textures/gui/lantern.svg`:
 
 ---
 
-## Fit a file into its element
+<a id="fit-a-file-into-its-element"></a>
+## Fit a drawing into its element
 
-`preserveAspectRatio` goes on the `svg`, and says what to do when the element's shape isn't the drawing's. Here, a square
-drawing with a gold edge is in a wide card:
+What if the space is wide, and the drawing is square? How you change that depends on how you show it:
+
+| You show it with | What decides how it fits |
+|---|---|
+| `url()` or `icon()` as a [background](../../css/reference/images/backgrounds.md#background) | [background-size](../../css/reference/images/backgrounds.md#background-size) and [background-position](../../css/reference/images/backgrounds.md#background-position). `cover` fills the space, and cuts off the rest |
+| `new UIImage("…")` | [object-fit](../../css/reference/images/backgrounds.md#object-fit) |
+| an [SvgElement](java.md), with its shapes in Java or from a file | `preserveAspectRatio`, which goes on the `svg` |
+
+**At the moment, the `preserveAspectRatio` on a file's own `svg` only works in an `SvgElement`.** Shown any other way, the file ignores
+it, and it's never stretched.
+
+Here's what it does. Each card is a wide `SvgElement`, and its drawing is a square with a gold edge:
 
 <p><img src="../../images/svg/reference/files/fit.avif" alt="A square drawing of the moon over mountains, in six wide cards: in the middle, on the left, on the right, filling the card with its top and bottom cut off, filling it with only its bottom cut off, and stretched wide" width="880"></p>
+
+This is the fourth one's drawing:
 
 ```xml
 <svg class="card" preserveAspectRatio="xMidYMid slice" viewBox="0 0 120 120">
@@ -224,9 +258,7 @@ It's one of these, or `none`, which stretches the drawing:
   or bottom.
 - **How big it is:** `meet` shows all of it, and `slice` fills the space and cuts off the rest.
 
-If you leave it out, it's `xMidYMid meet`. For a background, [background-size](../../css/reference/images/backgrounds.md#background-size)
-and [background-position](../../css/reference/images/backgrounds.md#background-position) say how big it is and where it goes
-first.
+If you leave it out, it's `xMidYMid meet`.
 
 ---
 
