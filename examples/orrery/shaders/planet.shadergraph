@@ -1,0 +1,393 @@
+{
+  "v": 2,
+  "nodes": [
+    {
+      "id": "terrain",
+      "type": "cg:Procedural/Noise/gradient-noise",
+      "x": 139.7,
+      "y": 367.6,
+      "ports": [
+        {
+          "id": "UV",
+          "dir": "INPUT",
+          "type": "vec2"
+        },
+        {
+          "id": "Scale",
+          "dir": "INPUT",
+          "type": "float"
+        },
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "float"
+        }
+      ],
+      "props": {
+        "Scale": "7.0"
+      }
+    },
+    {
+      "id": "coastline",
+      "type": "cg:Math/Interpolation/smoothstep",
+      "x": 566.2,
+      "y": 350.0,
+      "ports": [
+        {
+          "id": "Edge1",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "Edge2",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "In",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "dynamic"
+        }
+      ],
+      "props": {
+        "Edge1": "0.625",
+        "Edge2": "0.635",
+        "In": "0.5"
+      }
+    },
+    {
+      "id": "sea",
+      "type": "cg:Input/Basic/color",
+      "x": 547.1,
+      "y": 11.8,
+      "ports": [
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "vec4"
+        }
+      ],
+      "props": {
+        "Value": "vec4(0.020, 0.100, 0.350, 1.000)"
+      }
+    },
+    {
+      "id": "land",
+      "type": "cg:Input/Basic/color",
+      "x": 547.1,
+      "y": 180.9,
+      "ports": [
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "vec4"
+        }
+      ],
+      "props": {
+        "Value": "vec4(0.220, 0.520, 0.180, 1.000)"
+      }
+    },
+    {
+      "id": "surface",
+      "type": "cg:Math/Interpolation/lerp",
+      "x": 970.6,
+      "y": 132.4,
+      "ports": [
+        {
+          "id": "A",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "B",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "T",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "dynamic"
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "type": "cg:Procedural/Noise/gradient-noise",
+      "x": 139.7,
+      "y": 801.5,
+      "ports": [
+        {
+          "id": "UV",
+          "dir": "INPUT",
+          "type": "vec2"
+        },
+        {
+          "id": "Scale",
+          "dir": "INPUT",
+          "type": "float"
+        },
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "float"
+        }
+      ],
+      "props": {
+        "Scale": "10.0"
+      }
+    },
+    {
+      "id": "clouds",
+      "type": "cg:Math/Interpolation/smoothstep",
+      "x": 566.2,
+      "y": 805.9,
+      "ports": [
+        {
+          "id": "Edge1",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "Edge2",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "In",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "dynamic"
+        }
+      ],
+      "props": {
+        "Edge1": "0.7",
+        "Edge2": "0.74",
+        "In": "0.5"
+      }
+    },
+    {
+      "id": "planet",
+      "type": "cg:Math/Interpolation/lerp",
+      "x": 1301.5,
+      "y": 632.4,
+      "ports": [
+        {
+          "id": "A",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "B",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "T",
+          "dir": "INPUT",
+          "type": "dynamic"
+        },
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "dynamic"
+        }
+      ],
+      "props": {
+        "B": "vec4(1.0, 1.0, 1.0, 1.0)"
+      }
+    },
+    {
+      "id": "output",
+      "type": "cg:master",
+      "x": 1750.0,
+      "y": 691.2,
+      "ports": [
+        {
+          "id": "Position",
+          "dir": "INPUT",
+          "type": "vec3"
+        },
+        {
+          "id": "BaseColor",
+          "dir": "INPUT",
+          "type": "vec3"
+        },
+        {
+          "id": "Alpha",
+          "dir": "INPUT",
+          "type": "float"
+        },
+        {
+          "id": "AlphaClipThreshold",
+          "dir": "INPUT",
+          "type": "float"
+        }
+      ],
+      "props": {
+        "Alpha": "1.0",
+        "AlphaClipThreshold": "0.0"
+      }
+    },
+    {
+      "id": "cover",
+      "type": "cg:property",
+      "x": 139.7,
+      "y": 1226.5,
+      "ports": [
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "float"
+        }
+      ],
+      "props": {
+        "propertyId": "cloudCover"
+      }
+    },
+    {
+      "id": "white",
+      "type": "cg:Input/Basic/color",
+      "x": 948.5,
+      "y": 625.0,
+      "ports": [
+        {
+          "id": "Out",
+          "dir": "OUTPUT",
+          "type": "vec4"
+        }
+      ],
+      "props": {
+        "Value": "vec4(1.000, 1.000, 1.000, 1.000)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": {
+        "n": "terrain",
+        "p": "Out"
+      },
+      "to": {
+        "n": "coastline",
+        "p": "In"
+      }
+    },
+    {
+      "from": {
+        "n": "sea",
+        "p": "Out"
+      },
+      "to": {
+        "n": "surface",
+        "p": "A"
+      }
+    },
+    {
+      "from": {
+        "n": "land",
+        "p": "Out"
+      },
+      "to": {
+        "n": "surface",
+        "p": "B"
+      }
+    },
+    {
+      "from": {
+        "n": "coastline",
+        "p": "Out"
+      },
+      "to": {
+        "n": "surface",
+        "p": "T"
+      }
+    },
+    {
+      "from": {
+        "n": "sky",
+        "p": "Out"
+      },
+      "to": {
+        "n": "clouds",
+        "p": "In"
+      }
+    },
+    {
+      "from": {
+        "n": "cover",
+        "p": "Out"
+      },
+      "to": {
+        "n": "clouds",
+        "p": "Edge1"
+      }
+    },
+    {
+      "from": {
+        "n": "surface",
+        "p": "Out"
+      },
+      "to": {
+        "n": "planet",
+        "p": "A"
+      }
+    },
+    {
+      "from": {
+        "n": "clouds",
+        "p": "Out"
+      },
+      "to": {
+        "n": "planet",
+        "p": "T"
+      }
+    },
+    {
+      "from": {
+        "n": "planet",
+        "p": "Out"
+      },
+      "to": {
+        "n": "output",
+        "p": "BaseColor"
+      }
+    },
+    {
+      "from": {
+        "n": "white",
+        "p": "Out"
+      },
+      "to": {
+        "n": "planet",
+        "p": "B"
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "cloudCover",
+      "name": "Cloud cover",
+      "ref": "_CloudCover",
+      "type": "float",
+      "def": "0.7",
+      "exposed": true
+    }
+  ],
+  "settings": {
+    "shader.vertexFormat": "spatial"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "cgui": 2,
+  "stylesheets": [
+    "saturn.css"
+  ],
+  "root": {
+    "kind": "element",
+    "id": "root",
+    "children": [
+      {
+        "kind": "element",
+        "id": "card",
+        "children": [
+          {
+            "kind": "element",
+            "id": "planet",
+            "children": [
+              {
+                "kind": "element",
+                "id": "ring-back"
+              },
+              {
+                "kind": "element",
+                "id": "globe"
+              },
+              {
+                "kind": "element",
+                "id": "ring-front"
+              }
+            ]
+          },
+          {
+            "kind": "element",
+            "id": "title",
+            "children": [
+              {
+                "kind": "text",
+                "class": "saturn",
+                "state": {
+                  "text": "Saturn"
+                }
+              },
+              {
+                "kind": "text",
+                "class": "place",
+                "state": {
+                  "text": "Sixth from the Sun"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "element",
+            "id": "facts",
+            "children": [
+              {
+                "kind": "element",
+                "id": "year",
+                "class": "fact",
+                "children": [
+                  {
+                    "kind": "element",
+                    "id": "year-value",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "class": "value",
+                        "state": {
+                          "text": "29.5"
+                        }
+                      },
+                      {
+                        "kind": "text",
+                        "class": "unit",
+                        "state": {
+                          "text": "years"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "text",
+                    "class": "name",
+                    "state": {
+                      "text": "to go round the Sun"
+                    }
+                  }
+                ]
+              },
+              {
+                "kind": "element",
+                "id": "day",
+                "class": "fact",
+                "children": [
+                  {
+                    "kind": "element",
+                    "id": "day-value",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "class": "value",
+                        "state": {
+                          "text": "10.7"
+                        }
+                      },
+                      {
+                        "kind": "text",
+                        "class": "unit",
+                        "state": {
+                          "text": "hours"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "text",
+                    "class": "name",
+                    "state": {
+                      "text": "to turn once"
+                    }
+                  }
+                ]
+              },
+              {
+                "kind": "element",
+                "id": "width",
+                "class": "fact",
+                "children": [
+                  {
+                    "kind": "element",
+                    "id": "width-value",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "class": "value",
+                        "state": {
+                          "text": "120,500"
+                        }
+                      },
+                      {
+                        "kind": "text",
+                        "class": "unit",
+                        "state": {
+                          "text": "km"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "text",
+                    "class": "name",
+                    "state": {
+                      "text": "across"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "element",
+            "id": "controls",
+            "children": [
+              {
+                "kind": "element",
+                "id": "moons-row",
+                "children": [
+                  {
+                    "kind": "text",
+                    "class": "label",
+                    "state": {
+                      "text": "Moons"
+                    }
+                  },
+                  {
+                    "kind": "switch",
+                    "id": "moons",
+                    "attrs": {
+                      "focus-policy": "CLICK"
+                    },
+                    "state": {
+                      "checked": true
+                    }
+                  }
+                ]
+              },
+              {
+                "kind": "element",
+                "id": "tilt-row",
+                "children": [
+                  {
+                    "kind": "text",
+                    "class": "label",
+                    "state": {
+                      "text": "Ring tilt"
+                    }
+                  },
+                  {
+                    "kind": "slider",
+                    "id": "tilt",
+                    "attrs": {
+                      "focus-policy": "CLICK"
+                    },
+                    "state": {
+                      "min": 0.0,
+                      "max": 1.0,
+                      "step": 0.0,
+                      "value": 0.6
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
