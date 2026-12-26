@@ -1,0 +1,9 @@
+# What a reader's mod makes when it runs
+build/
+.gradle/
+run/
+runs/
+
+# An editor's own files
+.idea/
+.vscode/

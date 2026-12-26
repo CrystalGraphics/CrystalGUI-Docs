@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+*.avif binary
+*.webp binary
+*.png  binary
+*.jar  binary
+*.ttf  binary
+*.bat  text eol=crlf
