@@ -110,7 +110,8 @@ A **length** is a distance, such as how wide an element is or how much space is 
 | `ch` | how wide a `0` is in the element's own font, so `20ch` fits about 20 letters. In IBM Plex Sans it's `0.6em`, so on `20px` text it's `12px` | `20ch` |
 | `ex` | how tall a small `x` is in the element's own font. In IBM Plex Sans that's just over half an `em`, so on `20px` text it's about `10px` | `2ex` |
 | `cap`, `ic` | `0.7em`, about the height of a capital letter, and `1em` | `2cap` |
-| `lh`, `rlh` | a line of text, counted as `1.2em`, or `1.2rem` for `rlh`, whatever [line-height](../text/lines-and-wrapping.md#line-height) says | `3lh` |
+| `lh` | the height of one line of the element's own text, as its [line-height](../text/lines-and-wrapping.md#line-height) says. On `20px` text with `line-height: 1.5`, `1lh` is `30px`, so `height: 3lh` leaves room for three lines | `3lh` |
+| `rlh` | `1.2rem`, whatever the root element's `line-height` is | `2rlh` |
 | `cqw`, `cqh` | a percentage of a panel around the element: `1cqw` is a hundredth of its width. [Sizes from a panel](#sizes-from-a-panel) has more | `50cqw` |
 | `vw`, `vh` | a percentage of your app's window: `1vw` is a hundredth of its width, and `1vh` of its height. [Sizes from the window](#sizes-from-the-window) has more | `50vw` |
 | `vmin`, `vmax` | the same, of whichever of the window's width and height is smaller or larger | `10vmin` |

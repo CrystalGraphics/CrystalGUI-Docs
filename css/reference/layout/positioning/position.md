@@ -200,15 +200,16 @@ Leaving out the background and the captions:
 | `absolute` | the element leaves the line, takes no room in it, and is placed against the edges of its container | `position: absolute` |
 | `sticky` | the element scrolls with the others until it reaches an edge of the view, then stays there | `position: sticky` |
 | `fixed` | the element is placed against the edges of the screen, and nothing scrolls it | `position: fixed` |
+| `static` | the element stays in line, and [top](#top), [left](#top), the others and [z-index](stacking.md#z-index) do nothing to it. An absolute element inside it skips it, and is placed against a container further up | `position: static` |
 
 **How it combines:**
 
-- **An absolute element is placed against its own container,** the element it's directly inside. On the web it can be
-  an element further up.
+- **An absolute element is placed against its own container,** the element it's directly inside. If that container is
+  `static`, it's placed against the nearest one further up that isn't. On the web that happens more often, because
+  every element there starts out `static`.
 - An absolute element is only as big as its contents, unless you set its size or two opposite edges.
-- The web's `static` doesn't exist here.
 - <a id="position-scheme"></a>**`position` sets two properties:** this one, and `position-scheme`, which remembers
-  whether you wrote `sticky` or `fixed`, and is `none` for the others. Write `position`, never `position-scheme`.
+  whether you wrote `static`, `sticky` or `fixed`, and is `none` for the others. Write `position`, never `position-scheme`.
 
 **Default:** `relative`. The web starts at `static` · **Inherited:** no · **Animates:** no
 
