@@ -1,0 +1,22 @@
+modLoader = "lowcodefml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "gatefold"
+version = "1.0.0"
+displayName = "Gatefold"
+
+[[dependencies.gatefold]]
+modId = "crystalgui"
+mandatory = true
+versionRange = "[0.0.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.gatefold]]
+modId = "crystalgraphics"
+mandatory = true
+versionRange = "[0.0.1,)"
+ordering = "AFTER"
+side = "BOTH"

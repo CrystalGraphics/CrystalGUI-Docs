@@ -1,0 +1,936 @@
+/* Gatefold: a music player whose window takes the colour of the album that's open */
+
+@font-face {
+    font-family: "Hanken Grotesk";
+    src: url("gatefold:ui/fonts/HankenGrotesk.ttf");
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: "Newsreader";
+    src: url("gatefold:ui/fonts/Newsreader.ttf");
+    font-weight: 200 800;
+}
+
+/* The page changes these two for each album, and they fade from one album's to the next's */
+@property --page {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #0d0d0d;
+}
+
+@property --ink {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #ffffff;
+}
+
+/* How far the flood has reached */
+@property --flood {
+    syntax: "<length>";
+    inherits: false;
+    initial-value: 0px;
+}
+
+.page {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    color: var(--ink);
+    background-color: var(--page);
+    font-family: "Hanken Grotesk";
+    transition: --page 0.5s ease-out, --ink 0.5s ease-out;
+}
+
+.page * {
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.page text {
+    color: inherit;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+    color: inherit;
+}
+
+.gap {
+    flex-grow: 1;
+}
+
+.names {
+    flex-grow: 1;
+    width: 0;
+}
+
+.names text {
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.names .song {
+    font-weight: 700;
+}
+
+.by {
+    opacity: 0.75;
+}
+
+.cover {
+    flex-shrink: 0;
+    background: var(--cover) center / cover;
+}
+
+/* Buttons that are only an icon */
+
+.page .tool {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    color: var(--ink);
+    transition: scale 0.15s ease-out, opacity 0.15s;
+}
+
+.page .tool:hover {
+    scale: 1.12;
+}
+
+.page .tool:active {
+    scale: 0.94;
+}
+
+.page .tool:disabled {
+    opacity: 0.35;
+}
+
+.page .tool.chosen, .singing .sing {
+    background-color: var(--ink);
+    color: var(--page);
+}
+
+/* One view at a time, above the bar */
+
+.view {
+    position: relative;
+    width: 100%;
+    height: 0;
+    flex-grow: 1;
+}
+
+/* The wall */
+
+.wall {
+    width: 100%;
+    height: 100%;
+    background-color: #0d0d0d;
+    color: #ffffff;
+}
+
+.top {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    height: 72px;
+    padding: 0 28px;
+}
+
+.page .name, .page .count {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.count {
+    margin-left: -10px;
+    opacity: 0.5;
+}
+
+.page .sort {
+    height: 34px;
+    padding: 0 4px;
+    border: none;
+    background: none;
+    color: #c4c4c4;
+}
+
+.page .sort:hover {
+    color: #ffffff;
+}
+
+.find {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.page .search {
+    --field-placeholder: #c4c4c4;
+    width: 54px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    outline: none;
+    background: none;
+    color: #ffffff;
+}
+
+.page .search:focus, .page .search:not(:blank) {
+    width: 160px;
+}
+
+.scroller {
+    scrollbar-width: none;
+    width: 100%;
+    height: 0;
+    flex-grow: 1;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    width: 100%;
+}
+
+.tile {
+    position: relative;
+    aspect-ratio: 1;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.tile.away {
+    display: none;
+}
+
+.tile .cover {
+    width: 100%;
+    height: 100%;
+}
+
+.over {
+    position: absolute;
+    inset: 0;
+    flex-direction: row;
+    align-items: flex-end;
+    padding: 14px;
+    background: linear-gradient(0deg, rgb(0 0 0 / 0.85), rgb(0 0 0 / 0) 65%);
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.tile:hover .over, .tile:focus-visible .over {
+    opacity: 1;
+}
+
+.over .go {
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #0d0d0d;
+    scale: 0.7;
+    transition: scale 0.25s spring(0.4);
+}
+
+.tile:hover .over .go {
+    scale: 1;
+}
+
+/* The bars leave before the name comes */
+.playing:hover .over {
+    transition-delay: 0.1s;
+}
+
+.go svg:nth-child(2), .playing .go svg:first-child {
+    display: none;
+}
+
+.playing .go svg:nth-child(2) {
+    display: block;
+}
+
+/* The cover takes off without its name and button */
+.leaving .last .over, .leaving .last .on {
+    opacity: 0;
+    transition: none;
+}
+
+.on {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #0d0d0d;
+    color: #ffffff;
+    opacity: 0;
+    transition: opacity 0.2s 0.2s;
+}
+
+.playing .on {
+    opacity: 1;
+}
+
+.tile:hover .on {
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+/* Three bars that move while a song plays */
+
+.bars {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 2px;
+    width: 13px;
+    height: 13px;
+}
+
+.bars > * {
+    width: 3px;
+    height: 100%;
+    background-color: currentColor;
+    transform-origin: bottom;
+    animation: bounce 0.9s ease-in-out infinite alternate;
+}
+
+.bar-1 { animation-duration: 0.62s; }
+.bar-2 { animation-duration: 0.47s; animation-delay: -0.3s; }
+.bar-3 { animation-duration: 0.71s; animation-delay: -0.5s; }
+
+.paused .bars > * {
+    animation-play-state: paused;
+}
+
+@keyframes bounce {
+    from { transform: scaleY(0.25); }
+    to { transform: scaleY(1); }
+}
+
+/* An album */
+
+.album {
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    background-color: var(--page);
+}
+
+.art {
+    height: 100%;
+    aspect-ratio: 1;
+}
+
+.side {
+    flex-grow: 1;
+    width: 0;
+    padding: 20px 28px 0 36px;
+}
+
+.page .title {
+    margin-top: 16px;
+    font-size: 46px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    white-space: normal;
+    text-raster: bitmap;
+}
+
+.page .artist {
+    margin-top: 8px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.actions {
+    flex-direction: row;
+    align-items: center;
+    margin: 18px 0 16px;
+}
+
+.page .play {
+    height: 44px;
+    padding: 0 22px 0 16px;
+    gap: 8px;
+    border: none;
+    border-radius: 22px;
+    background-color: var(--ink);
+    color: var(--page);
+    font-weight: 700;
+    transition: scale 0.15s ease-out;
+}
+
+.page .play:hover {
+    scale: 1.04;
+}
+
+.facts {
+    opacity: 0.75;
+}
+
+.album .scroller {
+    width: calc(100% + 24px);
+    margin: 0 -12px;
+}
+
+.row {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    height: 37px;
+    padding: 0 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.row::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    top: 0;
+    height: 1px;
+    background-color: color-mix(in srgb, var(--ink) 16%, transparent);
+}
+
+.row:hover {
+    background-color: color-mix(in srgb, var(--ink) 9%, transparent);
+}
+
+.number, .row .bars {
+    width: 22px;
+}
+
+.number {
+    opacity: 0.8;
+}
+
+.row .bars, .current .number {
+    display: none;
+}
+
+.current .bars {
+    display: flex;
+}
+
+.row .song {
+    flex-grow: 1;
+    width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.current .song {
+    font-weight: 800;
+}
+
+.time {
+    font-variant-numeric: tabular-nums;
+    opacity: 0.88;
+}
+
+/* The words */
+
+.words {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    font-family: "Newsreader";
+}
+
+/* Darker at the left, where the words are, and at the bottom, where the bar is */
+.photo {
+    position: absolute;
+    inset: 0 0 -88px;
+    background:
+        linear-gradient(0deg, rgb(8 7 6 / 0.88), rgb(8 7 6 / 0) 34%),
+        linear-gradient(90deg, rgb(8 7 6 / 0.86), rgb(8 7 6 / 0.72) 42%, rgb(8 7 6 / 0) 76%),
+        var(--photo) 60% 50% / cover;
+}
+
+.words .tool {
+    position: absolute;
+    left: 28px;
+    top: 20px;
+}
+
+/* Every line is 146 pixels high. The one being sung is always second from the top */
+.window {
+    position: absolute;
+    left: 40px;
+    top: 148px;
+    width: 1000px;
+    height: 438px;
+    isolation: isolate;
+}
+
+.lines {
+    translate: 0 calc((1 - var(--line, -1)) * 146px);
+    transition: translate 0.7s cubic-bezier(0.3, 0, 0.1, 1);
+}
+
+.page .line {
+    height: 146px;
+    font-size: 58px;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    white-space: pre;
+    text-raster: bitmap;
+    opacity: 0;
+    transition: opacity 0.7s;
+}
+
+.page .line.before { opacity: 0.6; }
+.page .line.sung { opacity: 1; }
+.page .line.after { opacity: 0.66; }
+
+/* The bar */
+
+.bar {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 500px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 28px;
+    width: 100%;
+    height: 88px;
+    padding: 0 28px;
+    background-color: var(--page);
+}
+
+.singing .bar {
+    background: none;
+}
+
+.now {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+}
+
+.thumb .cover {
+    width: 52px;
+    height: 52px;
+}
+
+.middle {
+    gap: 5px;
+}
+
+.controls, .scrub, .extras {
+    flex-direction: row;
+    align-items: center;
+}
+
+.controls {
+    justify-content: center;
+    gap: 10px;
+}
+
+.page .bar .go {
+    width: 40px;
+    height: 40px;
+    margin: 0 4px;
+    background-color: var(--ink);
+    color: var(--page);
+}
+
+.scrub {
+    gap: 10px;
+}
+
+.page .scrub .time {
+    width: 42px;
+    font-size: 14px;
+    text-align: right;
+}
+
+.page .scrub .end {
+    text-align: left;
+}
+
+.extras {
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.page slider {
+    height: 16px;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.page slider::part(fill) {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--ink);
+}
+
+.page slider::part(spacer) {
+    height: 4px;
+    border-radius: 2px;
+    background: color-mix(in srgb, var(--ink) 22%, transparent);
+}
+
+.page slider::part(thumb) {
+    width: 12px;
+    height: 12px;
+    margin: 0 -6px;
+    border: none;
+    border-radius: 50%;
+    background: var(--ink);
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.page slider:hover::part(thumb), .page slider:focus-visible::part(thumb) {
+    opacity: 1;
+}
+
+.position {
+    flex-grow: 1;
+    width: 0;
+}
+
+.volume {
+    width: 96px;
+}
+
+/* Behind the small cover, where nobody sees it */
+.ahead {
+    position: absolute;
+    z-index: -1;
+    left: 50px;
+    bottom: 44px;
+    width: 1px;
+    height: 1px;
+    background: var(--photo) center / cover;
+}
+
+/* The queue. --queue goes from 0, shut, to 1, open */
+
+.drawer {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    right: 0;
+    bottom: 88px;
+    width: 568px;
+    background-color: var(--ink);
+    color: var(--page);
+    animation: drawer linear both;
+    animation-timeline: --queue;
+}
+
+@keyframes drawer {
+    from { translate: 100% 0; visibility: hidden; }
+    1% { visibility: visible; }
+    to { translate: 0 0; }
+}
+
+.head {
+    flex-direction: row;
+    align-items: center;
+    height: 72px;
+    padding: 0 20px 0 36px;
+    cursor: grab;
+}
+
+.page .heading {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.drawer .tool {
+    color: var(--page);
+}
+
+.page .next-up {
+    height: 56px;
+    padding: 20px 36px 0;
+}
+
+.now-playing {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    height: 64px;
+    padding: 0 28px 0 36px;
+}
+
+/* The songs fade out at the bottom, so none of them is cut in half. The list is longer by as much, so the last one can clear it */
+.drawer .scroller {
+    mask: linear-gradient(0deg, transparent 12px, black 76px);
+}
+
+.list {
+    position: relative;
+    height: calc(var(--songs) * 60px + 76px);
+}
+
+.queued {
+    position: absolute;
+    left: 24px;
+    right: 16px;
+    top: 0;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    height: 60px;
+    padding: 0 12px;
+    border-radius: 4px;
+    background-color: var(--ink);
+    translate: 0 calc(var(--place) * 60px);
+    transition: translate 0.35s spring(0.15), scale 0.2s, box-shadow 0.2s;
+    cursor: grab;
+}
+
+.queued .cover, .now-playing .cover {
+    width: 44px;
+    height: 44px;
+}
+
+.queued.held {
+    z-index: 1;
+    translate: 0 calc(var(--top) * 1px);
+    scale: 1.03;
+    box-shadow: 0 10px 28px rgb(0 0 0 / 0.45);
+    transition: scale 0.2s, box-shadow 0.2s;
+}
+
+/* From the wall to an album: the cover flies to its place, and the album's colour floods the window from where the cover was */
+
+.tile.last .cover, .art {
+    view-transition-name: cover;
+}
+
+.side {
+    view-transition-name: side;
+    isolation: isolate;
+}
+
+::view-transition-group(*) {
+    animation-duration: 0.65s;
+    animation-timing-function: cubic-bezier(0.3, 0, 0.1, 1);
+}
+
+::view-transition-old(cover), ::view-transition-new(cover) {
+    height: 100%;
+}
+
+/* Opening: the picture of the wall melts away from where the cover was, with the album behind it. The edge is 700 pixels
+   soft, so the colour spreads like light and not like a circle */
+:root:active-view-transition-type(open)::view-transition-old(root) {
+    mask: radial-gradient(circle at var(--flood-x) var(--flood-y), transparent var(--flood), black calc(var(--flood) + 700px));
+    animation: flood 0.65s cubic-bezier(0.4, 0, 0.4, 1) both;
+}
+
+/* Closing: the picture of the album melts back to the same place */
+:root:active-view-transition-type(close)::view-transition-old(root) {
+    mask: radial-gradient(circle at var(--flood-x) var(--flood-y), black var(--flood), transparent calc(var(--flood) + 700px));
+    animation: flood 0.6s cubic-bezier(0.4, 0, 0.4, 1) reverse both;
+}
+
+@keyframes flood {
+    from { --flood: -700px; }
+    to { --flood: 1100px; }
+}
+
+/* The songs stay out of the way until the colour has settled, and come in without moving */
+:root:active-view-transition-type(open)::view-transition-new(side) {
+    animation: show 0.4s 0.45s ease-out both;
+}
+
+:root:active-view-transition-type(close)::view-transition-old(side) {
+    animation: show 0.15s reverse both;
+}
+
+@keyframes show {
+    from { opacity: 0; }
+}
+
+/* From an album to its song's words, and back with "hush". The wide picture behind the words is more of the painting on the
+   cover, so the two move as one: PlayerPage works out where each has to be to lie exactly over the other. The songs leave,
+   the painting grows, and the cover fades off the wide picture under it, taking the title with it */
+
+@property --edge {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --start {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --floor {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 0%;
+}
+
+::view-transition {
+    overflow: hidden;
+}
+
+:root:active-view-transition-type(words) .photo, :root:active-view-transition-type(hush) .photo {
+    view-transition-name: cover;
+}
+
+:root:active-view-transition-type(words) .window, :root:active-view-transition-type(hush) .window,
+:root:active-view-transition-type(next) .window {
+    view-transition-name: lines;
+}
+
+:root:active-view-transition-type(words) .bar, :root:active-view-transition-type(hush) .bar {
+    view-transition-name: bar;
+}
+
+/* The pictures move, and not the group they're in */
+:root:active-view-transition-type(words)::view-transition-group(cover),
+:root:active-view-transition-type(hush)::view-transition-group(cover) {
+    animation: none;
+}
+
+:root:active-view-transition-type(words)::view-transition-old(cover),
+:root:active-view-transition-type(hush)::view-transition-old(cover),
+:root:active-view-transition-type(words)::view-transition-new(cover),
+:root:active-view-transition-type(hush)::view-transition-new(cover) {
+    mix-blend-mode: normal;
+    transform-origin: 0 0;
+    mask: linear-gradient(90deg, transparent, black var(--start), black var(--edge), transparent calc(var(--edge) + 40%));
+}
+
+:root:active-view-transition-type(words)::view-transition-old(cover), :root:active-view-transition-type(hush)::view-transition-new(cover) {
+    z-index: 1;
+    width: var(--art-size);
+    height: var(--art-size);
+}
+
+:root:active-view-transition-type(words)::view-transition-new(cover), :root:active-view-transition-type(hush)::view-transition-old(cover) {
+    width: var(--photo-width);
+    height: var(--photo-height);
+    mask:
+        linear-gradient(90deg, black var(--edge), transparent calc(var(--edge) + 40%)),
+        linear-gradient(0deg, transparent, black var(--floor));
+    mask-composite: intersect;
+}
+
+:root:active-view-transition-type(words)::view-transition-old(cover) {
+    animation: art 0.8s 0.12s cubic-bezier(0.45, 0, 0.2, 1) both, sides 0.8s 0.12s ease-in-out both, hide 0.42s 0.38s ease-in-out both;
+}
+
+:root:active-view-transition-type(words)::view-transition-new(cover) {
+    animation: photo 0.8s 0.12s cubic-bezier(0.45, 0, 0.2, 1) both, soften 0.8s 0.12s ease-in-out both, show 0.15s 0.12s both;
+}
+
+:root:active-view-transition-type(hush)::view-transition-old(cover) {
+    animation: photo 0.7s cubic-bezier(0.2, 0, 0.45, 1) reverse both, soften 0.7s ease-in-out both, hide 0.15s 0.55s both;
+}
+
+:root:active-view-transition-type(hush)::view-transition-new(cover) {
+    animation: art 0.7s cubic-bezier(0.2, 0, 0.45, 1) reverse both, sides 0.7s ease-in-out reverse both, show 0.4s 0.05s ease-in-out both;
+}
+
+@keyframes art {
+    to { translate: var(--art-x) var(--art-y); scale: var(--art-scale); }
+}
+
+@keyframes photo {
+    from { translate: var(--photo-x) var(--photo-y); scale: var(--photo-scale); }
+}
+
+@keyframes soften {
+    30% { --edge: 60%; --floor: 60%; }
+    60% { --edge: 60%; --floor: 40%; }
+}
+
+@keyframes sides {
+    40%, to { --start: 45%; --edge: 60%; }
+}
+
+:root:active-view-transition-type(words)::view-transition-old(root),
+:root:active-view-transition-type(hush)::view-transition-old(root),
+:root:active-view-transition-type(words)::view-transition-old(bar),
+:root:active-view-transition-type(hush)::view-transition-old(bar) {
+    animation: hide 0.7s 0.1s ease-in-out both;
+}
+
+:root:active-view-transition-type(words)::view-transition-new(bar),
+:root:active-view-transition-type(hush)::view-transition-new(bar) {
+    animation: show 0.7s 0.1s ease-in-out both;
+}
+
+:root:active-view-transition-type(words)::view-transition-old(side),
+:root:active-view-transition-type(hush)::view-transition-old(side),
+:root:active-view-transition-type(words)::view-transition-old(lines),
+:root:active-view-transition-type(hush)::view-transition-old(lines) {
+    animation: hide 0.16s ease-out both;
+}
+
+:root:active-view-transition-type(words)::view-transition-new(side),
+:root:active-view-transition-type(hush)::view-transition-new(side),
+:root:active-view-transition-type(words)::view-transition-new(lines),
+:root:active-view-transition-type(hush)::view-transition-new(lines) {
+    animation: show 0.4s 0.75s ease-out both;
+}
+
+@keyframes hide {
+    to { opacity: 0; }
+}
+
+/* From one song's words to the next's: the first picture goes dark, and then the second comes up */
+
+:root:active-view-transition-type(next) .photo {
+    view-transition-name: photo;
+}
+
+:root:active-view-transition-type(next) .bar {
+    view-transition-name: bar;
+}
+
+:root:active-view-transition-type(next) .words .tool {
+    view-transition-name: back;
+}
+
+:root:active-view-transition-type(next)::view-transition-old(photo) {
+    animation: hide 0.5s ease-in both;
+}
+
+:root:active-view-transition-type(next)::view-transition-new(photo) {
+    animation: show 0.8s 0.4s ease-out both;
+}
+
+:root:active-view-transition-type(next)::view-transition-old(lines) {
+    animation: hide 0.3s ease-out both;
+}
+
+:root:active-view-transition-type(next)::view-transition-new(lines) {
+    animation: show 0.5s 0.6s ease-out both;
+}
+
+/* Sorting: every cover goes to its new place */
+
+:root:active-view-transition-type(sort) .tile {
+    view-transition-name: match-element;
+}
