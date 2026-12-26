@@ -68,7 +68,6 @@ changes. You can delete the line or leave it.
 | <a id="contain-intrinsic-width"></a>`contain-intrinsic-width` | CrystalGUI measures contents as they are, so it never needs an estimated size |
 | <a id="continue"></a>`continue` | [line-clamp](text/lines-and-wrapping.md#line-clamp) does this job on its own |
 | <a id="dynamic-range-limit"></a>`dynamic-range-limit` | it limits how bright an HDR picture can get on a web page |
-| <a id="flex-line-count"></a>`flex-line-count` | a flexbox decides how many lines it needs itself |
 | <a id="forced-color-adjust"></a>`forced-color-adjust` | it opts out of a system's high-contrast colours. Players choose a theme here |
 | <a id="frame-sizing"></a>`frame-sizing` | it sizes an embedded web page |
 | <a id="image-orientation"></a>`image-orientation` | it turns a photo the way up its file says it was taken |

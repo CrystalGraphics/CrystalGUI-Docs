@@ -386,11 +386,12 @@ Leaving out the background and the captions:
 | `flex-end` | at the bottom of a row, or the right of a column | `align-items: flex-end` |
 | `baseline` | in a row, the letters of each element's first line of text stand on one line | `align-items: baseline` |
 | `start`, `end` | the same as `flex-start` and `flex-end`, where the direction isn't reversed | `align-items: end` |
-| `self-start`, `self-end` | the same as `start` and `end` | `align-items: self-end` |
+| `self-start`, `self-end` | the start or the end by each element's own [direction](../../logical-properties.md#direction), not the container's | `align-items: self-end` |
 | `flow-start`, `flow-end` | the same as `flex-start` and `flex-end` | `align-items: flow-end` |
-| `last baseline` | the same as `end` | `align-items: last baseline` |
+| `last baseline` | in a row, the letters of each element's **last** line of text stand on one line | `align-items: last baseline` |
 
-- **`safe` or `unsafe` can go before a position,** such as `safe center`. CrystalGUI reads it, and it changes nothing.
+- **`safe` can go before a position,** such as `safe center`. If an element is too big for its line, it starts at the
+  start instead, so its beginning is never cut off. `unsafe` keeps it where you asked, as when you leave both out.
 
 **How it combines:**
 
@@ -660,10 +661,38 @@ Leaving out the background and the captions:
 | `nowrap` | one line, however long it gets | `flex-wrap: nowrap` |
 | `wrap` | new lines below a row, or to the right of a column | `flex-wrap: wrap` |
 | `wrap-reverse` | new lines above, or to the left | `flex-wrap: wrap-reverse` |
+| `balance` | wraps as `wrap` does, and shares the elements out so that the lines are about as long as each other. Seven elements that would make lines of 6 and 1 make 4 and 3 | `flex-wrap: balance` |
+| `wrap-reverse balance` | the same, with new lines above or to the left | `flex-wrap: wrap-reverse balance` |
 
 **How it combines:** [align-content](#align-content) spreads the lines, and [gap](#gap) keeps them apart.
 
 **Default:** `nowrap` · **Inherited:** no · **Animates:** no
+
+---
+
+## flex-line-count
+
+Sets the fewest lines that a container with [flex-wrap](#flex-wrap): `balance` makes.
+
+```css
+.inventory {
+    flex-direction: row;
+    flex-wrap: balance;
+    flex-line-count: 2;
+}
+```
+
+Six elements that would all fit on one line go onto two lines of three.
+
+**Values**
+
+| Value | What it does | Try |
+|---|---|---|
+| A whole number, from `1` | at least that many lines. It makes more if they don't fit | `flex-line-count: 3` |
+
+**How it combines:** it does nothing without `balance`.
+
+**Default:** `1` · **Inherited:** no · **Animates:** no
 
 ---
 

@@ -1082,8 +1082,8 @@ Leaving out the background and the captions:
 | `start` | each is as wide as its contents, at the left of its cell | `justify-items: start` |
 | `center` | each is as wide as its contents, in the middle | `justify-items: center` |
 | `end` | each is as wide as its contents, at the right | `justify-items: end` |
-| `flex-start`, `self-start` | the same as `start` | `justify-items: self-start` |
-| `flex-end`, `self-end` | the same as `end` | `justify-items: flex-end` |
+| `flex-start`, `flex-end` | the same as `start` and `end` | `justify-items: flex-end` |
+| `self-start`, `self-end` | the start or the end by each element's own [direction](../../logical-properties.md#direction), not the grid's | `justify-items: self-start` |
 | `baseline` | the same as `start`. Across a cell there's no line of letters to share: `baseline` lines letters up going **down** a cell, in [align-items](flexbox.md#align-items) | `justify-items: baseline` |
 
 **How it combines:**
