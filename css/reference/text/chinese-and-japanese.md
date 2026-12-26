@@ -1,6 +1,6 @@
 ---
 title: Chinese and Japanese text
-description: Every value for where Chinese and Japanese lines end, the room round their characters and punctuation, and the marks that stress them.
+description: Every value for where Chinese and Japanese lines end, the room round their characters and punctuation, the marks that stress them, and ruby, the small reading above a word.
 sidebar_position: 6
 kind: reference
 ---
@@ -59,6 +59,9 @@ Each label is the CSS that's different in that panel. The `UIText`'s own edges a
 | [text-emphasis-style](#text-emphasis-style) | chooses the mark |
 | [text-emphasis-color](#text-emphasis-color) | sets the marks' colour |
 | [text-emphasis-position](#text-emphasis-position) | puts them over or under |
+| [display: ruby](#display-ruby-and-ruby-text) | writes small text above a word, such as how to read it |
+| [ruby-position](#ruby-position) | puts the small text over or under |
+| [ruby-align](#ruby-align) | lines up whichever of the two is narrower |
 
 ---
 
@@ -558,5 +561,105 @@ The pictures here have this CSS, as well as the CSS in their labels:
 **How it combines:** it always sets both properties. To change one and keep the other, write that property itself.
 
 **Default:** `auto` · **Inherited:** yes · **Animates:** no
+
+**Used in:** no guides at the moment
+
+---
+
+### display: ruby and ruby-text
+
+Ruby is small text above a word that says how to read it. Japanese books and games print it over hard characters, so
+readers who don't know a character can still say the word. `display: ruby` makes an element hold such a word, and
+`display: ruby-text` makes an element inside it the small text above.
+
+Here, かんじ is how to read the word 漢字, which means *Chinese characters*:
+
+```java
+UIElement line = new UIElement().addClass("line");
+UIElement word = new UIElement().addClass("word");
+word.append(new UIText("漢字"));
+word.append(new UIText("かんじ").addClass("reading"));
+line.append(new UIText("この"));
+line.append(word);
+line.append(new UIText("は難しい"));
+```
+
+```css
+.line {
+    display: block;
+}
+
+.word {
+    display: ruby;
+}
+
+.reading {
+    display: ruby-text;
+    font-size: 50%;
+    line-height: normal;
+}
+```
+
+The reading sits over 漢字, centred, at half its size, and the line reads on around the word.
+
+**Each `ruby-text` element goes over what comes before it,** back to the one before. To give each character its own
+reading, write them in turn: 漢, かん, 字, じ.
+
+**The line makes room for it.** The small text first uses the room [line-height](lines-and-wrapping.md#line-height)
+leaves above the line, and the line only grows by what doesn't fit. On the first line, it can also reach into the
+container's top padding and the margin above.
+
+**At the moment, one `ruby` element never breaks across two lines.** In a long sentence, give each word a `ruby`
+element of its own, and lines can end between them. The small text also never reaches over the words beside its own, so
+a long reading over a short word leaves room on both sides.
+
+**Used in:** no guides at the moment
+
+---
+
+### ruby-position
+
+Says whether the small text goes over its word or under it.
+
+```css
+.word {
+    ruby-position: under;
+}
+```
+
+**Values**
+
+| Value | What it does | Try |
+|---|---|---|
+| `over` | above the word | `ruby-position: over` |
+| `under` | below the word | `ruby-position: under` |
+| `inter-character` | at the moment, the same as `over` | `ruby-position: inter-character` |
+
+**Default:** `over` · **Inherited:** yes · **Animates:** no
+
+**Used in:** no guides at the moment
+
+---
+
+### ruby-align
+
+The word and its small text are rarely the same width. This says where the narrower one goes.
+
+```css
+.word {
+    ruby-align: center;
+}
+```
+
+**Values**
+
+| Value | What it does | Try |
+|---|---|---|
+| `space-around` | spreads Chinese and Japanese characters, and words with spaces between them, across the wider one, with half a gap at each end. A single English word is centred | `ruby-align: space-around` |
+| `space-between` | the same, with no gap at the ends | `ruby-align: space-between` |
+| `center` | keeps the characters together, in the middle | `ruby-align: center` |
+| `start` | keeps them together, at the start | `ruby-align: start` |
+
+**Default:** `space-around` · **Inherited:** yes · **Animates:** no
 
 **Used in:** no guides at the moment
