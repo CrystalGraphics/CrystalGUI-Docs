@@ -142,6 +142,8 @@ Leaving out the background and the captions:
 | `inline-block` | the element sits in the paragraph as one piece, like a picture in a sentence, and never breaks across lines. Its container needs `display: block`, as [Inline elements and floats](../flow/inline-and-floats.md) explains | `display: inline-block` |
 | `inline-flex` | `inline-block` on the outside, and a flexbox for the elements inside it | `display: inline-flex` |
 | `inline-grid` | `inline-block` on the outside, and a grid for the elements inside it | `display: inline-grid` |
+| `ruby` | a word with [small text above it](../../text/chinese-and-japanese.md#display-ruby-and-ruby-text), such as how to read it | `display: ruby` |
+| `ruby-text` | the small text, inside a `ruby` element | `display: ruby-text` |
 | `list-item` | a `block` with a bullet or a number in front of it. [Lists](../flow/lists.md) explains them | `display: list-item` |
 | `grid-lanes` | a grid for cards of different heights: each card goes wherever there's most room, like bricks of different sizes in a wall. [Grid lanes](grid-lanes.md) explains it | `display: grid-lanes` |
 | `inline-grid-lanes` | `grid-lanes`, for an element that sits in a paragraph | `display: inline-grid-lanes` |
