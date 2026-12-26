@@ -124,7 +124,7 @@
       "id": "sky",
       "type": "cg:Procedural/Noise/gradient-noise",
       "x": 139.7,
-      "y": 801.5,
+      "y": 786.8,
       "ports": [
         {
           "id": "UV",
@@ -150,7 +150,7 @@
       "id": "clouds",
       "type": "cg:Math/Interpolation/smoothstep",
       "x": 566.2,
-      "y": 805.9,
+      "y": 791.2,
       "ports": [
         {
           "id": "Edge1",
@@ -246,7 +246,7 @@
       "id": "cover",
       "type": "cg:property",
       "x": 139.7,
-      "y": 1226.5,
+      "y": 1207.4,
       "ports": [
         {
           "id": "Out",

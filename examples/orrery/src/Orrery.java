@@ -3,7 +3,7 @@ import com.crystalgui.screen.CgUiScreen;
 import com.crystalgui.style.sheet.StyleSheet;
 import com.crystalgui.ui.dom.UIElement;
 
-/** A little solar system. A year on Earth takes six seconds. */
+/** A year on Earth takes six seconds. */
 public class Orrery {
     static UIElement sky() {
         UIElement sky = new UIElement().addClass("sky");
@@ -20,7 +20,7 @@ public class Orrery {
     public static void main(String[] args) {
         // A new name each time, so you can run it again
         ApplicationKind orrery = ApplicationKind.define("orrery:sky" + System.nanoTime())
-                .title("Orrery").window(w -> w.size(440, 440)).content(_ -> sky()).build();
+                .title("Orrery").window(w -> w.size(420, 420)).content(_ -> sky()).build();
         CgUiScreen.run(() -> {
             ApplicationRegistry apps = ApplicationRuntime.client().applications();
             apps.install(orrery);
