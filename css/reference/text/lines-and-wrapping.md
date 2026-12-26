@@ -157,11 +157,12 @@ read.
 |---|---|---|
 | A number with no unit | multiplies the [font-size](fonts.md#font-size). With `font-size: 20px`, `1.5` makes each line `30px` tall | `line-height: 1.5` |
 | A length | makes each line that tall | `line-height: 30px` |
-| A percentage, or a number of `em` | the same as the number: `150%` and `1.5em` are `1.5` | `line-height: 150%` |
+| A percentage, or a number of `em` | a share of the element's own `font-size`. With `font-size: 20px`, `150%` and `1.5em` each make lines `30px` tall | `line-height: 150%` |
 | `normal` | uses the space the font asks for | `line-height: normal` |
 
-- **Elements inside inherit the number, not the height.** With `font-size: 20px` and `line-height: 30px`, an element
-  inside with `font-size: 10px` has lines `15px` tall. On the web, its lines stay `30px` tall.
+- **Elements inside inherit a number as a number, and anything else as a height.** With `font-size: 20px` and
+  `line-height: 1.5`, an element inside with `font-size: 10px` has lines `15px` tall. With `line-height: 30px`,
+  `150%` or `1.5em`, its lines stay `30px` tall.
 
 **How it combines:**
 
