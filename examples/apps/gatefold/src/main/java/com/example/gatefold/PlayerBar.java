@@ -65,7 +65,10 @@ final class PlayerBar extends UIElement {
     private void songChanged() {
         Song playing = player.song();
         thumb.removeAll();
-        thumb.append(Ui.cover(playing.album(), "small"));
+        UIElement cover = Ui.cover(playing.album(), "small");
+        // For when the window is so small that the cover fills it
+        cover.setVariable("--large", "image(\"gatefold:textures/covers/large/" + playing.album().id + ".jpg\")");
+        thumb.append(cover);
         song.setText(playing.title.replace('\'', '’'));
         by.setText(playing.album().artist);
         length.setText(Song.clock(playing.seconds));

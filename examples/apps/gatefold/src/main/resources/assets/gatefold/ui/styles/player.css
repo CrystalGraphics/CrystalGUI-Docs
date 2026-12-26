@@ -34,6 +34,7 @@
 
 .page {
     position: relative;
+    container-type: size;
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -933,4 +934,46 @@
 
 :root:active-view-transition-type(sort) .tile {
     view-transition-name: match-element;
+}
+
+/* A smaller window: the wall fits fewer covers by itself, and the bar keeps what matters */
+@container (max-width: 1000px) {
+    .bar { grid-template-columns: minmax(0, 1fr) auto; }
+    .extras { display: none; }
+    .scrub { width: 300px; }
+}
+
+@container (max-width: 760px) {
+    .top .search, .top .sort { display: none; }
+}
+
+/* Smaller still, and it's only the cover and its controls, for a corner of the screen */
+@container (max-width: 560px) {
+    .view, .drawer { display: none; }
+
+    .bar {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: space-between;
+        row-gap: 12px;
+        height: 100%;
+        padding: 0 18px 18px;
+    }
+
+    .now {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 0 -18px;
+    }
+
+    .thumb .cover {
+        width: 100cqw;
+        height: calc(100cqh - 190px);
+        background-image: var(--large);
+    }
+
+    .now .names { flex-grow: 0; width: 100%; padding: 0 18px; }
+    .page .now .song { font-size: 20px; }
+    .middle { flex-direction: column-reverse; gap: 10px; }
+    .scrub { width: 100%; }
+    .controls { justify-content: space-between; }
 }

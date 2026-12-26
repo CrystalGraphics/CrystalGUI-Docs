@@ -6,9 +6,10 @@ an app like this is put together.
 
 | To see how | Open |
 |---|---|
-| a cover turns into its album's page | `PlayerPage.open`, and the end of [player.css](src/main/resources/assets/gatefold/ui/styles/player.css) |
+| a cover turns into its album's page | `PlayerPage.open`, and the view transitions in [player.css](src/main/resources/assets/gatefold/ui/styles/player.css) |
 | the whole window changes colour | `PlayerPage.recolour`, which sets two CSS variables |
 | the queue follows your hand, and shuts when it's thrown | [QueueDrawer.java](src/main/java/com/example/gatefold/QueueDrawer.java) |
+| a small window becomes only the cover and its controls | the `@container` rules at the end of player.css |
 | the words move with the song | [WordsView.java](src/main/java/com/example/gatefold/WordsView.java) |
 | what's playing is kept apart from the screen | [Player.java](src/main/java/com/example/gatefold/Player.java) |
 
