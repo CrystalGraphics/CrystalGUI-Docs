@@ -33,6 +33,12 @@ The first cards have this:
     justify-content: center;
     border-radius: 10px;
 }
+
+.card text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f4e9d8;
+}
 ```
 
 **One in the middle**
@@ -54,6 +60,12 @@ The first cards have this:
 **Beside words.** The icon is an element of its own:
 
 ```css
+.card {
+    flex-direction: row;
+    gap: 10px;
+    background: #22262d;
+}
+
 .icon {
     width: 52px;
     height: 52px;
@@ -145,8 +157,9 @@ Save it as `src/main/resources/assets/mymod/textures/gui/lantern.svg`:
 <summary>The CSS in these pictures</summary>
 
 ```css
-/* url(): the lantern is the card's background */
+/* url(): the lantern is the card's background, and the padding keeps the words off it */
 .card {
+    padding-left: 64px;
     background: url("mymod:textures/gui/lantern.svg") 8px 50% / 70px no-repeat #1b1a38;
 }
 
@@ -306,7 +319,7 @@ Put each drawing in a [symbol](elements.md#symbol) with an `id`. Then write `#` 
 .card {
     width: 200px;
     height: 110px;
-    background: url("mymod:textures/gui/loot.svg#gem");
+    background: url("mymod:textures/gui/loot.svg#gem") #22262d;
 }
 ```
 
