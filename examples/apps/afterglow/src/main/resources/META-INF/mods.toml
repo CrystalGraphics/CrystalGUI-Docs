@@ -1,0 +1,22 @@
+modLoader = "lowcodefml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "afterglow"
+version = "1.0.0"
+displayName = "Afterglow"
+
+[[dependencies.afterglow]]
+modId = "crystalgui"
+mandatory = true
+versionRange = "[0.0.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.afterglow]]
+modId = "crystalgraphics"
+mandatory = true
+versionRange = "[0.0.1,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,499 @@
+/* Afterglow: a photo, and the light you put into it. Every layer is ordinary CSS over the same picture */
+
+@font-face {
+    font-family: "Instrument Sans";
+    src: url("afterglow:ui/fonts/InstrumentSans.ttf");
+    font-weight: 400 700;
+    font-stretch: 75% 100%;
+}
+
+@font-face {
+    font-family: "Sacramento";
+    src: url("afterglow:ui/fonts/Sacramento.ttf");
+}
+
+@font-face {
+    font-family: "Tilt Neon";
+    src: url("afterglow:ui/fonts/TiltNeon.ttf");
+}
+
+.editor {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    container-type: size;
+    background-color: #05060c;
+    color: #ffffff;
+    font-family: "Instrument Sans";
+}
+
+.editor text {
+    color: inherit;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* The picture. It covers the window at any size, and everything on it is measured in hundredths of its width */
+
+.picture {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100cqw, 160cqh);
+    aspect-ratio: 1.6;
+    translate: -50% -50%;
+    isolation: isolate;
+    container-type: size;
+}
+
+.picture > *, .lamps > * {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.photo {
+    background: image("afterglow:textures/photo/beetle.jpg") center / 100% 100%;
+}
+
+/* Each layer mixes with the ones under it in the way the strip says */
+.layer {
+    --lit: 0;
+    opacity: calc(var(--lit) * var(--strength));
+    mix-blend-mode: var(--mode);
+    transition: opacity 0.35s ease-out;
+}
+
+.layer.on {
+    --lit: 1;
+}
+
+/* Press the picture to see it without them */
+.original .layer {
+    opacity: 0;
+}
+
+.night {
+    background: linear-gradient(180deg, hsl(calc(var(--hue) * 1deg) 56% 29%), hsl(calc(var(--hue) * 1deg) 50% 35%) 55%, hsl(calc(var(--hue) * 1deg) 48% 24%));
+    transition-duration: 0.8s;
+}
+
+/* What the sign lights up: the photo again, in the sign's colour, only where its light can reach. The mask was painted for this
+   photo. The glow in the air is on top of it */
+.light {
+    --tube: hsl(calc(var(--hue) * 1deg) 100% 59%);
+    background:
+        radial-gradient(ellipse 34% 38% at 84.8% 30.6%, color-mix(in srgb, var(--tube) 40%, transparent), transparent),
+        image("afterglow:textures/photo/beetle.jpg") center / 100% 100%,
+        var(--tube);
+    background-blend-mode: screen, multiply, normal;
+    mask: image("afterglow:textures/photo/mask-sign.png") center / 100% 100%;
+}
+
+/* The sign: bent glass tubes, white inside, with their colour round them and their shadow on the wall */
+.sign {
+    --tube: hsl(calc(var(--hue) * 1deg) 100% 59%);
+}
+
+.editor .paloma {
+    position: absolute;
+    left: 68.6cqw;
+    top: 11.4cqw;
+    width: 29cqw;
+    rotate: -4deg;
+    text-align: center;
+    font-family: "Sacramento";
+    font-size: 10.2cqw;
+    line-height: 1;
+    color: color-mix(in srgb, var(--tube) 7%, white);
+    stroke-width: 0.008em;
+    stroke-color: color-mix(in srgb, var(--tube) 7%, white);
+    text-raster: bitmap;
+    text-shadow:
+        0 0 0.02em white,
+        0 0 0.075em 0.015em var(--tube),
+        0 0 0.2em 0.022em var(--tube),
+        0 0 0.47em color-mix(in srgb, var(--tube) 70%, transparent),
+        0.038em 0.07em 0.04em rgb(0 0 0 / 0.55);
+}
+
+/* The colour opposite the sign's */
+.editor .open {
+    --second: hsl(calc((var(--hue) + 190) * 1deg) 85% 56%);
+    position: absolute;
+    left: 75.6cqw;
+    top: 22cqw;
+    width: 16.4cqw;
+    rotate: -4deg;
+    text-align: center;
+    font-family: "Tilt Neon";
+    font-size: 2.3cqw;
+    letter-spacing: 0.22em;
+    color: color-mix(in srgb, var(--second) 7%, white);
+    text-shadow:
+        0 0 0.22em 0.04em var(--second),
+        0 0 0.7em var(--second),
+        0.11em 0.22em 0.13em rgb(0 0 0 / 0.5);
+}
+
+/* A cold tube takes a few tries, and its light on the wall does the same */
+.sign.on, .light.on {
+    animation: strike 0.75s;
+}
+
+@keyframes strike {
+    0%, 9% { opacity: 0; }
+    10%, 15% { opacity: 0.8; }
+    16%, 31% { opacity: 0.08; }
+    32%, 41% { opacity: 0.95; }
+    42%, 57% { opacity: 0.18; }
+    58%, 62% { opacity: 0.7; }
+    63%, 66% { opacity: 0.45; }
+}
+
+.lamps {
+    --lamp: hsl(calc(var(--hue) * 1deg) 100% 82%);
+    transition-duration: 0.18s;
+}
+
+.ground {
+    background: image("afterglow:textures/photo/beetle.jpg") center / 100% 100%, var(--lamp);
+    background-blend-mode: multiply, normal;
+    mask: image("afterglow:textures/photo/mask-lamps.png") center / 100% 100%;
+    opacity: 0.72;
+}
+
+.beam {
+    background-color: var(--lamp);
+    mask: image("afterglow:textures/photo/mask-haze.png") center / 100% 100%;
+    opacity: 0.4;
+}
+
+.bulbs {
+    background:
+        radial-gradient(ellipse 1.9% 4.6% at 67.6% 62.9%, #fffdf4, var(--lamp) 45%, transparent),
+        radial-gradient(ellipse 0.7% 3.5% at 75.5% 62.5%, #fffdf4, var(--lamp) 50%, transparent),
+        radial-gradient(ellipse 9% 14.4% at 67.6% 62.9%, color-mix(in srgb, var(--lamp) 50%, transparent), transparent),
+        radial-gradient(ellipse 6.5% 10.4% at 75.6% 62.5%, color-mix(in srgb, var(--lamp) 42%, transparent), transparent);
+}
+
+/* The strip: one piece of glass, so whatever light is on the road shows through it */
+
+.strip {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    height: 142px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 20px 0 14px;
+    border-radius: 24px;
+    background-color: rgb(10 11 18 / 0.56);
+    backdrop-filter: blur(14px) saturate(1.7) bezel(18px) ior(1.5) specular(1) glow(0.12) edge(0.4) edge-width(2px) rim-ambient(0.4) chromatic(0.3) noise(0.02);
+}
+
+.stack {
+    flex-direction: row;
+    gap: 6px;
+}
+
+.modes, .choosing .stack {
+    display: none;
+}
+
+.choosing .modes {
+    display: flex;
+}
+
+.rule {
+    width: 1px;
+    height: 98px;
+    margin: 0 22px 0 16px;
+    background-color: rgb(255 255 255 / 0.18);
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    color: inherit;
+}
+
+/* A layer */
+
+.card {
+    position: relative;
+    width: 122px;
+    padding: 7px;
+    gap: 7px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.card:hover {
+    background-color: rgb(255 255 255 / 0.07);
+}
+
+.card.chosen {
+    background-color: rgb(255 255 255 / 0.17);
+}
+
+.photo-card, .photo-card:hover {
+    background: none;
+    cursor: default;
+}
+
+.small {
+    position: relative;
+    width: 108px;
+    height: 66px;
+    border-radius: 8px;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s;
+}
+
+.off .small {
+    opacity: 0.5;
+}
+
+.names {
+    gap: 1px;
+}
+
+.what {
+    font-weight: 600;
+}
+
+.editor .how {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.editor .tool {
+    position: absolute;
+    right: 5px;
+    bottom: 18px;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    color: #ffffff;
+}
+
+.editor .tool:hover {
+    background-color: rgb(255 255 255 / 0.2);
+}
+
+/* On both layers that change colour together */
+.shared {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgb(0 0 0 / 0.5);
+}
+
+.shared .icon {
+    width: 14px;
+    height: 14px;
+}
+
+.small-photo {
+    background: image("afterglow:textures/photo/thumb.jpg") center / cover;
+}
+
+.small-night {
+    background: linear-gradient(180deg, hsl(calc(var(--hue) * 1deg) 56% 40%), hsl(calc(var(--hue) * 1deg) 52% 16%));
+}
+
+.small-sign, .small-light, .small-lamps {
+    --tube: hsl(calc(var(--hue) * 1deg) 100% 59%);
+    background-color: #0a0c14;
+}
+
+.small-sign text {
+    font-family: "Sacramento";
+    font-size: 36px;
+    text-shadow: 0 0 3px 0.5px var(--tube), 0 0 10px var(--tube);
+}
+
+.small-light {
+    background-image: radial-gradient(ellipse 72px 50px at 78% 30%, var(--tube), transparent);
+}
+
+.small-lamps {
+    background-image: radial-gradient(ellipse 62px 28px at 66% 62%, hsl(calc(var(--hue) * 1deg) 100% 82%), transparent);
+}
+
+/* The chosen layer's settings */
+
+.controls {
+    --tube: hsl(calc(var(--hue) * 1deg) 100% 59%);
+    flex-grow: 1;
+    width: 0;
+    gap: 12px;
+}
+
+.line {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    height: 28px;
+}
+
+.label {
+    width: 62px;
+    opacity: 0.85;
+}
+
+.value {
+    width: 42px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.controls slider {
+    flex-grow: 1;
+    width: 0;
+    height: 20px;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.strength::part(fill), .strength::part(spacer) {
+    height: 5px;
+    border-radius: 3px;
+    background: #ffffff;
+}
+
+.strength::part(spacer) {
+    background: rgb(255 255 255 / 0.26);
+}
+
+.rail {
+    position: relative;
+    flex-direction: row;
+    flex-grow: 1;
+    width: 0;
+    height: 20px;
+}
+
+.hues {
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 100%;
+    height: 10px;
+    pointer-events: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #ff2e2e, #ffff2e 16.7%, #2eff2e 33.3%, #2effff 50%, #2e2eff 66.7%, #ff2eff 83.3%, #ff2e2e);
+}
+
+.colour::part(fill), .colour::part(spacer) {
+    background: none;
+}
+
+.controls slider::part(thumb) {
+    width: 20px;
+    height: 20px;
+    margin: 0 -10px;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 5px rgb(0 0 0 / 0.45);
+}
+
+.controls .colour::part(thumb) {
+    width: 24px;
+    height: 24px;
+    margin: 0 -12px;
+    border: 3px solid #ffffff;
+    background: var(--tube);
+}
+
+.editor .field {
+    flex-grow: 1;
+    width: 0;
+    height: 32px;
+    padding: 0 10px 0 13px;
+    justify-content: space-between;
+    border: none;
+    border-radius: 9px;
+    background-color: rgb(255 255 255 / 0.15);
+    color: #ffffff;
+}
+
+.editor .field::part(label) {
+    font-size: 15px;
+}
+
+/* The layer these settings are for, which the open list covers */
+.editor .whose {
+    position: absolute;
+    right: 40px;
+    top: 5px;
+    pointer-events: none;
+    opacity: 0.72;
+}
+
+.editor .field:hover, .choosing .field {
+    background-color: rgb(255 255 255 / 0.24);
+}
+
+/* Every blend mode, where the layers were */
+
+.modes {
+    flex-direction: row;
+    gap: 6px;
+    width: 634px;
+    height: 126px;
+}
+
+.column {
+    flex-grow: 1;
+    width: 0;
+    gap: 0;
+}
+
+.editor .mode {
+    width: 100%;
+    height: 21px;
+    min-height: 0;
+    margin: 0;
+    padding: 0 7px;
+    justify-content: flex-start;
+    border: none;
+    border-radius: 6px;
+    background: none;
+    color: #ffffff;
+}
+
+.editor .mode::part(label) {
+    font-size: 14px;
+}
+
+.editor .mode.kept {
+    background-color: rgb(255 255 255 / 0.17);
+}
+
+.editor .mode:hover {
+    background-color: #ffffff;
+    color: #0c0e18;
+}
