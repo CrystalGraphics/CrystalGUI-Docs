@@ -210,18 +210,18 @@ Mirrors the layout of an element's contents, for languages that are read from ri
 }
 ```
 
-<img src="../../images/css/reference/logical-properties/direction.avif" alt="A panel written left to right and right to left. In the second, the row of numbers runs from the right and the Join button moves to the right. The title stays on the left" width="620">
+<img src="../../images/css/reference/logical-properties/direction.avif" alt="A panel written left to right and right to left. In the second, the title and the Join button move to the right, and the row of numbers runs from the right" width="620">
 
 **Values**
 
 | Value | What it does | Try |
 |---|---|---|
 | `ltr` | rows run from left to right | `direction: ltr` |
-| `rtl` | rows run from right to left, and `flex-start` is the right | `direction: rtl` |
+| `rtl` | rows run from right to left, `flex-start` is the right, and text starts at the right | `direction: rtl` |
 | `inherit` | the same as the container | `direction: inherit` |
 
-**How it combines:** it moves elements, but doesn't align text. To put text on the right too, set
-[text-align](text/lines-and-wrapping.md#text-align): `right`.
+**How it combines:** a [text-align](text/lines-and-wrapping.md#text-align) of `left` or `right` keeps its own side. `start`,
+which is the default, and `end` follow the direction.
 
 **Default:** `inherit`, which is `ltr` unless something above says otherwise · **Inherited:** yes, through that default ·
 **Animates:** no
