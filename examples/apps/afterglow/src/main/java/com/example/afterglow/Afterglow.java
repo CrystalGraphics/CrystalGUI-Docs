@@ -6,7 +6,7 @@ import com.crystalgui.application.ApplicationKind;
 public final class Afterglow {
 
     public static final ApplicationKind APP = ApplicationKind.define("afterglow:editor")
-            .title("Afterglow")
+            .title("Afterglow").icon("afterglow:logo")
             .window(w -> w.size(1280, 832).minSize(1180, 640))
             .sheet("afterglow:editor")       // assets/afterglow/ui/styles/editor.css
             .routes(r -> r.page("main", app -> new EditorPage()))

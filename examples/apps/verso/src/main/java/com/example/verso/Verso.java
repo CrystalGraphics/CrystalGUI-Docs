@@ -6,7 +6,7 @@ import com.crystalgui.application.ApplicationKind;
 public final class Verso {
 
     public static final ApplicationKind APP = ApplicationKind.define("verso:book")
-            .title("Verso")
+            .title("Verso").icon("verso:logo")
             .window(w -> w.size(1280, 832).minSize(960, 640))
             .sheet("verso:book")       // assets/verso/ui/styles/book.css
             .routes(r -> r.page("main", app -> new BookPage()))

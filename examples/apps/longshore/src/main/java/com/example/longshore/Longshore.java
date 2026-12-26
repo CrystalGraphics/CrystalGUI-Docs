@@ -6,7 +6,7 @@ import com.crystalgui.application.ApplicationKind;
 public final class Longshore {
 
     public static final ApplicationKind APP = ApplicationKind.define("longshore:desk")
-            .title("Longshore")
+            .title("Longshore").icon("longshore:logo")
             .window(w -> w.size(1280, 832).minSize(1080, 640))
             .sheet("longshore:desk")       // assets/longshore/ui/styles/desk.css
             .routes(r -> r.page("main", app -> new DeskPage()))
