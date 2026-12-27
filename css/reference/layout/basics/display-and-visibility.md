@@ -206,7 +206,22 @@ Leaving out the background and the captions:
 **How it combines:** it's inherited, so the elements inside are hidden too. **One of them can show itself again** with
 `visibility: visible`, which `display: none` and [opacity](../../images/filters.md#opacity) can't do.
 
-**Default:** `visible` · **Inherited:** yes · **Animates:** no
+**Use it to fade something out.** With opacity alone, players could still click an element they can't see. With both, the
+element stays until the fade ends, and is really hidden after it:
+
+```css
+.reward {
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.reward.taken {
+    opacity: 0;
+    visibility: hidden;
+}
+```
+
+**Default:** `visible` · **Inherited:** yes · **Animates:** yes, in one step. The element is shown for the whole
+[transition](../../motion/transitions.md#transition), whether it's appearing or disappearing
 
 ---
 

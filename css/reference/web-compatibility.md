@@ -372,13 +372,32 @@ A few old names also have old values, and those are renamed too. `-webkit-box-pa
 
 ## At-rules that do nothing
 
-An at-rule is a rule that starts with `@`, such as `@media`. Most of them work. These three come with web stylesheets and
+An at-rule is a rule that starts with `@`, such as `@media`. Most of them work. These two come with web stylesheets and
 change nothing:
 
 | At-rule | What it's for on the web | What CrystalGUI does |
 |---|---|---|
 | `@page` | margins and sizes for printing | reads it, and does nothing |
 | `@namespace` | choosing elements from another kind of document, such as SVG inside HTML | skips it, with a message in the game's log. The rest of the stylesheet loads |
+
+---
+
+## env()
+
+On a phone, the camera or a round corner can cover part of the screen. Web stylesheets use `env()` to read how much room
+to leave there. **Nothing covers the edges of a CrystalGUI window, so there's no room to leave:**
+
+```css
+.board {
+    padding-top: env(safe-area-inset-top, 8px);
+}
+```
+
+| What's in `env()` | What it gives here | Try |
+|---|---|---|
+| `safe-area-inset-top`, `-right`, `-bottom` or `-left` | `0px`, even with a second value | `padding-top: env(safe-area-inset-top, 8px)` |
+| any other name, with a second value | the second value | `padding-top: env(titlebar-area-height, 8px)` |
+| any other name on its own | the same as if the line said [unset](values/inherit-initial-unset-revert.md) | `padding-top: env(titlebar-area-height)` |
 
 ---
 
@@ -390,7 +409,6 @@ couldn't use. They're listed here so you know it isn't a typing mistake of yours
 
 | You wrote | What it does in a browser | What to write here |
 |---|---|---|
-| `env()` | reads a value from the device, such as the space a phone's camera takes | the value itself |
 | `random()` | picks a random number | pick it in Java, and set it as a [CSS variable](../core/13-variables.md) |
 | `progress()` | says how far a value is between two others | work it out with [calc()](values/units.md#sums-calc-min-max-and-clamp) |
 | `element()` | uses another element as a picture | a picture file, with [url()](values/url.md) |
