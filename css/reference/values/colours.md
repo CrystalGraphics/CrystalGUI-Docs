@@ -281,6 +281,11 @@ Write `color-mix(in space, first colour, second colour)`:
   [background-color](../images/backgrounds.md#background-color). It doesn't on a border's, outline's or letter's
   colour.
 
+- **When a colour changes gradually, the way you wrote it chooses the mix.** If either colour is written with `oklch()`,
+  `oklab()`, `lch()`, `lab()` or `color()`, the colours in between are mixed in `oklab`. Otherwise they're mixed in `srgb`.
+  So a [transition](../motion/transitions.md#transition) from `blue` to `yellow` goes through a grey, `#808080`. Write the
+  yellow as `oklch(96.8% 0.211 109.8)`, and it goes through a light blue instead.
+
 Here's each mix in the table:
 
 <p><img src="../../../images/css/reference/values/colours/mix.avif" alt="Six swatches. Red and blue in srgb: purple. 30% gold and white in oklab: cream. Gold and transparent: the gold, half see-through over the garden. 30% gold and 20% white: a pale gold, half see-through. Gold and blue in oklch: green. The same with longer hue: pink" width="880"></p>

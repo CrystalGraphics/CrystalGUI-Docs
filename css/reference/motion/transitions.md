@@ -527,14 +527,16 @@ Works out a size from what a keyword comes to. `size` is that number.
 | Part | What it is | Try |
 |---|---|---|
 | the first | `auto`, `min-content`, `max-content`, `fit-content`, `stretch`, or a length or a percentage | `calc-size(auto, size)` |
-| the second | a sum with `size` in it, with `+`, `-`, `*` and `/`, and lengths and percentages. `size` is the first part, in pixels | `calc-size(auto, size / 2)` |
+| `any` as the first | the sum has no `size` in it, and the box can still change gradually to or from any of those words | `calc-size(any, 50px)` |
+| the second | a sum with `size` in it, with `+`, `-`, `*` and `/`, and lengths and percentages. `size` is the first part, in pixels, and a percentage is of the container | `calc-size(auto, size / 2)` |
 
 **How it combines:**
 
 - **A box is laid out as its first part, then set to what the sum comes to.** A box that is left alone keeps its size, and one
   whose contents change is worked out again.
-- **It changes gradually to a length or to another `calc-size()`,** without [interpolate-size](#interpolate-size), since it
-  names the number itself. To or from a plain keyword is `interpolate-size`'s.
+- **It changes gradually without [interpolate-size](#interpolate-size),** to or from a length, a percentage, the same
+  keyword on its own, or another `calc-size()` with the same first part. So `auto` to `calc-size(auto, size + 20px)` works.
+  Only a plain keyword to a plain length needs `interpolate-size`.
 - **With a length or a percentage first,** it is a length or a percentage worked out at once.
 - **It is for sizes:** the properties that take `auto` and its relatives.
 

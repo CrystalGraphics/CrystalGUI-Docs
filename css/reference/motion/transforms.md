@@ -180,16 +180,25 @@ order matters:
 **Default:** `none` · **Inherited:** no, but it also moves, resizes, turns or slants the elements inside · **Animates:**
 yes
 
-To change smoothly, both transforms need the same functions in the same order. `scale(1)` to `scale(1.1)` works, and so
-does `none` to `scale(1.1)`. Without matching functions, the `transform` switches to its new value all at once, halfway
-through the change. Some functions with different names still match:
+**Write the same functions in the same order before and after a change.** Then each number changes by itself, so
+`rotate(0deg)` to `rotate(360deg)` turns all the way round. `none` matches everything, so `none` to `scale(1.1)` works too.
+Some functions with different names still match:
 
 - `translate`, `translateX` and `translateY` match each other
 - `scale`, `scaleX` and `scaleY` match each other
-- `skew`, `skewX` and `skewY` match each other
 
-Each distance in `translate` also has to use the same unit before and after the change. A distance that you leave out,
-or write as `0` with no unit, counts as `0px`.
+`skew`, `skewX` and `skewY` don't match each other.
+
+**With functions that don't match, the element still changes smoothly,** but it takes the shortest way from how it looks
+before to how it looks after. A full turn looks the same as no turn, so `scale(1)` to `rotate(360deg)` doesn't turn at all.
+It switches all at once, halfway through, only in two cases:
+
+- **One of the two looks completely flat,** such as `rotate(45deg)` to `scale(0)`. Write `rotate(45deg) scale(1)` to
+  `rotate(45deg) scale(0)` instead.
+- **A percentage in `translate` comes after a turn or a slant,** such as `scale(1)` to `rotate(90deg) translateX(50%)`.
+  Put the `translate` first, or use the same functions on both sides.
+
+The distances in `translate` can have different units, such as `10px` to `50%`.
 
 **Used in:** [Lesson 2: Transforms: move, turn, grow and flip an element](../../animations/core/02-transforms.md)
 
@@ -310,9 +319,8 @@ how far down and how far out. You can't set only one of them, because their own 
 - It doesn't change how far `translate` moves the element. It only changes the point that `rotate`, `scale` and `skew`
   turn, resize and slant the element around.
 
-**Default:** `50% 50%`, the middle of the element · **Inherited:** no · **Animates:** yes. A direction changes smoothly
-if it uses the same unit before and after the change. If it doesn't, only that direction switches all at once, halfway
-through the change
+**Default:** `50% 50%`, the middle of the element · **Inherited:** no · **Animates:** yes, even
+between different units
 
 **Used in:** [Lesson 2: Transforms: move, turn, grow and flip an element](../../animations/core/02-transforms.md) and
 [Lesson 3: Easing and springs: decide how a movement feels](../../animations/core/03-easing-and-springs.md)
