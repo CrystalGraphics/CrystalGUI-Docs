@@ -147,7 +147,8 @@ The two simplest elements, each labelled with its Java class and its type:
 | Java class | Type | What it's for | Size and layout |
 |---|---|---|---|
 | `UIText` | `text` | a piece of text | – |
-| `MarkupView` | `markupview` | formatted text, such as headings, lists and code | `width: 100%`, with a `12px` gap |
+| `HtmlView` | `htmlview` | a page of HTML, with headings, lists, tables and pictures | – |
+| `MarkdownView` | `htmlview` | a page of Markdown, with its code in colour | – |
 | `TextEditor` | `texteditor` | editing code or several lines of text | `line-height: 1.4`, in the JetBrains Mono font |
 
 ---
