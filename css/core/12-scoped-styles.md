@@ -385,6 +385,7 @@ These three rules are only for the tip, so the tip should be their scope. In `qu
 ```css
 @scope (.tip) {
     :scope {
+        display: flex;
         flex-direction: row;
         align-items: center;
         gap: 8px;
