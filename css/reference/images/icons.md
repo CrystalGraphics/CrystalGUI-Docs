@@ -224,6 +224,23 @@ one. You write the same name for both, and CrystalGUI chooses.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Icon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | What it looks like | Use it to |
 |---|---|---|---|
+| <img src="../../../images/css/reference/images/icons/actions-back.avif" alt="An arrow that points left" width="48"> | `crystalgui:actions/back` | an arrow that points left | go back to the page before |
+| <img src="../../../images/css/reference/images/icons/actions-forward.avif" alt="An arrow that points right" width="48"> | `crystalgui:actions/forward` | an arrow that points right | go forward again |
+| <img src="../../../images/css/reference/images/icons/actions-fold.avif" alt="A small arrow that points down" width="48"> | `crystalgui:actions/fold` | a small arrow that points down | fold a block of code |
+| <img src="../../../images/css/reference/images/icons/actions-unfold.avif" alt="A small arrow that points right" width="48"> | `crystalgui:actions/unfold` | a small arrow that points right | unfold it |
+| <img src="../../../images/css/reference/images/icons/actions-fit.avif" alt="A frame with two corners inside" width="48"> | `crystalgui:actions/fit` | a frame with two corners inside | fit a picture into view |
+| <img src="../../../images/css/reference/images/icons/actions-actual-size.avif" alt="The ratio 1:1" width="48"> | `crystalgui:actions/actual-size` | the ratio 1:1 | show a picture at its own size |
+| <img src="../../../images/css/reference/images/icons/actions-zoom-in.avif" alt="A plus in a circle" width="48"> | `crystalgui:actions/zoom-in` | a plus in a circle | zoom in |
+| <img src="../../../images/css/reference/images/icons/actions-zoom-out.avif" alt="A minus in a circle" width="48"> | `crystalgui:actions/zoom-out` | a minus in a circle | zoom out |
+| <img src="../../../images/css/reference/images/icons/actions-transparency.avif" alt="Squares like a chessboard's" width="48"> | `crystalgui:actions/transparency` | squares like a chessboard's | show what is see-through |
+| <img src="../../../images/css/reference/images/icons/actions-pixel-grid.avif" alt="Two lines across two others" width="48"> | `crystalgui:actions/pixel-grid` | two lines across two others | show the grid between pixels |
+| <img src="../../../images/css/reference/images/icons/actions-text-only.avif" alt="Four lines of text" width="48"> | `crystalgui:actions/text-only` | four lines of text | show only a file's text |
+| <img src="../../../images/css/reference/images/icons/actions-text-and-preview.avif" alt="Lines of text beside a frame" width="48"> | `crystalgui:actions/text-and-preview` | lines of text beside a frame | show a file's text and its preview |
+| <img src="../../../images/css/reference/images/icons/actions-preview-only.avif" alt="A picture of a hill and a sun" width="48"> | `crystalgui:actions/preview-only` | a picture of a hill and a sun | show only a file's preview |
+| <img src="../../../images/css/reference/images/icons/actions-preview-below.avif" alt="Lines of text above a frame" width="48"> | `crystalgui:actions/preview-below` | lines of text above a frame | show a file's preview under its text |
+| <img src="../../../images/css/reference/images/icons/actions-from-start.avif" alt="A line, then an arrow that points left" width="48"> | `crystalgui:actions/from-start` | a line, then an arrow that points left | play from the start |
+| <img src="../../../images/css/reference/images/icons/actions-previous-frame.avif" alt="A triangle that points left, then a bar" width="48"> | `crystalgui:actions/previous-frame` | a triangle that points left, then a bar | go back a frame |
+| <img src="../../../images/css/reference/images/icons/actions-next-frame.avif" alt="A bar, then a triangle that points right" width="48"> | `crystalgui:actions/next-frame` | a bar, then a triangle that points right | go on a frame |
 | <img src="../../../images/css/reference/images/icons/actions-up.avif" alt="An arrow that points up" width="48"> | `crystalgui:actions/up` | an arrow that points up | go to the one before |
 | <img src="../../../images/css/reference/images/icons/actions-down.avif" alt="An arrow that points down" width="48"> | `crystalgui:actions/down` | an arrow that points down | go to the next one |
 | <img src="../../../images/css/reference/images/icons/actions-scroll-down.avif" alt="Lines of text with an arrow pointing down" width="48"> | `crystalgui:actions/scroll-down` | lines of text with an arrow pointing down | jump to the end of the text |
@@ -307,8 +324,8 @@ and `config`, which use the element's `color`.
 
 ## symbols
 
-**What a name in code is.** Crystal Editor shows these beside the names in your code. They have colours of their own. `static-mark` and `final-mark`
-are small, because they go on top of another symbol. To put one on top, list it first:
+**What a name in code is.** Crystal Editor shows these beside the names in your code. They have colours of their own. `static-mark`, `final-mark`
+and `runnable-mark` are small, because they go on top of another symbol. To put one on top, list it first:
 `overlay: icon("crystalgui:symbols/static-mark"), icon("crystalgui:symbols/method")`.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Icon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | What it looks like | What it stands for |
@@ -331,6 +348,7 @@ are small, because they go on top of another symbol. To put one on top, list it 
 | <img src="../../../images/css/reference/images/icons/symbols-source-root.avif" alt="A blue folder" width="96"> | `crystalgui:symbols/source-root` | a blue folder | the folder a project's code starts in |
 | <img src="../../../images/css/reference/images/icons/symbols-static-mark.avif" alt="A small diamond in the bottom-left corner" width="96"> | `crystalgui:symbols/static-mark` | a small diamond in the bottom-left corner | goes on top of another symbol, to say it's `static` |
 | <img src="../../../images/css/reference/images/icons/symbols-final-mark.avif" alt="A small pin in the top-left corner" width="96"> | `crystalgui:symbols/final-mark` | a small pin in the top-left corner | goes on top of another symbol, to say it's `final` |
+| <img src="../../../images/css/reference/images/icons/symbols-runnable-mark.avif" alt="A small green arrow in the top-right corner" width="96"> | `crystalgui:symbols/runnable-mark` | a small green arrow in the top-right corner | goes on top of another symbol, to say you can run it |
 
 ---
 
@@ -368,7 +386,7 @@ element's `color`.
 | <img src="../../../images/css/reference/images/icons/elements-dropdown.avif" alt="A box with an arrowhead" width="48"> | `crystalgui:elements/dropdown` | a box with an arrowhead | a dropdown list |
 | <img src="../../../images/css/reference/images/icons/elements-colorselector.avif" alt="A circle, half filled in" width="48"> | `crystalgui:elements/colorselector` | a circle, half filled in | a colour picker |
 | <img src="../../../images/css/reference/images/icons/elements-symbolicon.avif" alt="A star outline" width="48"> | `crystalgui:elements/symbolicon` | a star outline | an icon for a class, a method or another symbol in code |
-| <img src="../../../images/css/reference/images/icons/elements-markupview.avif" alt="Lines of text, some shorter" width="48"> | `crystalgui:elements/markupview` | lines of text, some shorter | text with headings, links and lists |
+| <img src="../../../images/css/reference/images/icons/elements-htmlview.avif" alt="Lines of text, some shorter" width="48"> | `crystalgui:elements/htmlview` | lines of text, some shorter | a page of text, with headings, links and lists |
 | <img src="../../../images/css/reference/images/icons/elements-radarchart.avif" alt="A pentagon inside a pentagon" width="48"> | `crystalgui:elements/radarchart` | a pentagon inside a pentagon | a radar chart |
 
 ### Lists, pages and panels
@@ -435,6 +453,7 @@ element's `color`.
 
 | Icon | Name | What it looks like | What it opens |
 |---|---|---|---|
+| <img src="../../../images/css/reference/images/icons/panels-project.avif" alt="A folder outline" width="48"> | `crystalgui:panels/project` | a folder outline | the project's files |
 | <img src="../../../images/css/reference/images/icons/panels-hierarchy.avif" alt="A box with three below it" width="48"> | `crystalgui:panels/hierarchy` | a box with three below it | the UI Builder's list of a page's elements |
 | <img src="../../../images/css/reference/images/icons/panels-library.avif" alt="Four square outlines" width="48"> | `crystalgui:panels/library` | four square outlines | the UI Builder's elements to add to a page |
 | <img src="../../../images/css/reference/images/icons/panels-problems.avif" alt="An exclamation mark in a circle" width="48"> | `crystalgui:panels/problems` | an exclamation mark in a circle | the list of errors and warnings |
