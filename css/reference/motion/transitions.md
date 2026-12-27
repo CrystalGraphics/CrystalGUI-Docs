@@ -49,64 +49,6 @@ In the examples, `.card` is an element inside a page.
 
 ---
 
-## Change several properties at once
-
-**Write each property with its own time, and put a comma between them.** There's no limit to how many. This card moves,
-turns blue and becomes rounder, all from one `transition`:
-
-```css
-.card {
-    transition: transform 0.8s, background 0.8s, border-radius 0.8s;
-}
-```
-
-The times don't have to match. With the same three properties, you can make them change together, give each one its own
-time, or have them take turns:
-
-<p><img src="../../../images/css/reference/motion/transitions/several-properties.avif" alt="A clip of three gold cards in dark strips. When the pointer reaches a strip, its card slides to the right, turns blue and becomes rounder. The first card does all three together. The second arrives quickly, and goes on changing its colour and corners. The third slides first, then turns blue, then becomes rounder. When the pointer leaves, they change back" width="570"></p>
-
-- **Together:** all three have the same time.
-- **Each with its own time:** the card arrives in `0.4s`, and its colour and corners take `1.6s`.
-- **Taking turns:** a second time is a wait. The colour waits `0.6s`, until the card has arrived, and the corners wait
-  `1.2s`, until the colour has changed.
-
-<details>
-<summary>The rest of the CSS in this clip</summary>
-
-Each card is inside a `.track`, a dark strip. It has this CSS, as well as the CSS in its label:
-
-```css
-.card {
-    width: 90px;
-    height: 60px;
-    border-radius: 6px;
-    background: #d9a93f;
-    transform: translateX(0);
-}
-
-.track:hover .card {
-    border-radius: 30px;
-    background: #3f8fd9;
-    transform: translateX(220px);
-}
-```
-
-</details>
-
-**If they all have the same timing,** you can list the names on their own, and write the time once:
-
-```css
-.card {
-    transition-property: transform, background, border-radius;
-    transition-duration: 0.8s;    /* for all three */
-}
-```
-
-**For every property,** write `all`, as in `transition: all 0.8s`. It's better to name the ones you want, because with
-`all`, a property you add later changes gradually too.
-
----
-
 <a id="transition-delay"></a><a id="transition-duration"></a><a id="transition-property"></a><a id="transition-timing-function"></a>
 
 ## transition
@@ -319,6 +261,64 @@ shader: mymod:shaders/ui/wipe.shader
 
 **Used in:** [Lesson 1: Transitions: glide from one look to another](../../animations/core/01-transitions.md) and
 [Lesson 3: Easing and springs: decide how a movement feels](../../animations/core/03-easing-and-springs.md)
+
+---
+
+## Change several properties at once
+
+**Write each property with its own time, and put a comma between them.** There's no limit to how many. This card moves,
+turns blue and becomes rounder, all from one `transition`:
+
+```css
+.card {
+    transition: transform 0.8s, background 0.8s, border-radius 0.8s;
+}
+```
+
+The times don't have to match. With the same three properties, you can make them change together, give each one its own
+time, or have them take turns:
+
+<p><img src="../../../images/css/reference/motion/transitions/several-properties.avif" alt="A clip of three gold cards in dark strips. When the pointer reaches a strip, its card slides to the right, turns blue and becomes rounder. The first card does all three together. The second arrives quickly, and goes on changing its colour and corners. The third slides first, then turns blue, then becomes rounder. When the pointer leaves, they change back" width="570"></p>
+
+- **Together:** all three have the same time.
+- **Each with its own time:** the card arrives in `0.4s`, and its colour and corners take `1.6s`.
+- **Taking turns:** a second time is a wait. The colour waits `0.6s`, until the card has arrived, and the corners wait
+  `1.2s`, until the colour has changed.
+
+<details>
+<summary>The rest of the CSS in this clip</summary>
+
+Each card is inside a `.track`, a dark strip. It has this CSS, as well as the CSS in its label:
+
+```css
+.card {
+    width: 90px;
+    height: 60px;
+    border-radius: 6px;
+    background: #d9a93f;
+    transform: translateX(0);
+}
+
+.track:hover .card {
+    border-radius: 30px;
+    background: #3f8fd9;
+    transform: translateX(220px);
+}
+```
+
+</details>
+
+**If they all have the same timing,** you can list the names on their own, and write the time once:
+
+```css
+.card {
+    transition-property: transform, background, border-radius;
+    transition-duration: 0.8s;    /* for all three */
+}
+```
+
+**For every property,** write `all`, as in `transition: all 0.8s`. It's better to name the ones you want, because with
+`all`, a property you add later changes gradually too.
 
 ---
 
