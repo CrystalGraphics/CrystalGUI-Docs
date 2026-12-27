@@ -83,13 +83,14 @@ UI tucked inside it:
 ```css
 .tabs { display: flex; flex-direction: row; gap: 2px; }
 .tab {
+    display: flex; flex-direction: column;
     width: 80px; height: 48px;
     align-items: center; justify-content: center;
     background: #1d2431;
 
     &:first-child { border-top-left-radius: 16px; border-bottom-left-radius: 16px; }
     &:last-child { border-top-right-radius: 16px; border-bottom-right-radius: 16px; }
-    &.open { display: flex; flex-direction: column; background: #d9a93f; }
+    &.open { background: #d9a93f; }
     &.open text { color: #2b1d0c; font-weight: bold; }
 }
 ```

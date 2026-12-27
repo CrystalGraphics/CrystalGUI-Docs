@@ -137,7 +137,7 @@ caption goes above:
 Leaving out the background and the captions:
 
 ```css
-.pack-row { display: flex; flex-direction: row; }
+.pack-row { flex-direction: row; }
 .cell { border: 1px solid #8a6a3a; padding: 3px 6px; }
 ```
 

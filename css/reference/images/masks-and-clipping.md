@@ -941,8 +941,6 @@ Both cards have this CSS, as well as `background: image("studio:textures/fountai
 }
 
 .scene:hover .card {
-    display: flex;
-    flex-direction: column;
     mask-offset: 0%;
 }
 ```
@@ -1264,8 +1262,6 @@ All three cards have this CSS, as well as the CSS in the label:
 }
 
 .scene:hover .card {
-    display: flex;
-    flex-direction: column;
     clip-path: inset(0 0 50%);
 }
 ```

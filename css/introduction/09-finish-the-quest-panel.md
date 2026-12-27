@@ -637,8 +637,6 @@ Put these rules below your `/* Blaze */` comment:
 }
 
 .words {
-    display: flex;
-    flex-direction: column;
     align-items: center;
 }
 

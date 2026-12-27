@@ -51,11 +51,12 @@ elements in a **column**, one under the other, each as wide as the container. Th
 Leaving out the background and the captions:
 
 ```css
+.s1, .s2, .s3 { display: flex; }
 .menu { box-sizing: border-box; width: 400px; padding: 8px; }
 .menu button { padding: 8px 18px; }
-.s1, .s2, .s3 { display: flex; flex-direction: row; }
-.s2, .s3 { display: flex; flex-direction: column; gap: 10px; }
-.s3 .c { display: flex; flex-direction: column; margin-left: auto; }
+.s1, .s2, .s3 { flex-direction: row; }
+.s2, .s3 { gap: 10px; }
+.s3 .c { display: flex; margin-left: auto; }
 ```
 
 </details>
@@ -222,14 +223,15 @@ The toolbar's elements sit side by side. Here are the same three elements with e
 Leaving out the background and the captions:
 
 ```css
+.a, .b, .c, .d { display: flex; }
 .hold {
     width: 150px; height: 150px;
     gap: 4px; align-items: flex-start;
 }
-.a { display: flex; flex-direction: column; }
-.b { display: flex; flex-direction: column-reverse; }
-.c { display: flex; flex-direction: row; }
-.d { display: flex; flex-direction: row-reverse; }
+.a { flex-direction: column; }
+.b { flex-direction: column-reverse; }
+.c { flex-direction: row; }
+.d { flex-direction: row-reverse; }
 ```
 
 </details>
@@ -274,12 +276,12 @@ Leaving out the background and the captions:
 ```css
 /* justify content */
 .bar { display: flex; box-sizing: border-box; width: 420px; flex-direction: row; }
-.j0 { display: flex; flex-direction: column; justify-content: flex-start; }
-.j1 { display: flex; flex-direction: column; justify-content: center; }
-.j2 { display: flex; flex-direction: column; justify-content: flex-end; }
-.j3 { display: flex; flex-direction: column; justify-content: space-between; }
-.j4 { display: flex; flex-direction: column; justify-content: space-around; }
-.j5 { display: flex; flex-direction: column; justify-content: space-evenly; }
+.j0 { justify-content: flex-start; }
+.j1 { justify-content: center; }
+.j2 { justify-content: flex-end; }
+.j3 { justify-content: space-between; }
+.j4 { justify-content: space-around; }
+.j5 { justify-content: space-evenly; }
 
 /* justify content column */
 .tall {
@@ -346,12 +348,13 @@ like the *g*'s going below it:
 Leaving out the background and the captions:
 
 ```css
+.a0, .a1, .a2, .a3, .a4 { display: flex; }
 /* align items */
-.a0 { display: flex; flex-direction: column; align-items: stretch; }
-.a1 { display: flex; flex-direction: column; align-items: flex-start; }
-.a2 { display: flex; flex-direction: column; align-items: center; }
-.a3 { display: flex; flex-direction: column; align-items: flex-end; }
-.a4 { display: flex; flex-direction: column; align-items: baseline; }
+.a0 { align-items: stretch; }
+.a1 { align-items: flex-start; }
+.a2 { align-items: center; }
+.a3 { align-items: flex-end; }
+.a4 { align-items: baseline; }
 .hold, .loose {
     width: 190px; height: 120px;
     flex-direction: row; gap: 6px; justify-content: center;
@@ -365,6 +368,7 @@ Leaving out the background and the captions:
 /* align items column */
 .hold, .loose {
     width: 190px; height: 140px;
+    flex-direction: column;
     gap: 6px;
 }
 ```
@@ -476,14 +480,15 @@ When the elements [wrap](#flex-wrap) onto several lines, spreads those lines acr
 Leaving out the background and the captions:
 
 ```css
+.c0, .c1, .c2, .c3, .c4, .c5, .c6 { display: flex; }
 /* align content */
-.c0 { display: flex; flex-direction: column; align-content: flex-start; }
-.c1 { display: flex; flex-direction: column; align-content: center; }
-.c2 { display: flex; flex-direction: column; align-content: flex-end; }
-.c3 { display: flex; flex-direction: column; align-content: stretch; }
-.c4 { display: flex; flex-direction: column; align-content: space-between; }
-.c5 { display: flex; flex-direction: column; align-content: space-around; }
-.c6 { display: flex; flex-direction: column; align-content: space-evenly; }
+.c0 { align-content: flex-start; }
+.c1 { align-content: center; }
+.c2 { align-content: flex-end; }
+.c3 { align-content: stretch; }
+.c4 { align-content: space-between; }
+.c5 { align-content: space-around; }
+.c6 { align-content: space-evenly; }
 .hold {
     width: 150px; height: 140px;
     flex-direction: row; flex-wrap: wrap; gap: 4px;
@@ -492,6 +497,7 @@ Leaving out the background and the captions:
 /* align content column */
 .hold {
     width: 150px; height: 140px;
+    flex-direction: column;
     flex-wrap: wrap; gap: 4px;
 }
 ```
@@ -545,14 +551,15 @@ whichever way the line goes:
 Leaving out the background and the captions:
 
 ```css
+.across, .down { display: flex; }
 /* gap axes */
 .pad { border: 2px dashed #7f8da5; padding: 6px; }
 .grid {
     width: 260px; height: 104px;
     flex-wrap: wrap; align-content: flex-start; gap: 16px 40px;
 }
-.across { display: flex; flex-direction: row; }
-.down { display: flex; flex-direction: column; }
+.across { flex-direction: row; }
+.down { flex-direction: column; }
 .between-cols {
     position: absolute; left: 60px; top: 0;
     width: 40px; height: 104px;
@@ -567,10 +574,10 @@ Leaving out the background and the captions:
     width: 146px;
     flex-direction: row; flex-wrap: wrap;
 }
-.g0 { display: flex; flex-direction: column; gap: 0; }
-.g1 { display: flex; flex-direction: column; gap: 8px; }
-.g2 { display: flex; flex-direction: column; gap: 24px; }
-.g3 { display: flex; flex-direction: column; gap: 6px 30px; }
+.g0 { gap: 0; }
+.g1 { gap: 8px; }
+.g2 { gap: 24px; }
+.g3 { gap: 6px 30px; }
 
 /* gap column */
 .hold {
@@ -639,8 +646,8 @@ Leaving out the background and the captions:
     width: 196px;
     flex-direction: row; gap: 4px;
 }
-.w1 { display: flex; flex-direction: column; flex-wrap: wrap; }
-.w2 { display: flex; flex-direction: column; flex-wrap: wrap-reverse; }
+.w1 { flex-wrap: wrap; }
+.w2 { flex-wrap: wrap-reverse; }
 
 /* wrap column */
 .hold {
@@ -910,6 +917,7 @@ Each of these is a `600px` row where all three elements have `flex-grow: 1`:
 Leaving out the background and the captions:
 
 ```css
+.b .item, .c .n1 { box-sizing: border-box; }
 /* basis numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
@@ -932,15 +940,15 @@ Leaving out the background and the captions:
     width: 440px;
     flex-direction: row; gap: 4px;
 }
-.b .item { box-sizing: border-box; flex-basis: 0; }
-.c .n1 { box-sizing: border-box; flex-basis: 200px; }
+.b .item { flex-basis: 0; }
+.c .n1 { flex-basis: 200px; }
 
 /* basis column */
 .bar {
     width: 84px; height: 260px;
     gap: 4px;
 }
-.c .n1 { box-sizing: border-box; flex-basis: 120px; }
+.c .n1 { flex-basis: 120px; }
 ```
 
 </details>

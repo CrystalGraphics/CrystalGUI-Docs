@@ -182,16 +182,17 @@ Here's one element in a container, with a different width in each row. The dashe
 Leaving out the background and the captions:
 
 ```css
+.a, .b, .c, .d { box-sizing: border-box; }
 /* width values */
-.a { box-sizing: border-box; width: 300px; }
-.b { box-sizing: border-box; width: 50%; }
-.c { box-sizing: border-box; width: auto; }
-.d { box-sizing: border-box; width: 12em; }
+.a { width: 300px; }
+.b { width: 50%; }
+.c { width: auto; }
+.d { width: 12em; }
 .e { align-self: flex-start; }
 
 /* width row */
-.b { box-sizing: border-box; width: 360px; }
-.c { box-sizing: border-box; width: 100%; }
+.b { width: 360px; }
+.c { width: 100%; }
 
 /* percent width */
 .holder {
@@ -277,14 +278,15 @@ These containers are all `180px` tall.
 Leaving out the background and the captions:
 
 ```css
+.b, .c, .d, .half { box-sizing: border-box; }
 /* height values */
 .tall {
     width: 110px; height: 180px;
     flex-direction: row; justify-content: center;
 }
-.b { box-sizing: border-box; height: 60px; }
-.c { box-sizing: border-box; height: 50%; }
-.d { box-sizing: border-box; height: 100%; }
+.b { height: 60px; }
+.c { height: 50%; }
+.d { height: 100%; }
 .e { align-self: flex-start; }
 
 /* height column */
@@ -292,7 +294,7 @@ Leaving out the background and the captions:
 
 /* percent height */
 .set { display: flex; flex-direction: column; height: 180px; }
-.half { box-sizing: border-box; height: 50%; }
+.half { height: 50%; }
 ```
 
 </details>
@@ -346,10 +348,11 @@ Here's an element that asks for `width: 100px`, with a different smallest width 
 Leaving out the background and the captions:
 
 ```css
-.a, .b, .c { box-sizing: border-box; width: 100px; }
-.b { box-sizing: border-box; min-width: 340px; }
-.c { box-sizing: border-box; min-width: 50%; }
-.d { box-sizing: border-box; min-width: 300px; max-width: 140px; }
+.a, .b, .c, .d { box-sizing: border-box; }
+.a, .b, .c { width: 100px; }
+.b { min-width: 340px; }
+.c { min-width: 50%; }
+.d { min-width: 300px; max-width: 140px; }
 ```
 
 </details>
@@ -526,10 +529,11 @@ A set size stays set, even when the contents need more room. They're still drawn
 Leaving out the background and the captions:
 
 ```css
+.b, .c, .d { box-sizing: border-box; }
 .holder { width: 130px; padding: 6px; }
-.b { box-sizing: border-box; height: 50px; }
-.c { box-sizing: border-box; height: 50px; overflow: hidden; }
-.d { box-sizing: border-box; min-height: 50px; }
+.b { height: 50px; }
+.c { height: 50px; overflow: hidden; }
+.d { min-height: 50px; }
 .room { height: 100px; }
 ```
 
