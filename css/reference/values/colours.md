@@ -77,7 +77,7 @@ To give a colour a name of your own and use it in several places, see
 | Value | What it means | Try |
 |---|---|---|
 | A name | one of [the 148 colour names](#every-colour-name) | `gold` |
-| A system colour | a web name for a part of a computer's own look, such as `canvas` for the page and `canvastext` for its writing. CrystalGUI has one fixed set, the light one, so prefer your own colours. It's there for CSS copied from the web | `buttonface`, a pale grey |
+| A system colour | a web name for a part of a computer's own look, such as `canvas` for the page and `canvastext` for its writing. They're the light set, unless [color-scheme](#color-scheme) asks for the dark one. They don't follow your theme's colours, so prefer your own. They're there for CSS copied from the web | `buttonface`, a pale grey |
 | `#rrggbb` | a **hex colour**. The three pairs are its red, green and blue, in that order. Each pair goes from `00`, which is none of that colour, to `ff`, which is as much as possible. Each character can be `0` to `9` or `a` to `f` | `#d9a93f` |
 | `#rrggbbaa` | a hex colour with a fourth pair that says how solid the colour is. `00` makes it invisible, and `ff` makes it solid, so you can't see through it at all | `#d9a93f80` |
 | `#rgb`, `#rgba` | a shorter hex colour. CrystalGUI uses each character twice, so `#fd5` is `#ffdd55`, and `#fd58` is `#ffdd5588` | `#fd5` |
@@ -111,7 +111,40 @@ panel in a dark theme can still take the light colours:
 
 It takes `light`, `dark`, or `normal`, which gives the choice back to the theme. `light dark` also gives it back. CSS from the web sometimes puts `only` in front, as `only light`, which is the same as `light` here.
 
-Its values are `light`, `dark`, and `normal` or `light dark`, which give the theme's side back.
+**It also picks the set of system colours.** Both of these have exactly the same CSS, with the panel in `canvas` and
+`canvastext`, the link in `linktext`, and the button in `buttonface` and `buttontext`. Only `color-scheme` is different:
+
+<p><img src="../../../images/css/reference/values/colours/color-scheme.avif" alt="Two copies of a small panel that says Save your changes, with a What's new link and a Save button. With color-scheme light, it is white with black words, a blue link and a pale grey button. With color-scheme dark, it is nearly black with white words, a pale violet link and a mid-grey button" width="880"></p>
+
+<details>
+<summary>The rest of the CSS in this picture</summary>
+
+```css
+.panel {
+    width: 300px;
+    height: 150px;
+    padding: 18px;
+    justify-content: space-between;
+    background: canvas;
+    color: canvastext;
+}
+
+.link { color: linktext; }
+
+.save {
+    align-self: flex-start;
+    padding: 8px 20px;
+    background: buttonface;
+    color: buttontext;
+}
+```
+
+</details>
+
+- **`light dark` takes the dark set in a dark theme,** and the light set in a light one.
+- **A dark theme doesn't change them by itself.** Without `color-scheme`, `canvas` is white in every theme, as on the web.
+
+The rest is true of every way to write a colour:
 
 - **You can put commas between the parts of `rgb()` and `hsl()` instead,** such as `rgb(217, 169, 63)` or
   `hsl(40, 66%, 55%, 0.5)`. `rgba()` and `hsla()` work in exactly the same way as `rgb()` and `hsl()`.
