@@ -434,7 +434,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 | Value | What it does | Try |
 |---|---|---|
 | A colour | uses it as the accent, with a lighter shade of it for hover | `accent-color: tomato` |
-| `var(--...)` | uses a variable's colour, with no lighter shade | `accent-color: var(--quest-gold)` |
+| `var(--...)` | uses a variable's colour, with no lighter shade | `accent-color: var(--warning)` |
 
 - **It works in a stylesheet,** not in a style set from Java.
 - **At the moment, `auto` changes nothing.** An element keeps its container's accent colour.
