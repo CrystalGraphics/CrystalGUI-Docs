@@ -246,6 +246,7 @@ That's the same as `container-name: sidebar` and `container-type: inline-size`.
 | `container-type: inline-size` | rules can ask how wide the element is | `container-type: inline-size` |
 | `container-type: size` | rules can ask how wide and how tall it is | `container-type: size` |
 | `container-type: scroll-state` | rules can ask whether it's scrolled, stuck or snapped to | `container-type: scroll-state` |
+| `container-type: anchored` | is allowed, so CSS copied from a website is read, but no rule can ask about it yet | `container-type: anchored` |
 | `container-type: normal` | the element isn't a container | `container-type: normal` |
 | `container-name` and a name | `@container` can pick this one out, past nearer ones | `container-name: sidebar` |
 | `container-name: none` | it has no name | `container-name: none` |

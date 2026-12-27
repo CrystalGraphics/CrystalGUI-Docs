@@ -535,6 +535,7 @@ The same cards as above, in teal, with the map repeating. `border-box` paints un
 | `padding-box` | cut off at the border's inner edge | `background-clip: padding-box` |
 | `content-box` | cut off at the padding's inner edge | `background-clip: content-box` |
 | `text` | shows the background through the letters of the element's text, and nowhere else | `background-clip: text` |
+| `border-area` | on the web, shows the background through the border alone. At the moment, it does the same as `border-box` here | `background-clip: border-area` |
 
 **How it combines:** it cuts off the colour as well as the pictures. A solid border hides what's under it either way.
 

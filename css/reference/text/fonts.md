@@ -479,6 +479,7 @@ what you gave it.
 | `capitalize` | each word starts with a capital, and the other letters stay as they were | `text-transform: capitalize` |
 | `full-width` | letters, digits, signs and spaces in the wide forms that line up with Chinese and Japanese text, so `A1` becomes `Ａ１` | `text-transform: full-width` |
 | `full-size-kana` | small Japanese kana at full size, so `っ` shows as `つ` | `text-transform: full-size-kana` |
+| `math-auto` | is allowed, but does nothing. On the web, it's for the letters in formulas | `text-transform: math-auto` |
 | One of the three cases with `full-width`, `full-size-kana` or both | all of them at once | `text-transform: uppercase full-width` |
 
 **How it combines:** one of the first three cases can be written with `full-width`, `full-size-kana` or both. Two cases

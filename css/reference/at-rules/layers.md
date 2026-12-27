@@ -332,9 +332,32 @@ button {
 
 ---
 
-### revert-layer doesn't work
+### Go back to the layer below, with revert-layer
 
-The web's `revert-layer` value, which takes a property back to what the layers below would give it, doesn't work in
-CrystalGUI at the moment. A line that uses it is skipped, as if it weren't there.
+A layer often sets something for every button, and one button shouldn't have it. **`revert-layer` takes a property back
+to what the layers below give it,** as if this layer had said nothing about it. It works on any property, and you don't
+have to know the value you're going back to.
+
+Here `kit` makes buttons square and grey, and `brand`, which comes after it, makes them round and gold. The *Sell* button
+goes back to the kit's corners, and keeps the brand's gold:
+
+```css
+@layer kit, brand;
+
+@layer kit {
+    button { background: #6b7280; border-radius: 0; }
+}
+
+@layer brand {
+    button { background: #d9a93f; border-radius: 35px; }
+    .sell { border-radius: revert-layer; }
+}
+```
+
+<p><img src="../../../images/css/reference/at-rules/layers/revert-layer.avif" alt="Three slate shop cards, each with a Buy and a Sell button. With the kit layer alone, both are gray squares. With the brand layer too, both are gold and round. With revert-layer on Sell, Buy is gold and round, and Sell is gold with the kit's square corners" width="880"></p>
+
+- **Outside any layer,** it goes back to what your layers give.
+- **If no layer below sets the property,** it goes back to the built-in styles, as
+  [revert](../values/inherit-initial-unset-revert.md) does.
 
 **Used in:** [Lesson 6, The cascade: decide which rule wins](../../core/06-cascade.md#10-put-it-in-a-layer)

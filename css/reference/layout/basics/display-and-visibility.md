@@ -149,7 +149,9 @@ Leaving out the background and the captions:
 | `inline-grid-lanes` | `grid-lanes`, for an element that sits in a paragraph | `display: inline-grid-lanes` |
 | `-webkit-box` | the web's old name for a flexbox. It's read as `flex`, in a row | `display: -webkit-box` |
 | `table`, `inline-table` and the `table-` values | the element is a table or one of its pieces, as [Tables](../flow/tables.md#the-table-values-of-display) lists | `display: table` |
+| `contents` | the element's own rectangle goes away, and the elements inside it are laid out by its container instead. [Below](#take-away-a-wrapper-with-display-contents) shows when you'd want that | `display: contents` |
 | `none` | the element isn't there: it takes no room, isn't drawn and can't be clicked | `display: none` |
+| two words, such as `inline flex` | the web's longer way of writing these: first how the element sits among the others, then how it arranges what's inside it. `block flex` is `flex`, and `inline flex` is `inline-flex` | `display: inline flex` |
 
 **How it combines:**
 
@@ -157,10 +159,33 @@ Leaving out the background and the captions:
 
   <img src="../../../../images/css/reference/layout/basics/display-and-visibility/block-margins.avif" alt="Two elements with a 20 pixel margin each. In a flex column they're 40 pixels apart, and in a block 20 pixels apart" width="560">
 
-- The web's `display: contents` doesn't work here. <!-- wrong -->
-
 **Default:** `flex`. The web starts at `block` or `inline` · **Inherited:** no · **Animates:** yes: an element fading to
 `none` stays until the [transition](../../motion/transitions.md#transition) ends
+
+### Take away a wrapper, with display: contents
+
+A grid only arranges the elements **directly inside** it. If your Java puts some of them in a wrapper, to add or remove
+them together, the grid sees one element where you wanted two:
+
+```java
+UIElement pair = new UIElement().addClass("pair");
+pair.append(two).append(three);
+grid.append(one).append(pair).append(four);
+```
+
+**`display: contents` takes the wrapper out of the layout, and leaves what's inside it.** The grid then places `two` and
+`three` itself, as if you'd appended them straight to it:
+
+```css
+.pair { display: contents; }
+```
+
+<img src="../../../../images/css/reference/layout/basics/display-and-visibility/contents.avif" alt="Two grids of two columns with four numbered elements. In the first, 2 and 3 are inside a violet wrapper that takes up one place, so they share it and 4 goes to the next row. In the second the wrapper is gone, and 1, 2, 3 and 4 each have a place of their own" width="620">
+
+- **Nothing of the wrapper itself is drawn:** not its background, border or padding. In the picture, its violet disappears.
+- **The wrapper is still there in Java and in selectors,** so `.pair text` still finds its text, and what's inside it still
+  [inherits](../../values/inherit-initial-unset-revert.md) from it.
+- **On a piece of text, it does nothing.** A text has no elements inside it.
 
 ---
 

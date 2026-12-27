@@ -1948,6 +1948,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 | One length | shortens both ends by that much. A negative one lengthens them | `text-decoration-inset: -4px` |
 | Two lengths | the start, then the end | `text-decoration-inset: 0 12px` |
 | A length in `em` | `1em` is the text's own [font-size](fonts.md#font-size). On `80px` text, `0.25em` is `20px` | `text-decoration-inset: 0.25em` |
+| A percentage | a share of the width of the element that has the line. In a `200px` wide element, `10%` is `20px` | `text-decoration-inset: 10%` |
 | `auto` | `1px` at each end, so two underlined words side by side read apart | `text-decoration-inset: auto` |
 
 **How it combines:** it changes every line that [text-decoration-line](#text-decoration-line) draws.

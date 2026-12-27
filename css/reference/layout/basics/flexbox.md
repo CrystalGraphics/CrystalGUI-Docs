@@ -445,6 +445,7 @@ Leaving out the background and the captions:
 | Value | What it does | Try |
 |---|---|---|
 | `auto` | what the container's `align-items` says | `align-self: auto` |
+| `anchor-center` | for an element with an [anchor](../positioning/anchor-positioning.md): its middle is level with the anchor's, from top to bottom | `align-self: anchor-center` |
 | Any value of [align-items](#align-items) | that, for this element | `align-self: center` |
 
 **How it combines:** in a column, `align-self: flex-start` makes an element only as wide as its contents.

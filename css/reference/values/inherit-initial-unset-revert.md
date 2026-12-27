@@ -63,7 +63,8 @@ the panel's.
 
 - **`initial` gives CrystalGUI's default, which sometimes differs from a web browser's.** For example, elements don't
   shrink here unless you ask, so `flex-shrink: initial` is `0`.
-- **At the moment, `revert-layer` doesn't work.**
+- **There's a fifth word, for [layers](../at-rules/layers.md#go-back-to-the-layer-below-with-revert-layer):** `revert-layer` takes a
+  property back to what the layers below give it.
 
 ---
 

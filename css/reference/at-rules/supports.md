@@ -46,17 +46,17 @@ Uses the rules inside it only if its condition is true. The condition is answere
 |---|---|---|
 | `(property: value)` | CrystalGUI has the property and can read that value for it | `@supports (object-fit: cover)` |
 | `selector(...)` | CrystalGUI can read that selector | `@supports selector(:has(a))` |
-| `not (...)` | the condition in the brackets is false | `@supports not (display: contents)` |
+| `not (...)` | the condition in the brackets is false | `@supports not (position: running)` |
 | `(...) and (...)` | both are true | `@supports (display: grid) and (gap: 4px)` |
 | `(...) or (...)` | either is true. To mix `and` with `or`, add brackets | `@supports (display: grid-lanes) or (display: grid)` |
 
 Each card has the badge's two rules, with its own condition in place of `(clip-path: ...)`. **A triangle means the
 condition was true; a square means it was false:**
 
-<p><img src="../../../images/css/reference/at-rules/supports/conditions.avif" alt="Nine gold badges, each labelled with a condition, true and false in turn. Triangles for (clip-path: polygon(...)), not (display: contents), selector(:has(a)), (display: grid) and (gap: 4px), and (speak: none). Squares for (display: contents), (display: grid) and (display: contents), font-tech(color-COLRv1), and (glow-size: 4px)" width="880"></p>
+<p><img src="../../../images/css/reference/at-rules/supports/conditions.avif" alt="Nine gold badges, each labelled with a condition, true and false in turn. Triangles for (clip-path: polygon(...)), not (position: running), selector(:has(a)), (display: grid) and (gap: 4px), and (speak: none). Squares for (position: running), (display: grid) and (position: running), font-tech(color-COLRv1), and (glow-size: 4px)" width="880"></p>
 
-- `(display: contents)` is false because CrystalGUI refuses that value, so `not (display: contents)` is true.
-- `(display: grid) and (display: contents)` is false, because only one half is.
+- `(position: running)` is false because [position](../layout/positioning/position.md) has no such value, so `not (position: running)` is true.
+- `(display: grid) and (position: running)` is false, because only one half is true.
 - `(glow-size: 4px)` is false: there's no such property.
 - `(speak: none)` is true, though `speak` does nothing here. The next section says why.
 

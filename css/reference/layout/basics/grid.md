@@ -1115,6 +1115,7 @@ corner of an otherwise centred shop, for example:
 |---|---|---|
 | `auto` | what the grid's `justify-items` says | `justify-self: auto` |
 | any value of `justify-items`, such as `stretch`, `start`, `center` or `end` | that, for this element alone, as described under [justify-items](#justify-items) | `justify-self: end` |
+| `anchor-center` | for an element with an [anchor](../positioning/anchor-positioning.md): its middle is level with the anchor's, from left to right | `justify-self: anchor-center` |
 
 **How it combines:** [align-self](flexbox.md#align-self) does the same going down the cell, and `place-self` sets both.
 
