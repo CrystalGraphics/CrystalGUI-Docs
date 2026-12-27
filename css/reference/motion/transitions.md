@@ -14,6 +14,9 @@ moves to the right while players point at the dark strip. Without [transition](#
 
 <p><img src="../../../images/css/reference/motion/transitions/overview-change.avif" alt="A clip of a gold card sliding smoothly from the left end of a dark strip to the right end" width="570"></p>
 
+**One transition can change as many properties as you like,** each with its own time:
+[Change several properties at once](#change-several-properties-at-once).
+
 To make something move on its own, without a style change to start it, use an [animation](animations.md).
 
 **To learn it step by step,** open [Animations: everything that moves](../../animations/README.md). **To steer one from Java,** it's the [Web Animations API](web-animations-api.md).
@@ -43,6 +46,64 @@ In the examples, `.card` is an element inside a page.
 
 - **Solid** means you can't see through an element at all. **See-through** means you can see at least partly through
   it.
+
+---
+
+## Change several properties at once
+
+**Write each property with its own time, and put a comma between them.** There's no limit to how many. This card moves,
+turns blue and becomes rounder, all from one `transition`:
+
+```css
+.card {
+    transition: transform 0.8s, background 0.8s, border-radius 0.8s;
+}
+```
+
+The times don't have to match. With the same three properties, you can make them change together, give each one its own
+time, or have them take turns:
+
+<p><img src="../../../images/css/reference/motion/transitions/several-properties.avif" alt="A clip of three gold cards in dark strips. When the pointer reaches a strip, its card slides to the right, turns blue and becomes rounder. The first card does all three together. The second arrives quickly, and goes on changing its colour and corners. The third slides first, then turns blue, then becomes rounder. When the pointer leaves, they change back" width="570"></p>
+
+- **Together:** all three have the same time.
+- **Each with its own time:** the card arrives in `0.4s`, and its colour and corners take `1.6s`.
+- **Taking turns:** a second time is a wait. The colour waits `0.6s`, until the card has arrived, and the corners wait
+  `1.2s`, until the colour has changed.
+
+<details>
+<summary>The rest of the CSS in this clip</summary>
+
+Each card is inside a `.track`, a dark strip. It has this CSS, as well as the CSS in its label:
+
+```css
+.card {
+    width: 90px;
+    height: 60px;
+    border-radius: 6px;
+    background: #d9a93f;
+    transform: translateX(0);
+}
+
+.track:hover .card {
+    border-radius: 30px;
+    background: #3f8fd9;
+    transform: translateX(220px);
+}
+```
+
+</details>
+
+**If they all have the same timing,** you can list the names on their own, and write the time once:
+
+```css
+.card {
+    transition-property: transform, background, border-radius;
+    transition-duration: 0.8s;    /* for all three */
+}
+```
+
+**For every property,** write `all`, as in `transition: all 0.8s`. It's better to name the ones you want, because with
+`all`, a property you add later changes gradually too.
 
 ---
 
@@ -112,7 +173,8 @@ become see-through again.
 
 `none` turns transitions off. Otherwise, write the parts below with spaces between them. They can go in any order,
 except that of two times the first is how long the change takes, and a material comes last. Together, they make one
-**transition item**. To use more than one transition item, put a comma between them.
+**transition item**, such as `opacity 0.2s`. To change several properties, write an item for each, with commas between them:
+`opacity 0.2s, transform 0.4s`. [Change several properties at once](#change-several-properties-at-once) shows what you can do with that.
 
 | Part | What it does | Try |
 |---|---|---|

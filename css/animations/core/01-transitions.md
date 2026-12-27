@@ -150,7 +150,7 @@ Save that, and press the switch. It slides, but its white arrives at once, becau
 }
 ```
 
-Each has its own time. The knob lands first, and goes on getting whiter for a moment, like a lamp warming up.
+**A `transition` can hold as many of these as you like.** Each one is a property and its own time, and there's a comma between each and the next. Here, the knob lands first, and goes on getting whiter for a moment, like a lamp warming up.
 
 **You should see:** the knob slides across, then finishes turning white after it has arrived.
 
