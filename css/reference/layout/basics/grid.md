@@ -24,7 +24,7 @@ to the next. A grid lines them up:
 Leaving out the background and the captions:
 
 ```css
-.hold { display: flex; flex-direction: column; width: 330px; gap: 6px; }
+.hold { width: 330px; gap: 6px; }
 .fx { display: flex; flex-direction: row; flex-wrap: wrap; }
 .gd { display: grid; grid-template-columns: repeat(3, 1fr); }
 ```
@@ -210,7 +210,6 @@ A container is a flexbox until you say otherwise. CSS turns it into a grid and g
 Leaving out the background and the captions:
 
 ```css
-.s2, .s3 { display: flex; flex-direction: column; }
 .bag { width: 320px; }
 .s1, .s2, .s3 { display: grid; grid-template-columns: repeat(3, 1fr); }
 .s2, .s3 { gap: 8px; }
@@ -280,7 +279,7 @@ Leaving out the background and the captions:
 /* auto widths */
 .w0 { grid-template-columns: auto auto; }
 .w1 { grid-template-columns: auto 1fr; }
-.w2 { display: flex; flex-direction: column; justify-content: start; grid-template-columns: auto auto; }
+.w2 { justify-content: start; grid-template-columns: auto auto; }
 .w3 { grid-template-columns: min-content min-content; }
 .w4 { grid-template-columns: max-content max-content; }
 ```
@@ -1069,7 +1068,7 @@ Leaving out the background and the captions:
     grid-template-columns: 1fr 1fr; gap: 4px;
 }
 .k1 { justify-items: center; }
-.k2 { display: flex; flex-direction: column; align-items: center; }
+.k2 { align-items: center; }
 .k3 .a { justify-self: end; }
 ```
 
@@ -1137,7 +1136,6 @@ sit in a bigger grid:
 Leaving out the background and the captions:
 
 ```css
-.k0, .k1, .k2, .k3, .k4, .k5, .k6, .k7 { display: flex; flex-direction: column; }
 .g { display: grid; gap: 6px; }
 .hold {
     width: 152px; height: 130px;

@@ -56,7 +56,7 @@ Leaving out the background and the captions:
 .menu button { padding: 8px 18px; }
 .s1, .s2, .s3 { flex-direction: row; }
 .s2, .s3 { gap: 10px; }
-.s3 .c { display: flex; flex-direction: column; margin-left: auto; }
+.s3 .c { display: flex; margin-left: auto; }
 ```
 
 </details>
@@ -274,7 +274,6 @@ Spreads the elements along the line, using the room that's left over.
 Leaving out the background and the captions:
 
 ```css
-.j0, .j1, .j2, .j3, .j4, .j5 { display: flex; flex-direction: column; }
 /* justify content */
 .bar { display: flex; box-sizing: border-box; width: 420px; flex-direction: row; }
 .j0 { justify-content: flex-start; }
@@ -349,7 +348,7 @@ like the *g*'s going below it:
 Leaving out the background and the captions:
 
 ```css
-.a0, .a1, .a2, .a3, .a4 { display: flex; flex-direction: column; }
+.a0, .a1, .a2, .a3, .a4 { display: flex; }
 /* align items */
 .a0 { align-items: stretch; }
 .a1 { align-items: flex-start; }
@@ -369,6 +368,7 @@ Leaving out the background and the captions:
 /* align items column */
 .hold, .loose {
     width: 190px; height: 140px;
+    flex-direction: column;
     gap: 6px;
 }
 ```
@@ -480,7 +480,7 @@ When the elements [wrap](#flex-wrap) onto several lines, spreads those lines acr
 Leaving out the background and the captions:
 
 ```css
-.c0, .c1, .c2, .c3, .c4, .c5, .c6 { display: flex; flex-direction: column; }
+.c0, .c1, .c2, .c3, .c4, .c5, .c6 { display: flex; }
 /* align content */
 .c0 { align-content: flex-start; }
 .c1 { align-content: center; }
@@ -497,6 +497,7 @@ Leaving out the background and the captions:
 /* align content column */
 .hold {
     width: 150px; height: 140px;
+    flex-direction: column;
     flex-wrap: wrap; gap: 4px;
 }
 ```
@@ -551,7 +552,6 @@ Leaving out the background and the captions:
 
 ```css
 .across, .down { display: flex; }
-.g0, .g1, .g2, .g3 { display: flex; flex-direction: column; }
 /* gap axes */
 .pad { border: 2px dashed #7f8da5; padding: 6px; }
 .grid {
@@ -641,7 +641,6 @@ Chooses whether elements that don't fit go onto another line.
 Leaving out the background and the captions:
 
 ```css
-.w1, .w2 { display: flex; flex-direction: column; }
 /* wrap */
 .hold {
     width: 196px;

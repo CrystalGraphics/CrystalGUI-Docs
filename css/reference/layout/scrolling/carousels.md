@@ -79,7 +79,7 @@ Same carousel, different dots:
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #1d2431;
 }
-.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+.t::scroll-marker-group { gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -103,7 +103,7 @@ Same carousel, different dots:
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #4a3f22;
 }
-.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+.t::scroll-marker-group { gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -128,7 +128,7 @@ Same carousel, different dots:
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #2f4a3a;
 }
-.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+.t::scroll-marker-group { gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -152,7 +152,7 @@ Same carousel, different dots:
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #4a2b45;
 }
-.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+.t::scroll-marker-group { gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
