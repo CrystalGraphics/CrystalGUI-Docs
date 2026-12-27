@@ -553,7 +553,13 @@ This lesson's mod with every step in it. Only `scores.css` changed.
 ```css
 /* A leaderboard where everybody looks the same */
 
+* {
+    box-sizing: border-box;
+}
+
 .scores {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     gap: 14px;
@@ -566,11 +572,14 @@ This lesson's mod with every step in it. Only `scores.css` changed.
 }
 
 .rows {
+    display: flex;
+    flex-direction: column;
     width: 380px;
     gap: 7px;
 }
 
 .row {
+    display: flex;
     height: 46px;
     flex-direction: row;
     align-items: center; justify-content: space-between;

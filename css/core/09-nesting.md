@@ -723,7 +723,13 @@ This lesson's mod with every step in it. Only `abilities.css` changed.
 ```css
 /* An ability bar that doesn't do anything yet */
 
+* {
+    box-sizing: border-box;
+}
+
 .stage {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     gap: 26px;
@@ -732,6 +738,7 @@ This lesson's mod with every step in it. Only `abilities.css` changed.
 }
 
 .bar {
+    display: flex;
     flex-direction: row;
     gap: 14px;
 }
@@ -787,6 +794,8 @@ This lesson's mod with every step in it. Only `abilities.css` changed.
 }
 
 .tip {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: -46px; bottom: 100px;
     width: 176px;
     align-items: center;

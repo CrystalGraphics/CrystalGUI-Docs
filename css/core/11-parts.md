@@ -694,6 +694,7 @@ and make the slider narrower and shorter:
 
 ```css
 .pack {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -1206,7 +1207,13 @@ have changed. The other files are the same as the starter's. The answers to *Try
 ```css
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: #140f0a;
@@ -1220,6 +1227,7 @@ have changed. The other files are the same as the starter's. The answers to *Try
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
@@ -1231,6 +1239,8 @@ have changed. The other files are the same as the starter's. The answers to *Try
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     padding: 16px;
     border: 2px solid #c9a15a;
@@ -1240,6 +1250,7 @@ have changed. The other files are the same as the starter's. The answers to *Try
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -1301,6 +1312,7 @@ have changed. The other files are the same as the starter's. The answers to *Try
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -1319,6 +1331,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid #5c4526;
@@ -1327,6 +1341,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }
@@ -1378,6 +1393,7 @@ checkbox:checked::part(mark) {
 }
 
 .pack {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;

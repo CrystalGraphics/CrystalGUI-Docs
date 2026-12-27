@@ -87,6 +87,7 @@ public final class QuestPage extends UIElement {
         panel.addClass("panel");
         panel.append(title, details, bottom);
 
+        addClass("page");               // the page itself can have a class too
         append(panel);
     }
 }
@@ -102,13 +103,14 @@ only shows the emeralds. It doesn't give them to the player.
 
 The **page** fills the window. It's a container too, so `QuestPage` says `extends UIElement`. `append(...)` puts
 elements inside a container. With no name in front of it, as in the last `append`, it puts them inside the page.
+`addClass("page")` has no name in front of it either, so it gives the page itself the class `page`.
 
 `addClass(...)` and `setId(...)` give elements names that CSS can use. A **class** is a name that several elements can
 share, and it isn't the same as a Java class. An **id** is a name for only one element. This map shows which elements
 are inside which, with their classes and ids:
 
 ```text
-the page                                      fills the window
+the page                 class: page          fills the window
 └─ panel                 class: panel         the quest panel
    ├─ title              class: title         Feed the wolves
    ├─ details            class: details       Bring 5 bones to the pack.
@@ -122,7 +124,7 @@ the page                                      fills the window
 
 Come back to this map whenever you need a class or an id.
 
-Here's the finished panel, with a numbered outline around each element that has a class or an id. You'll never see the
+Here's the finished panel, with a numbered outline around each element inside the page that has a class or an id. You'll never see the
 outlines or numbers in the game. They're only here so that you can find each element, even `words`, which stays
 invisible. In the list beside the panel, a dot in front of a name means it's a class, and a hash means it's an id:
 

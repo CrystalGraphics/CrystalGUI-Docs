@@ -119,6 +119,8 @@ last line inside the `.panel` rule:
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 400px;
     padding: 20px;
     border: 2px solid #c9a15a;

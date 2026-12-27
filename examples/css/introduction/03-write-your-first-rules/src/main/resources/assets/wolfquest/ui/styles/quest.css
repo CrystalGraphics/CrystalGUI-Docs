@@ -1,5 +1,9 @@
 /* The quest panel's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 text {
     color: gold;
 }

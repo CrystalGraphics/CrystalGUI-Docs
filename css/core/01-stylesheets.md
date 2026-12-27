@@ -242,6 +242,8 @@ Add this as the **very first line** of `quest.css`, above everything, and save:
 /* The quest board's styles */
 
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: #140f0a;
@@ -564,7 +566,13 @@ The starter with every step of this lesson in it. There are two stylesheets now.
 
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: #140f0a;
@@ -578,6 +586,7 @@ The starter with every step of this lesson in it. There are two stylesheets now.
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
@@ -589,6 +598,8 @@ The starter with every step of this lesson in it. There are two stylesheets now.
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     padding: 16px;
     border: 2px solid #c9a15a;
@@ -598,6 +609,7 @@ The starter with every step of this lesson in it. There are two stylesheets now.
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -635,6 +647,7 @@ The starter with every step of this lesson in it. There are two stylesheets now.
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -653,6 +666,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid #5c4526;
@@ -661,6 +676,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }
@@ -708,6 +724,10 @@ textfield {
 <summary><code>src/main/resources/assets/wolfquest/ui/styles/buttons.css</code></summary>
 
 ```css
+* {
+    box-sizing: border-box;
+}
+
 .accept {
     width: 112px;
     height: 40px;

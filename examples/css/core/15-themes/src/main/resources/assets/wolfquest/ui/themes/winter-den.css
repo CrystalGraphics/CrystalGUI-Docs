@@ -5,6 +5,10 @@
  * @extends wolfquest:wolf-den
  */
 
+* {
+    box-sizing: border-box;
+}
+
 theme {
     --fg: #e6f3fb;
     --surface-raised: #213446;

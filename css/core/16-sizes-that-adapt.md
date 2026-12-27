@@ -368,6 +368,8 @@ both**:
 
 ```css
 .news {
+    display: flex;
+    flex-direction: column;
     position: absolute; bottom: 16px;
     width: calc(100% - 48px); height: 36px;
     align-items: center; justify-content: center;
@@ -389,6 +391,8 @@ whichever is smaller*:
 
 ```css
 .news {
+    display: flex;
+    flex-direction: column;
     position: absolute; bottom: 16px;
     width: min(100% - 48px, 460px); height: 36px;
     align-items: center; justify-content: center;
@@ -476,7 +480,13 @@ This lesson's mod with every step in it. Only `title.css` changed.
 ```css
 /* A title screen where every size is in pixels */
 
+* {
+    box-sizing: border-box;
+}
+
 .night {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     overflow: hidden;
@@ -522,6 +532,8 @@ This lesson's mod with every step in it. Only `title.css` changed.
 }
 
 .news {
+    display: flex;
+    flex-direction: column;
     position: absolute; bottom: 16px;
     width: min(100% - 48px, 460px); height: 36px;
     align-items: center; justify-content: center;

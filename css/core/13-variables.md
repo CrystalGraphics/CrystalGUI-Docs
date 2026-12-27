@@ -242,6 +242,8 @@ Now use the variable in place of all three `#f4e9d8`s. They're in `.board`, `.ac
 
 ```css
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: #140f0a;
@@ -444,6 +446,8 @@ their own. Let's give them a variable of their own. To start with, it'll have th
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     --quest-title: var(--quest-highlight);
     flex-grow: 1;
     padding: 16px;
@@ -649,6 +653,8 @@ colour in `border`:
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     --quest-title: var(--quest-highlight);
     flex-grow: 1;
     padding: 16px;
@@ -699,6 +705,7 @@ quotes round `<color>`, or CrystalGUI skips the whole rule and says so.
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: var(--quest-space);
@@ -1011,6 +1018,10 @@ The other files are the same as the starter's. The answers to *Try it yourself* 
 ```css
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 :root {
     --quest-text: #f4e9d8;
     --quest-highlight: #ffd257;
@@ -1018,6 +1029,8 @@ The other files are the same as the starter's. The answers to *Try it yourself* 
 }
 
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: var(--quest-space);
     background: #140f0a;
@@ -1031,6 +1044,7 @@ The other files are the same as the starter's. The answers to *Try it yourself* 
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: var(--quest-space);
 }
@@ -1042,6 +1056,8 @@ The other files are the same as the starter's. The answers to *Try it yourself* 
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     --quest-title: var(--quest-highlight);
     flex-grow: 1;
     padding: 16px;
@@ -1052,6 +1068,7 @@ The other files are the same as the starter's. The answers to *Try it yourself* 
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: var(--quest-space);
@@ -1113,6 +1130,7 @@ The other files are the same as the starter's. The answers to *Try it yourself* 
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -1131,6 +1149,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid #5c4526;
@@ -1139,6 +1159,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }

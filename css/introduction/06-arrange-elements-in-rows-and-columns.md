@@ -42,10 +42,13 @@ There's plenty of space around the panel now, but the elements inside it are sti
 element a margin, but then you'd have to keep all those margins the same. Instead, let's use one property on the panel
 to add the same space between all of them.
 
-That property is `gap`. In `.panel`, it goes between `margin` and `background`:
+That property is `gap`. It only works on a container that arranges its children itself, as your page does, so `.panel`
+needs the same two lines as `.page`. Put them at the top of the rule, and `gap` between `margin` and `background`:
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 400px;
     padding: 20px;
     border: 2px solid #c9a15a;
@@ -58,8 +61,9 @@ That property is `gap`. In `.panel`, it goes between `margin` and `background`:
 To see what `gap` does, go back to [your
 map](02-put-the-quest-panel-on-the-screen.md#1-copy-the-files-and-open-the-window). `title`, `details` and `bottom` are
 directly inside the panel. The panel is their **parent**, and they're the panel's **children**. The emerald, `words` and
-the button are children of `bottom` instead. Your containers arrange their children in a **column**, one below another,
-unless your CSS changes that. `gap` adds space **between** an element's children, but not between them and the element's
+the button are children of `bottom` instead. A plain container stacks its children in a **column**, one below another.
+`display: flex` tells the panel to arrange them itself, with **flexbox**, and `flex-direction: column` keeps them in a
+column. `gap` adds space **between** an element's children, but not between them and the element's
 edges.
 
 Working out the size and position of every element is called **layout**. CrystalGUI does it again whenever a change
@@ -87,12 +91,14 @@ they'll be side by side.
 
 ```css
 .bottom {
+    display: flex;
     flex-direction: row;
 }
 ```
 
-`flex-direction` chooses the direction an element arranges its children in. `row` puts them side by side, from left to
-right. `column` puts them one below another, and your containers use it unless your CSS chooses another direction.
+`display: flex` makes `bottom` arrange its children with flexbox, and `flex-direction` chooses the direction. `row` puts
+them side by side, from left to right. `column` puts them one below another. A flexbox uses `row` unless you choose, but
+writing it shows what you meant.
 
 Look at your map again. `bottom` arranges its three children in a row. One of them, `words`, is a container too, and it
 still arranges *Reward* and *Emeralds* in a column. You can build almost any layout this way: put containers inside
@@ -120,6 +126,7 @@ Add two lines to `.bottom`, after its `flex-direction`. Then add a rule for `wor
 
 ```css
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -170,6 +177,7 @@ yet:**
 
 ```css
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -235,6 +243,8 @@ First, change the `width` in the `.panel` rule from `400px` to `440px`:
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 440px;
     padding: 20px;
     border: 2px solid #c9a15a;
@@ -244,11 +254,12 @@ First, change the `width` in the `.panel` rule from `400px` to `440px`:
 }
 ```
 
-*Reward* and *Emeralds* are both directly inside `words`, so add three lines to the `.words` rule:
+*Reward* and *Emeralds* are both directly inside `words`, so add four lines to the `.words` rule:
 
 ```css
 .words {
     flex-grow: 1;
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
@@ -263,7 +274,7 @@ them. The button stays on the right, inside the strip's padding, because `words`
 
 **If you don't:**
 
-- **Emeralds is still below Reward:** check that all three new lines are in the `.words` rule. If they're in `.bottom`,
+- **Emeralds is still below Reward:** check that all four new lines are in the `.words` rule. If they're in `.bottom`,
   they change the emerald, `words` and the button instead.
 - **There's almost no space between the button and the strip's right edge:** check that the panel's `width` is `440px`.
   With `400px`, there isn't enough room, so the row is wider than the space inside the strip's padding.
@@ -272,7 +283,7 @@ Here's the wider panel, with *Reward* and *Emeralds* in a row:
 
 <img src="../../images/css/introduction/06-arrange-elements-in-rows-and-columns/answer-words-row.avif" alt="The quest panel, wider than before. From left to right, its strip has the framed emerald, Reward, Emeralds and the Accept button" width="380">
 
-Before you start the next lesson, delete those three lines from `.words`, but keep `flex-grow: 1`. Change the panel's
+Before you start the next lesson, delete those four lines from `.words`, but keep `flex-grow: 1`. Change the panel's
 `width` back to `400px` too.
 
 </details>

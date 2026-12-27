@@ -406,7 +406,13 @@ The starter with every step of this lesson in it. Only `quest.css` changed.
 ```css
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: #140f0a;
@@ -420,6 +426,7 @@ The starter with every step of this lesson in it. Only `quest.css` changed.
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
@@ -431,6 +438,8 @@ The starter with every step of this lesson in it. Only `quest.css` changed.
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     padding: 16px;
     border: 2px solid #c9a15a;
@@ -440,6 +449,7 @@ The starter with every step of this lesson in it. Only `quest.css` changed.
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -501,6 +511,7 @@ The starter with every step of this lesson in it. Only `quest.css` changed.
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -519,6 +530,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid #5c4526;
@@ -527,6 +540,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }

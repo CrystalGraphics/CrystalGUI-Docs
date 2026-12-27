@@ -1,6 +1,12 @@
 /* A title screen where every size is in pixels */
 
+* {
+    box-sizing: border-box;
+}
+
 .night {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     overflow: hidden;
@@ -46,6 +52,8 @@
 }
 
 .news {
+    display: flex;
+    flex-direction: column;
     position: absolute; bottom: 16px;
     width: 480px; height: 36px;
     align-items: center; justify-content: center;

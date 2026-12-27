@@ -585,7 +585,13 @@ This lesson's mod with every step in it. Only `pack.css` changed.
 ```css
 /* One kind of card, in two places, looking the same in both */
 
+* {
+    box-sizing: border-box;
+}
+
 .pack {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     gap: 14px;
     padding: 20px 24px;
@@ -598,6 +604,7 @@ This lesson's mod with every step in it. Only `pack.css` changed.
 }
 
 .places {
+    display: flex;
     flex-direction: row;
     gap: 20px;
 }
@@ -607,6 +614,8 @@ This lesson's mod with every step in it. Only `pack.css` changed.
 }
 
 .party {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     gap: 12px;
 }
@@ -617,6 +626,7 @@ This lesson's mod with every step in it. Only `pack.css` changed.
 }
 
 .card {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 14px;
@@ -627,6 +637,8 @@ This lesson's mod with every step in it. Only `pack.css` changed.
 }
 
 .face {
+    display: flex;
+    flex-direction: column;
     width: 58px; height: 58px;
     align-items: center; justify-content: center;
     border-radius: 50%;
@@ -638,6 +650,8 @@ This lesson's mod with every step in it. Only `pack.css` changed.
 }
 
 .info {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     gap: 6px;
 }

@@ -365,6 +365,8 @@ CSS can count for you. It needs three things, and they're three lines:
 
 ```css
 .help {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     counter-reset: step;
 }
@@ -545,7 +547,13 @@ This lesson's mod with every step in it. Only `shop.css` changed.
 ```css
 /* A shop with nothing but the goods */
 
+* {
+    box-sizing: border-box;
+}
+
 .shop {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     gap: 34px;
@@ -553,11 +561,14 @@ This lesson's mod with every step in it. Only `shop.css` changed.
 }
 
 .items {
+    display: flex;
     flex-direction: row;
     gap: 34px;
 }
 
 .item {
+    display: flex;
+    flex-direction: column;
     width: 172px;
     align-items: center;
     gap: 6px;
@@ -591,12 +602,14 @@ This lesson's mod with every step in it. Only `shop.css` changed.
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 60px;
 }
 
 .keeper {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 22px;
@@ -618,6 +631,8 @@ This lesson's mod with every step in it. Only `shop.css` changed.
 }
 
 .help {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     counter-reset: step;
 }

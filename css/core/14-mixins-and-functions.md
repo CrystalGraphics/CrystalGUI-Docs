@@ -556,7 +556,12 @@ This lesson's mod with every step in it. Only `loot.css` changed.
 
 /* Four plain cards, and one that's had some attention */
 
+* {
+    box-sizing: border-box;
+}
+
 .loot {
+    display: flex;
     width: 100%; height: 100%;
     flex-direction: row;
     align-items: center; justify-content: center;
@@ -565,6 +570,8 @@ This lesson's mod with every step in it. Only `loot.css` changed.
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 170px; height: 240px;
     align-items: center; justify-content: center;
     gap: 12px;

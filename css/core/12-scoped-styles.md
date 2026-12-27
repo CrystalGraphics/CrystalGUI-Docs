@@ -332,7 +332,12 @@ Now give it some CSS. **These rules don't have a scope yet, so they'll change th
 that in the next step. Add them at the end of `quest.css`:
 
 ```css
+* {
+    box-sizing: border-box;
+}
+
 .tip {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
@@ -528,6 +533,7 @@ First, move the tip's rules into a stylesheet of their own. Make a new file,
 
 ```css
 .tip {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
@@ -1038,6 +1044,7 @@ doesn't change.** The starter's `.title` has 10 points, and points come before s
 
 ```css
 .tip {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
@@ -1077,7 +1084,13 @@ rules moved to `tip.css`, and the test rules were deleted. The answers to *Try i
 ```css
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: #140f0a;
@@ -1091,6 +1104,7 @@ rules moved to `tip.css`, and the test rules were deleted. The answers to *Try i
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
@@ -1102,6 +1116,8 @@ rules moved to `tip.css`, and the test rules were deleted. The answers to *Try i
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     padding: 16px;
     border: 2px solid #c9a15a;
@@ -1111,6 +1127,7 @@ rules moved to `tip.css`, and the test rules were deleted. The answers to *Try i
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -1172,6 +1189,7 @@ rules moved to `tip.css`, and the test rules were deleted. The answers to *Try i
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -1190,6 +1208,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid #5c4526;
@@ -1198,6 +1218,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }
@@ -1241,7 +1262,12 @@ textfield {
 <summary><code>src/main/resources/assets/wolfquest/ui/styles/tip.css</code></summary>
 
 ```css
+* {
+    box-sizing: border-box;
+}
+
 .tip {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;

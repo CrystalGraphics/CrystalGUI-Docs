@@ -488,6 +488,10 @@ This lesson's mod with every step in it. Only `signs.css` changed. The font and 
 ```css
 /* Four signs, all in the same handwriting */
 
+* {
+    box-sizing: border-box;
+}
+
 .street {
     width: 100%; height: 100%;
     display: grid; grid-template-columns: 370px 370px; grid-template-rows: 196px 196px;
@@ -497,6 +501,8 @@ This lesson's mod with every step in it. Only `signs.css` changed. The font and 
 }
 
 .sign {
+    display: flex;
+    flex-direction: column;
     width: 370px; height: 196px;
     align-items: center; justify-content: center;
     gap: 8px;

@@ -1,5 +1,14 @@
 /* The quest panel's styles */
 
+* {
+    box-sizing: border-box;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+}
+
 .title {
     font-size: 28px;
     font-weight: bold;

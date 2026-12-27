@@ -81,6 +81,10 @@
 
 /* ==== 1. THE FOUR BASIC SELECTORS ======================================================= */
 
+* {
+    box-sizing: border-box;
+}
+
 /* Type: every element of one kind. You don't need to add anything else to your Java.
    Java:  new UIText("Feed the wolves")
    Board: all twelve pieces of text. The words on the buttons and the checkbox are parts, which

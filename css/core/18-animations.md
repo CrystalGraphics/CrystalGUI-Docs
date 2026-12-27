@@ -522,6 +522,8 @@ its button should follow:
 }
 
 .text {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 26px; bottom: 22px;
     gap: 4px;
     animation: arrive 0.5s ease-out 0.3s both;
@@ -795,11 +797,14 @@ note.onAnimation.connect(event -> {
 
 ```css
 .notes {
+    display: flex;
+    flex-direction: column;
     position: absolute; right: 22px; top: 22px;
     gap: 12px;
 }
 
 .note {
+    display: flex;
     position: relative;
     width: 440px; height: 84px;
     overflow: hidden; flex-direction: row; align-items: center; gap: 14px;
@@ -837,6 +842,8 @@ note.onAnimation.connect(event -> {
 }
 
 .face {
+    display: flex;
+    flex-direction: column;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border-radius: 27px; background: #ffd60a;
@@ -853,7 +860,7 @@ note.onAnimation.connect(event -> {
     background-size: 60% 60%; background-position: center; background-repeat: no-repeat;
 }
 
-.words { flex-grow: 1; gap: 3px; }
+.words { display: flex; flex-direction: column; flex-grow: 1; gap: 3px; }
 
 .what {
     color: #17171a;
@@ -863,6 +870,8 @@ note.onAnimation.connect(event -> {
 .more { color: #6a6a73; font-size: 15px; }
 
 .fix {
+    display: flex;
+    flex-direction: column;
     height: 36px;
     align-items: center; justify-content: center;
     padding: 0 14px;
@@ -941,6 +950,8 @@ follows it down, so players can see how hard they were hit.
 
 ```css
 .level {
+    display: flex;
+    flex-direction: column;
     width: 540px;
     gap: 22px;
     padding: 28px 30px 30px 30px;
@@ -950,6 +961,7 @@ follows it down, so players can see how hard they were hit.
 .level text { color: #17171a; }
 
 .top {
+    display: flex;
     flex-direction: row; align-items: center; gap: 20px;
 }
 
@@ -980,6 +992,8 @@ follows it down, so players can see how hard they were hit.
 }
 
 .gain {
+    display: flex;
+    flex-direction: column;
     height: 34px;
     align-items: center; justify-content: center;
     padding: 0 14px;
@@ -1096,11 +1110,14 @@ waiting for *Quit*.
 
 ```css
 .choices {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 34px; bottom: 34px;
     gap: 4px;
 }
 
 .choice {
+    display: flex;
     width: 330px; height: 58px;
     flex-direction: row; align-items: center; gap: 14px;
     padding: 0 20px;
@@ -1250,6 +1267,7 @@ air, and a little taller. Its shadow has a set of its own, which is smallest at 
 }
 
 .shear {
+    display: flex;
     position: absolute; left: 20px; bottom: 20px;
     width: 368px; height: 48px;
     flex-direction: row; align-items: center; justify-content: center; gap: 10px;
@@ -1291,11 +1309,14 @@ drawn a movement you like, use it everywhere.
 
 ```css
 .toasts {
+    display: flex;
+    flex-direction: column;
     position: absolute; right: 18px; top: 34px;
     gap: 12px;
 }
 
 .toast {
+    display: flex;
     position: relative;
     width: 396px; height: 92px;
     overflow: hidden; flex-direction: row; align-items: center; gap: 16px;
@@ -1315,7 +1336,7 @@ drawn a movement you like, use it everywhere.
 
 .icon { width: 48px; height: 48px; }
 
-.says { gap: 8px; }
+.says { display: flex; flex-direction: column; gap: 8px; }
 
 .toast .detail { color: #b8aa9c; }
 
@@ -1353,7 +1374,7 @@ and grows:
 <summary>All the CSS for the XP bar</summary>
 
 ```css
-.hud { width: 560px; align-items: center; }
+.hud { display: flex; flex-direction: column; width: 560px; align-items: center; }
 
 .hud text { font-family: "Minecraft"; }
 
@@ -1424,6 +1445,7 @@ and grows:
 }
 
 .said {
+    display: flex;
     height: 44px;
     flex-direction: row; align-items: center; gap: 10px;
     margin-top: 14px; padding: 0 16px 0 8px;
@@ -1496,6 +1518,8 @@ Only *Quests* keeps moving afterwards, because it has something to collect. **If
 
 ```css
 .rows {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 40px; top: 30px;
     gap: 6px;
 }
@@ -1511,6 +1535,7 @@ Only *Quests* keeps moving afterwards, because it has something to collect. **If
 }
 
 .row {
+    display: flex;
     width: 340px; height: 62px;
     flex-direction: row; align-items: center; gap: 14px;
     padding: 0 14px;
@@ -1525,6 +1550,8 @@ Only *Quests* keeps moving afterwards, because it has something to collect. **If
 .thing { width: 32px; height: 32px; }
 
 .key {
+    display: flex;
+    flex-direction: column;
     width: 28px; height: 28px;
     align-items: center; justify-content: center;
     border-radius: 4px; background: #ffffff1f;
@@ -1648,7 +1675,13 @@ The card's stylesheet and its page with every step in them. The other files are 
 ```css
 /* A plain card: nothing on it glows or moves yet */
 
+* {
+    box-sizing: border-box;
+}
+
 .stage {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     background: #0b0b0d;
@@ -1690,6 +1723,7 @@ The card's stylesheet and its page with every step in them. The other files are 
 }
 
 .live {
+    display: flex;
     position: absolute; left: 22px; top: 22px;
     height: 32px;
     flex-direction: row; align-items: center; gap: 8px;
@@ -1714,6 +1748,8 @@ The card's stylesheet and its page with every step in them. The other files are 
 }
 
 .text {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 26px; bottom: 22px;
     gap: 4px;
     animation: arrive 0.5s ease-out 0.3s both;

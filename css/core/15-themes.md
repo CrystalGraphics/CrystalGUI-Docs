@@ -352,6 +352,7 @@ Last, add this rule at the end of `quest.css`. It puts the heading on the left a
 
 ```css
 .top {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -810,6 +811,8 @@ The fix is to work it out again on the element whose theme you want to use. In `
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     padding: 16px;
     border: 2px solid #c9a15a;
@@ -1188,7 +1191,13 @@ as the starter's. The answers to *Try it yourself* aren't in them.
 ```css
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: 12px;
     background: var(--surface-panel);
@@ -1202,6 +1211,7 @@ as the starter's. The answers to *Try it yourself* aren't in them.
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
@@ -1213,6 +1223,8 @@ as the starter's. The answers to *Try it yourself* aren't in them.
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     padding: 16px;
     border: 2px solid #c9a15a;
@@ -1223,6 +1235,7 @@ as the starter's. The answers to *Try it yourself* aren't in them.
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -1284,6 +1297,7 @@ as the starter's. The answers to *Try it yourself* aren't in them.
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -1302,6 +1316,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid var(--border-base);
@@ -1310,6 +1326,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }
@@ -1347,6 +1364,7 @@ textfield {
 }
 
 .top {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -1365,6 +1383,10 @@ textfield {
  * @kind    dark
  * @extends crystalgui:crystal-dark
  */
+
+* {
+    box-sizing: border-box;
+}
 
 theme {
     --fg: #f4e9d8;
@@ -1392,6 +1414,10 @@ theme {
  * @kind    dark
  * @extends wolfquest:wolf-den
  */
+
+* {
+    box-sizing: border-box;
+}
 
 theme {
     --fg: #e6f3fb;

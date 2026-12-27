@@ -45,6 +45,8 @@ it to `.panel`, between `border` and `margin`:
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 400px;
     padding: 20px;
     border: 2px solid #c9a15a;
@@ -629,6 +631,8 @@ Put these rules below your `/* Blaze */` comment:
 }
 
 .words {
+    display: flex;
+    flex-direction: column;
     align-items: center;
 }
 
@@ -672,6 +676,7 @@ Put these rules below your `/* Blaze */` comment:
 - **The strip gets taller by itself.** It has no `height`, so it's as tall as it needs to be for its contents, with the
   gaps, padding and border.
 - **Three containers each put their own children in the middle.** `.panel` and `.words` need `align-items: center`.
+  `.words` was a plain container until now, so it needs `display: flex` and `flex-direction: column` too.
   `.bottom` has had it since you [tidied up the row](06-arrange-elements-in-rows-and-columns.md#3-tidy-up-the-row). Now
   that `.bottom` uses a column, *across* means left to right there too.
 - **Two elements need `width: 100%`.** The strip fills the width inside the panel's padding. Then **Accept** fills the

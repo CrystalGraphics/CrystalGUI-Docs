@@ -1,5 +1,9 @@
 /* The quest board's styles */
 
+* {
+    box-sizing: border-box;
+}
+
 :root {
     --quest-text: #f4e9d8;
     --quest-highlight: #ffd257;
@@ -7,6 +11,8 @@
 }
 
 .board {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     gap: var(--quest-space);
     background: #140f0a;
@@ -20,6 +26,7 @@
 }
 
 #quests {
+    display: flex;
     flex-direction: row;
     gap: var(--quest-space);
 }
@@ -31,6 +38,8 @@
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     --quest-title: var(--quest-highlight);
     flex-grow: 1;
     padding: 16px;
@@ -41,6 +50,7 @@
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: var(--quest-space);
@@ -102,6 +112,7 @@
 }
 
 .options {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;
@@ -120,6 +131,8 @@ textfield {
 }
 
 .status {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
     padding: 12px;
     border: 1px solid #5c4526;
@@ -128,6 +141,7 @@ textfield {
 }
 
 .status-row {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }

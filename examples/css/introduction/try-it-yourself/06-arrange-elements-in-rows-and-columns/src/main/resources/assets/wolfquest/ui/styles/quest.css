@@ -1,5 +1,14 @@
 /* The quest panel's styles */
 
+* {
+    box-sizing: border-box;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+}
+
 .title {
     font-size: 28px;
     font-weight: bold;
@@ -10,6 +19,8 @@ text {
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 440px;
     padding: 20px;
     border: 2px solid #c9a15a;
@@ -19,6 +30,7 @@ text {
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -38,6 +50,7 @@ text {
 }
 
 .words {
+    display: flex;
     flex-grow: 1;
     flex-direction: row;
     align-items: center;
