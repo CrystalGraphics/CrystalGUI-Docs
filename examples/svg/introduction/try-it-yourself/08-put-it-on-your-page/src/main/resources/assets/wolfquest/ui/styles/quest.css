@@ -4,15 +4,15 @@
     box-sizing: border-box;
 }
 
-.page {
-    display: flex;
-    flex-direction: column;
-}
-
 .title {
     color: #ffd257;
     font-size: 28px;
     font-weight: bold;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
 }
 
 .panel {
