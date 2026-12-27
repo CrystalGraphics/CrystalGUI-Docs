@@ -315,6 +315,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 | `max()` | the largest of its values, so `max(80px, 200px)` is `200px` | `width: max(80px, 200px)` |
 | `clamp()` | `clamp(smallest, wanted, largest)`: the wanted length, kept between the other two. `clamp(4px, 20px, 9px)` is `9px` | `width: clamp(4px, 20px, 9px)` |
 | `round()`, `mod()`, `rem()` | a value rounded to a step, or what's left over. `round(up, 11px, 5px)` is `15px` | `width: round(up, 11px, 5px)` |
+| `progress()` | how far a value is from one length to another, from `0` to `1`. `progress(80px, 0px, 200px)` is `0.4`, because `80px` is four tenths of the way. With `no-clamp` in front, it can go past both ends | `opacity: progress(100vw, 400px, 1000px)` |
 | `abs()`, `sign()` | the value without its minus sign, or `-1`, `0` or `1` | `width: abs(-20px)` |
 | `sin()`, `cos()`, `tan()`, `asin()`, `acos()`, `atan()`, `atan2()` | trigonometry, for placing things round a circle | `left: calc(50% + 60px * cos(45deg))` |
 | `pow()`, `sqrt()`, `hypot()`, `log()`, `exp()` | powers and roots, and the constants `pi` and `e` | `width: calc(10px * sqrt(16))` |
@@ -423,6 +424,89 @@ square below starts `100ms` after the one before it:
 - **A rule that reaches into another element's parts with [::part()](../../core/11-parts.md) counts as `1`,** as in
   Chromium: a part's place is its host's business.
 - **They work in a stylesheet,** not in a style set on one element from Java, and not inside a `@keyframes` step.
+
+---
+
+## A random value: random()
+
+Stars, confetti and falling leaves look wrong in neat rows. **`random()` picks a value between two others, and each
+element gets its own,** so one rule can scatter as many as you like.
+
+`random(0px, 290px)` is a length somewhere from `0px` to `290px`. With a third value, it only picks in steps of that
+size: `random(20px, 110px, 15px)` is `20px`, `35px`, `50px` and so on, up to `110px`.
+
+Each picture below is one rule on 40 elements, or 12 for the houses:
+
+<p><img src="../../../images/css/reference/values/units/random.avif" alt="Four dark cards. In the first, 40 white dots of different sizes are scattered like stars. In the second, 40 small strips in four colours lie at every angle, like confetti. In the third, 12 blue houses stand in a row, each a different height, like a town at night. In the fourth, 40 gold squares of different sizes are scattered, and every one of them is exactly square" width="880"></p>
+
+<details>
+<summary>The CSS in this picture</summary>
+
+Each card is a `.sky` with its elements in it, as well as the CSS in its label:
+
+```css
+.sky {
+    width: 300px;
+    height: 150px;
+    background: #141b2d;
+}
+
+.star, .strip, .square {
+    position: absolute;
+    left: random(0px, 290px);
+    top: random(0px, 140px);
+}
+
+.star { border-radius: 50%; background: #ffffff; }
+.square { background: #d9a93f; }
+
+.strip { width: 12px; height: 5px; }
+.strip:nth-child(4n) { background: #ff6b6b; }
+.strip:nth-child(4n + 1) { background: #ffd93d; }
+.strip:nth-child(4n + 2) { background: #6bcb77; }
+.strip:nth-child(4n + 3) { background: #4d96ff; }
+
+.town {
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.house {
+    width: 25px;
+    background: #2f4a7a;
+}
+```
+
+</details>
+
+**Two properties pick different numbers,** so `width: random(4px, 16px)` and `height: random(4px, 16px)` make
+rectangles. To give them the same one, name it. Any name that starts with `--` will do, and everything that uses that name
+and the same values shares a pick:
+
+```css
+.square {
+    width: random(element-scoped --size, 4px, 16px);
+    height: random(element-scoped --size, 4px, 16px);
+}
+```
+
+`element-scoped` keeps it to one element. Without it, the name is shared by every element, so all the squares would be
+the same size.
+
+**Values**
+
+| Value | What it picks | Try |
+|---|---|---|
+| `random(smallest, largest)` | anything between the two | `rotate: random(-90deg, 90deg)` |
+| `random(smallest, largest, step)` | the smallest value, or a number of steps above it | `height: random(20px, 110px, 15px)` |
+| a name first, such as `--size` | the same pick wherever that name is used with the same values | `width: random(--size, 4px, 16px)` |
+| `element-scoped` and a name | the same pick in all of one element's properties, and a new one for each element | `width: random(element-scoped --size, 4px, 16px)` |
+| `fixed` and a number from `0` to `1` | that share of the way, so nothing's left to chance | `width: random(fixed 0.5, 0px, 100px)` |
+
+- **It works with any kind of number:** lengths, angles, times and plain numbers. Both ends have to be the same kind.
+- **An element keeps its pick for as long as it's there.** Hovering it, or changing its class, doesn't pick again. Opening
+  the window again does.
+- **It works in a stylesheet,** not in a style set on one element from Java.
 
 ---
 

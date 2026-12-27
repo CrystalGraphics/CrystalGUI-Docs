@@ -409,8 +409,6 @@ couldn't use. They're listed here so you know it isn't a typing mistake of yours
 
 | You wrote | What it does in a browser | What to write here |
 |---|---|---|
-| `random()` | picks a random number | pick it in Java, and set it as a [CSS variable](../core/13-variables.md) |
-| `progress()` | says how far a value is between two others | work it out with [calc()](values/units.md#sums-calc-min-max-and-clamp) |
 | `element()` | uses another element as a picture | a picture file, with [url()](values/url.md) |
 | `device-cmyk()` | writes a colour as printer inks | the colour in [any other way](values/colours.md) |
 | `attr()` with a type | uses an element's attribute as a length or a colour | a [CSS variable](../core/13-variables.md) set from Java. `attr()` on its own works in [content](selectors/pseudo-elements.md#content) |
