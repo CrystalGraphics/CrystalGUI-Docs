@@ -432,7 +432,6 @@ And between day and night, there's the time that everybody takes a picture of. I
 
 ```css
 .scene {
-    position: relative;
     --evening: max(0, 1 - abs(var(--hour, 13) - 18.8) / 2.2);
 }
 
@@ -457,7 +456,6 @@ One thing is left. Choose *Nairobi*. It's `22:00` there, so it's night at once. 
 }
 
 .page {
-    position: relative;
     transition: --hour 0.8s ease-in-out;
 }
 ```

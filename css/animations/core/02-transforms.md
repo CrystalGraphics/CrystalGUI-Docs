@@ -90,6 +90,8 @@ Let it glide there, with the line you know from the last lesson, in `.card`:
 }
 ```
 
+`position: relative` was there already. The card has a front and a back, and that line keeps both of them on the card.
+
 **You should see:** the card rises a little when you point at it, and settles when you leave.
 
 <p><img src="../../../images/css/animations/core/02-transforms/step-1.avif" alt="A clip of the card. The pointer moves onto it, and it rises a little. The words under it don't move. The pointer leaves, and it goes back" width="460"></p>

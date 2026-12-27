@@ -197,6 +197,10 @@
     scale: 1 1;
 }
 
+.words {
+    position: relative;
+}
+
 .done .words {
     opacity: 0.5;
 }
@@ -268,7 +272,6 @@
 }
 
 .words {
-    position: relative;
     transition: opacity 0.25s 0.1s;
 }
 
