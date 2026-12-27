@@ -5,7 +5,13 @@
     src: url("bank:ui/fonts/IBMPlexSans-Regular.ttf");
 }
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     gap: 18px;
@@ -25,6 +31,7 @@
 
 /* An ingot and a number */
 .gold-amount {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 10px;
@@ -42,10 +49,13 @@
 
 /* Where the gold is: two equal places */
 .places {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
 .place {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     width: 0;
     gap: 12px;
@@ -70,9 +80,13 @@
 
 /* How much to move, and which way */
 .move-gold {
+    display: flex;
+    flex-direction: column;
     gap: 18px;
 }
 .asking {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
 }
 .amount {
@@ -104,10 +118,12 @@
     color: #ffaea5;
 }
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
 .action {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
@@ -162,6 +178,8 @@
 
 /* The gold pile */
 .vault {
+    display: flex;
+    flex-direction: column;
     height: 176px;
     align-items: center;
     justify-content: center;
@@ -183,6 +201,8 @@
 
 /* The two tabs */
 .tabs {
+    display: flex;
+    flex-direction: column;
     gap: 18px;
 }
 .tabs .tab-strip {
@@ -228,6 +248,8 @@
 
 /* History */
 .history {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 0;
     flex-grow: 1;
@@ -238,6 +260,7 @@
     flex-grow: 1;
 }
 .entry {
+    display: flex;
     flex-direction: column;
     align-items: stretch;
     width: 100%;
@@ -252,6 +275,7 @@
     display: none;
 }
 .entry .inside {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 14px;
@@ -273,6 +297,8 @@
     overlay: icon("bank:arrow-right");
 }
 .entry .words {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     gap: 2px;
 }
@@ -299,6 +325,7 @@
 
 /* One transaction */
 .back {
+    display: flex;
     flex-direction: row;
     align-items: center;
     align-self: flex-start;
@@ -324,6 +351,8 @@
     overlay: icon("bank:chevron-left");
 }
 .moved {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 14px;
     padding: 14px 0 12px;

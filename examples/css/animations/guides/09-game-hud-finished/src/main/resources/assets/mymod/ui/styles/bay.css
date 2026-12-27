@@ -19,10 +19,6 @@
 .page.as-tide, .spirit.tide, .band.tide { --tint: #5ab4ff; --pale: #d4ecff; --deep: #1464e8; }
 .spirit.fire, .band.fire { --tint: #ff9a3e; --pale: #ffe2a8; --deep: #ff5a14; }
 .page text { font-family: "Philosopher"; font-weight: 700; color: #ffffff; text-shadow: 0 1px 3px #0a1238b0; }
-.world {
-    position: relative;
-}
-
 .world, .bay, .hurt, .dusk, .white, .hud, .numbers, .motes, .effects, .drops, .cut, .ending { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 .hurt, .dusk, .white, .numbers, .motes, .hud, .cut, .ending, .effects, .drops { pointer-events: none; }
 
