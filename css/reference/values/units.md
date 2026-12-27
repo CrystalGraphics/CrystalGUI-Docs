@@ -27,6 +27,8 @@ pixels wide, and each bar's width is `10` of something:
 
 ```css
 .area {
+    display: flex;
+    flex-direction: column;
     width: 300px;
     height: 60px;
     align-items: flex-start;
@@ -291,6 +293,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .area {
+    display: flex;
+    flex-direction: column;
     width: 300px;
     height: 60px;
     align-items: flex-start;

@@ -36,6 +36,8 @@ panel, on the title. A picture in another font, or with a different card, has it
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -87,6 +89,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -146,6 +150,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -205,6 +211,8 @@ The title is in JetBrains Mono, at a slightly smaller size:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -331,6 +339,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -398,6 +408,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -465,6 +477,8 @@ The font is Source Han Sans JP, from the file `assets/mymod/ui/fonts/SourceHanSa
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -529,6 +543,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -579,6 +595,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -632,6 +650,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -685,6 +705,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -748,6 +770,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -817,6 +841,8 @@ The font is Roboto Flex, from the file `assets/mymod/ui/fonts/RobotoFlex.ttf`:
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -872,6 +898,8 @@ The font is Roboto Flex, from the file `assets/mymod/ui/fonts/RobotoFlex.ttf`:
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -928,6 +956,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -982,6 +1012,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;

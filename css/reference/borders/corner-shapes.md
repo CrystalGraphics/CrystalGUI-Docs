@@ -51,6 +51,9 @@ all, such as a diamond or a hexagon, use [border-shape](#border-shape).
 
 ```css
 .card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -86,6 +89,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -180,6 +186,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;

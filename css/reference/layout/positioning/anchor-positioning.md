@@ -251,7 +251,7 @@ Leaving out the background and the captions:
     margin-bottom: 8px; padding: 6px 14px;
     position-anchor: --map; position-area: top;
 }
-.map, .shop { anchor-name: --map; border: 3px solid #ffd257; }
+.map, .shop { box-sizing: border-box; anchor-name: --map; border: 3px solid #ffd257; }
 ```
 
 </details>

@@ -244,7 +244,7 @@ speech.append(inner);
 ```
 
 ```css
-.say { flex-direction: row; }
+.say { display: flex; flex-direction: row; }
 .say::before { content: open-quote; }
 .say::after { content: close-quote; }
 ```

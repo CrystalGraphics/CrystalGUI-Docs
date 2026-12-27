@@ -25,6 +25,8 @@ the CSS is:
 
 ```css
 .scene {
+    display: flex;
+    flex-direction: column;
     width: 220px;
     height: 120px;
     align-items: center;
@@ -34,6 +36,7 @@ the CSS is:
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 10px;
@@ -52,6 +55,7 @@ text {
 .controls .icon { width: 22px; height: 22px; }
 
 .controls .main {
+    box-sizing: border-box;
     width: 46px;
     height: 46px;
     padding: 11px;
@@ -71,12 +75,13 @@ text {
 .toolbar .danger { color: #ff7a6b; }
 
 /* Messages: the icon's colour says what kind each one is */
-.list { gap: 8px; }
+.list { display: flex; flex-direction: column; gap: 8px; }
 .warning { color: #ffc84a; }
 .error { color: #ff6b5e; }
 
 /* A search box */
 .search {
+    box-sizing: border-box;
     width: 190px;
     padding: 7px 10px;
     border: 1px solid #56606f;
@@ -89,6 +94,7 @@ text {
 
 /* Tabs with a line under the open one */
 .tab {
+    box-sizing: border-box;
     width: 32px;
     height: 34px;
     padding: 4px;

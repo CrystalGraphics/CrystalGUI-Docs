@@ -78,7 +78,7 @@ is one `@apply` line:
     border-left: 8px solid var(--c);
     background: color-mix(in srgb, var(--c) 25%, #141a26);
 }
-.col { width: 230px; gap: 12px; }
+.col { display: flex; flex-direction: column; width: 230px; gap: 12px; }
 .x { padding: 11px 14px; border-radius: 12px; }
 .x text { font-size: 18px; font-weight: bold; }
 .a { @apply --toast(#54d98c); }
@@ -93,7 +93,7 @@ is one `@apply` line:
     border: 4px solid color-mix(in srgb, var(--c) 45%, white);
     background: radial-gradient(circle at 35% 30%, white, var(--c) 45%, color-mix(in srgb, var(--c) 40%, black));
 }
-.row { flex-direction: row; gap: 10px; }
+.row { display: flex; flex-direction: row; gap: 10px; }
 .o {
     width: 80px; height: 80px;
     align-items: center; justify-content: center;
@@ -112,7 +112,7 @@ is one `@apply` line:
     background: linear-gradient(to bottom, color-mix(in srgb, var(--c) 70%, white), var(--c));
     box-shadow: 0 6px 0 color-mix(in srgb, var(--c) 50%, black);
 }
-.col { gap: 18px; }
+.col { display: flex; flex-direction: column; gap: 18px; }
 .x {
     width: 180px; height: 44px;
     align-items: center; justify-content: center;

@@ -1088,6 +1088,8 @@ box("medal", box("band"), box("gold"))
 
 ```css
 .medal {
+    display: flex;
+    flex-direction: column;
     width: 50px;
     height: 104px;
     align-items: center;
@@ -1102,6 +1104,7 @@ box("medal", box("band"), box("gold"))
 }
 
 .gold {
+    box-sizing: border-box;
     width: 46px;
     height: 46px;
     margin-top: -4px;

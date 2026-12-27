@@ -247,6 +247,7 @@ Put these rules below your `/* Frozen */` comment:
 }
 
 .panel {
+    display: flex; flex-direction: column;
     width: 404px;
     padding: 24px;
     border: 4px solid #f6fcff;
@@ -263,6 +264,7 @@ Put these rules below your `/* Frozen */` comment:
 }
 
 .bottom {
+    display: flex; flex-direction: row;
     padding: 6px;
     border: 1px solid #f6fcff;
     border-radius: 30px;
@@ -418,6 +420,7 @@ Put these rules below your `/* Cherry Grove */` comment:
 }
 
 .panel {
+    display: flex; flex-direction: column;
     width: 416px;
     padding: 28px;
     border: 3px solid #e58aa9;
@@ -435,6 +438,7 @@ Put these rules below your `/* Cherry Grove */` comment:
 }
 
 .bottom {
+    display: flex; flex-direction: row;
     width: 100%;
     gap: 14px;
     padding: 12px;
@@ -595,6 +599,7 @@ Put these rules below your `/* Blaze */` comment:
 }
 
 .panel {
+    display: flex; flex-direction: column;
     width: 300px;
     padding: 16px;
     border: 4px solid #fff4d6;
@@ -612,6 +617,7 @@ Put these rules below your `/* Blaze */` comment:
 }
 
 .bottom {
+    display: flex;
     flex-direction: column;
     width: 100%;
     padding: 10px;

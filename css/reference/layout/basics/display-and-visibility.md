@@ -85,7 +85,7 @@ The same four items, and one line of CSS apart:
     border-radius: 14px; background: #1d2431;
 }
 .i text { font-size: 30px; }
-.gone { visibility: hidden; }
+.gone { display: flex; flex-direction: column; visibility: hidden; }
 ```
 
 </details>
@@ -115,7 +115,7 @@ Leaving out the background and the captions:
     width: 146px; height: 140px;
     gap: 4px;
 }
-.d0 { flex-direction: row; }
+.d0 { display: flex; flex-direction: row; }
 .d1 {
     display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 40px;
 }

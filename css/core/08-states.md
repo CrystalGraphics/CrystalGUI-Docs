@@ -97,7 +97,7 @@ button:active {
 **`.card:hover`**
 
 ```css
-.cards { flex-direction: row; gap: 14px; }
+.cards { display: flex; flex-direction: row; gap: 14px; }
 .card {
     width: 110px; height: 140px;
     align-items: center; justify-content: center; gap: 8px;

@@ -51,14 +51,14 @@ slider. The first has no CSS for them at all:
 **No CSS of yours**
 
 ```css
-.f { gap: 18px; align-items: center; }
+.f { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 ```
 
 **A pirate game**
 
 ```css
 .scene { background: #3a2615; }
-.f { gap: 18px; align-items: center; }
+.f { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 button {
     width: 150px; height: 46px;
     border: 3px solid #e0b050; border-radius: 6px; background: #7a4a22; color: #ffe9b8;
@@ -74,7 +74,7 @@ slider::part(thumb) { border-color: #7a4a22; background: #ffe9b8; }
 
 ```css
 .scene { background: #0b0714; }
-.f { gap: 18px; align-items: center; }
+.f { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 button {
     width: 150px; height: 46px;
     border: 2px solid #ff4fd8; border-radius: 0; background: #1c0b2b; color: #ff9be9;
@@ -93,7 +93,7 @@ slider::part(thumb) { border-color: #5ff0ff; background: #0b0714; }
 
 ```css
 .scene { background: #fbe6ea; }
-.f { gap: 18px; align-items: center; }
+.f { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 button {
     width: 150px; height: 48px;
     border-radius: 24px; background: #ff8fab; color: white;

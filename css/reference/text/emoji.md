@@ -112,6 +112,7 @@ the list with Escape. The text box here is `260px` wide:
 
 ```css
 textfield {
+    box-sizing: border-box;
     width: 260px;
 }
 ```

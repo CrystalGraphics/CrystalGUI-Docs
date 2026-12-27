@@ -322,6 +322,8 @@ The words have this rule, and each panel's label is the CSS that's different in 
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 220px;
     height: 150px;
     align-items: center;
@@ -340,6 +342,8 @@ The sentences have this one:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 300px;
     height: 230px;
     align-items: center;

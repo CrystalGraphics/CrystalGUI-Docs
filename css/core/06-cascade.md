@@ -87,7 +87,7 @@ it's different. In each of these, **the second rule has to win**:
 **Danger beats healthy**
 
 ```css
-.col { width: 210px; gap: 8px; }
+.col { display: flex; flex-direction: column; width: 210px; gap: 8px; }
 .hp {
     height: 26px;
     padding: 4px; margin-bottom: 8px;
@@ -103,7 +103,7 @@ it's different. In each of these, **the second rule has to win**:
 **Sold out beats gold**
 
 ```css
-.col { gap: 18px; }
+.col { display: flex; flex-direction: column; gap: 18px; }
 .b {
     width: 170px; height: 52px;
     align-items: center; justify-content: center;

@@ -94,6 +94,9 @@ Most pictures in this part of the page show a sentence, in a `UIText` with the c
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -127,6 +130,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -211,6 +216,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -290,6 +297,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -345,6 +354,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -400,6 +411,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -460,6 +473,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -519,6 +534,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -577,6 +594,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -633,6 +652,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -713,6 +734,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -764,6 +787,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -830,6 +855,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -884,6 +911,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -940,6 +969,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1000,6 +1031,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1071,6 +1104,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1123,6 +1158,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1184,6 +1221,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1255,6 +1294,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1363,6 +1404,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1418,6 +1461,8 @@ The word is a `UIText` with the class `title`, on a slate card:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1485,6 +1530,8 @@ The pictures in this part of the page show one word, *Wolves*, in a `UIText` wit
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1518,6 +1565,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1587,6 +1636,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1644,6 +1695,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1702,6 +1755,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1759,6 +1814,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1812,6 +1869,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1866,6 +1925,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;
@@ -1919,6 +1980,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;

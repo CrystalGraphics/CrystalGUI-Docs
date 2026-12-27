@@ -26,6 +26,8 @@ Each label is the CSS that's different in that card. Each card has this CSS too:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 76px;
     height: 48px;
     align-items: center;
@@ -78,6 +80,8 @@ the card has this CSS, as well as the CSS in the label:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 76px;
     height: 48px;
     align-items: center;
@@ -298,6 +302,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 76px;
     height: 48px;
     align-items: center;

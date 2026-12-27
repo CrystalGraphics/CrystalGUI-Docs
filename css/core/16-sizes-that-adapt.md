@@ -45,7 +45,7 @@ drag. Each of these is one rule, and it's right at every size:
 **`padding: 0.4em 1em`**
 
 ```css
-.col { gap: 12px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 12px; align-items: center; }
 .s1 { font-size: 14px; }
 .s2 { font-size: 22px; }
 .s3 { font-size: 36px; }
@@ -62,11 +62,11 @@ drag. Each of these is one rule, and it's right at every size:
 **`width: 1.1em`**
 
 ```css
-.col { gap: 14px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 14px; align-items: center; }
 .s1 .h { font-size: 18px; }
 .s2 .h { font-size: 32px; }
 .s3 .h { font-size: 50px; }
-.hp { flex-direction: row; gap: 6px; }
+.hp { display: flex; flex-direction: row; gap: 6px; }
 .h {
     width: 1.1em; height: 1.1em;
     align-items: center; justify-content: center;
@@ -77,7 +77,7 @@ drag. Each of these is one rule, and it's right at every size:
 **`width: calc(100% - 70px)`**
 
 ```css
-.col { gap: 18px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 .bar {
     width: 250px;
     flex-direction: row; gap: 10px;
@@ -100,7 +100,7 @@ drag. Each of these is one rule, and it's right at every size:
 **`width: min(100%, 170px)`**
 
 ```css
-.col { gap: 16px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 16px; align-items: center; }
 .panel {
     width: 250px;
     align-items: center;

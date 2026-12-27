@@ -367,12 +367,15 @@ back. Nothing else in the Java knows about the transition:
 
 ```css
 .list-page, .detail-page {
+    display: flex;
+    flex-direction: column;
     width: 100%; height: 100%;
     align-items: center; justify-content: center; gap: 16px;
     background: #101012;
 }
 
 .row {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
 }
 

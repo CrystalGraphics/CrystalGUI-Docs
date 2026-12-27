@@ -288,6 +288,7 @@ box("path", text("step", "Home"), text("step", "›  Photos"), box("next", text(
 
 ```css
 .path {
+    display: flex;
     flex-direction: row;
     gap: 8px;
 }
@@ -313,6 +314,9 @@ box("more", box("first", text("row", "Open"), text("row", "Send to  ›"), text(
 
 ```css
 .first, .second {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 104px;
     padding: 6px 10px;
     gap: 5px;
@@ -346,6 +350,7 @@ box("ask", text("row", "Find or do anything"))
 
 ```css
 .ask {
+    box-sizing: border-box;
     width: 176px;
     padding: 9px 12px;
     border-radius: 6px;
@@ -373,6 +378,7 @@ box("dock", box("item"), box("item"), box("item"), box("item"), box("item"))
 
 ```css
 .dock {
+    display: flex;
     flex-direction: row;
     align-items: flex-end;
     gap: 12px;
@@ -405,6 +411,7 @@ box("tree", box("folder", box("point"), text("row", "Photos")),
 
 ```css
 .folder {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
@@ -419,6 +426,7 @@ box("tree", box("folder", box("point"), text("row", "Photos")),
 }
 
 .inside {
+    box-sizing: border-box;
     height: 0;
     padding-left: 15px;
     overflow: hidden;

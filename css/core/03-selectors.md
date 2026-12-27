@@ -101,7 +101,7 @@ label, and everything that stands out in it was chosen by that selector:
 **`#boss`**
 
 ```css
-.list { width: 200px; gap: 8px; }
+.list { display: flex; flex-direction: column; width: 200px; gap: 8px; }
 .m {
     padding: 5px 14px;
     border-radius: 10px; background: #1d2431;
@@ -113,7 +113,7 @@ label, and everything that stands out in it was chosen by that selector:
 **`.party .leader`**
 
 ```css
-.party { width: 200px; gap: 8px; }
+.party { display: flex; flex-direction: column; width: 200px; gap: 8px; }
 .p {
     flex-direction: row; align-items: center; gap: 12px;
     padding: 8px 14px;

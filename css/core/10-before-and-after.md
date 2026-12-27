@@ -49,7 +49,7 @@ from CSS. None of them is in the Java:
 **`.task::before`**
 
 ```css
-.col { width: 220px; gap: 14px; }
+.col { display: flex; flex-direction: column; width: 220px; gap: 14px; }
 .task {
     flex-direction: row; align-items: center; gap: 12px;
 }
@@ -71,7 +71,7 @@ from CSS. None of them is in the Java:
 **`.face::after`**
 
 ```css
-.col { width: 190px; gap: 12px; }
+.col { display: flex; flex-direction: column; width: 190px; gap: 12px; }
 .f {
     flex-direction: row; align-items: center; gap: 16px;
 }

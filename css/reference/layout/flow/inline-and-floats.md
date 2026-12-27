@@ -26,11 +26,11 @@ Leaving out the background and the captions:
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
-.quest { width: 290px; }
+.quest { box-sizing: border-box; display: flex; flex-direction: column; width: 290px; }
 
 /* float */
 .card { height: 250px; }
-.note { display: block; width: 310px; }
+.note { box-sizing: border-box; display: block; width: 310px; }
 .pic {
     width: 104px; height: 104px;
     margin: 4px 12px 4px 0;
@@ -244,6 +244,7 @@ hint.append(new UIText(" until your helmet is on."));
 
 ```css
 .hint {
+    box-sizing: border-box;
     display: block;
     width: 260px;
 }
@@ -447,7 +448,7 @@ Leaving out the background and the captions:
     width: 352px; height: 240px;
     align-items: center; justify-content: center;
 }
-.note { display: block; width: 300px; }
+.note { box-sizing: border-box; display: block; width: 300px; }
 .portrait {
     width: 48px; height: 48px;
     float: left;

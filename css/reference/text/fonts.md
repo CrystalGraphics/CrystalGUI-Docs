@@ -50,6 +50,8 @@ too:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 330px;
     height: 140px;
     align-items: center;

@@ -129,7 +129,7 @@ text { color: #4a2f16; }
 .title {
     font-size: 30px; font-weight: bold; text-align: center;
 }
-.row { flex-direction: row; justify-content: space-between; }
+.row { display: flex; flex-direction: row; justify-content: space-between; }
 }
 ```
 
@@ -145,7 +145,7 @@ text { color: #4a2f16; }
 @scope (.debug) {
 text { color: #ffd257; font-family: "JetBrains Mono"; }
 .title { font-size: 14px; }
-.row { flex-direction: row; justify-content: space-between; }
+.row { display: flex; flex-direction: row; justify-content: space-between; }
 }
 ```
 

@@ -54,7 +54,7 @@ Leaving out the background and the captions:
     border: 14px solid #d9a93f;
 }
 .content { padding: 10px 60px; }
-.legend { flex-direction: row; gap: 16px; }
+.legend { display: flex; flex-direction: row; gap: 16px; }
 ```
 
 </details>
@@ -183,15 +183,15 @@ Leaving out the background and the captions:
 
 ```css
 /* width values */
-.a { width: 300px; }
-.b { width: 50%; }
-.c { width: auto; }
-.d { width: 12em; }
+.a { box-sizing: border-box; width: 300px; }
+.b { box-sizing: border-box; width: 50%; }
+.c { box-sizing: border-box; width: auto; }
+.d { box-sizing: border-box; width: 12em; }
 .e { align-self: flex-start; }
 
 /* width row */
-.b { width: 360px; }
-.c { width: 100%; }
+.b { box-sizing: border-box; width: 360px; }
+.c { box-sizing: border-box; width: 100%; }
 
 /* percent width */
 .holder {
@@ -282,17 +282,17 @@ Leaving out the background and the captions:
     width: 110px; height: 180px;
     flex-direction: row; justify-content: center;
 }
-.b { height: 60px; }
-.c { height: 50%; }
-.d { height: 100%; }
+.b { box-sizing: border-box; height: 60px; }
+.c { box-sizing: border-box; height: 50%; }
+.d { box-sizing: border-box; height: 100%; }
 .e { align-self: flex-start; }
 
 /* height column */
 .tall { width: 130px; height: 180px; }
 
 /* percent height */
-.set { height: 180px; }
-.half { height: 50%; }
+.set { display: flex; flex-direction: column; height: 180px; }
+.half { box-sizing: border-box; height: 50%; }
 ```
 
 </details>
@@ -346,10 +346,10 @@ Here's an element that asks for `width: 100px`, with a different smallest width 
 Leaving out the background and the captions:
 
 ```css
-.a, .b, .c { width: 100px; }
-.b { min-width: 340px; }
-.c { min-width: 50%; }
-.d { min-width: 300px; max-width: 140px; }
+.a, .b, .c { box-sizing: border-box; width: 100px; }
+.b { box-sizing: border-box; min-width: 340px; }
+.c { box-sizing: border-box; min-width: 50%; }
+.d { box-sizing: border-box; min-width: 300px; max-width: 140px; }
 ```
 
 </details>
@@ -442,7 +442,7 @@ Leaving out the background and the captions:
 ```css
 .b { max-width: 220px; }
 .c { max-width: 50%; }
-.d { width: 340px; max-width: 180px; }
+.d { box-sizing: border-box; width: 340px; max-width: 180px; }
 ```
 
 </details>
@@ -527,9 +527,9 @@ Leaving out the background and the captions:
 
 ```css
 .holder { width: 130px; padding: 6px; }
-.b { height: 50px; }
-.c { height: 50px; overflow: hidden; }
-.d { min-height: 50px; }
+.b { box-sizing: border-box; height: 50px; }
+.c { box-sizing: border-box; height: 50px; overflow: hidden; }
+.d { box-sizing: border-box; min-height: 50px; }
 .room { height: 100px; }
 ```
 
@@ -565,7 +565,7 @@ ratio, then four ratios at the same width. Each height is the width divided by t
 Leaving out the background and the captions:
 
 ```css
-.plain { width: 150px; padding: 0; }
+.plain { box-sizing: border-box; width: 150px; padding: 0; }
 .map {
     width: 150px;
     background-image: url("mymod:textures/gui/jewels.png"); background-size: 100% 100%;

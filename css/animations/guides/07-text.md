@@ -356,6 +356,7 @@ box("day", text("piece", "D"), text("piece", "A"), text("piece", "Y"),
 
 ```css
 .day {
+    display: flex;
     flex-direction: row;
     gap: 5px;
 }
@@ -517,6 +518,7 @@ box("ticker", box("tape", text("news", "The ferry is late today  ·  "), text("n
 }
 
 .tape {
+    display: flex;
     width: max-content;
     flex-direction: row;
     animation: tape 5s linear infinite;
@@ -541,11 +543,13 @@ box("mend", box("wrong", text("words", "teh"), box("stroke")), text("right", "th
 
 ```css
 .mend {
+    display: flex;
     flex-direction: row;
     gap: 9px;
 }
 
 .stroke {
+    box-sizing: border-box;
     position: absolute;
     left: -2px;
     right: -2px;

@@ -50,6 +50,7 @@ The two pictures at the top have big cards, on a dark background. Each label is 
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 250px;
     height: 150px;
     border-radius: 8px;
@@ -142,6 +143,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -176,6 +180,7 @@ The cards of the map, here and in the next section, have this CSS too:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 140px;
     height: 140px;
 }
@@ -224,6 +229,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 140px;
     height: 140px;
 }
@@ -303,6 +309,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -445,6 +454,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -580,6 +592,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -615,6 +630,7 @@ The cards in all the `sprite()` and `asset()` pictures have this CSS too:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 116px;
     height: 44px;
 }
@@ -732,6 +748,9 @@ This picture, and the others on cards like it, have this CSS as well as the CSS 
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -754,6 +773,7 @@ This picture, and the others on cards like it, have this CSS as well as the CSS 
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 116px;
     height: 44px;
 }
@@ -816,6 +836,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -979,6 +1002,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -1031,6 +1057,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -1068,6 +1097,7 @@ Here's the card's CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 140px;
     height: 140px;
     background-image: image("mymod:textures/gui/badge.png");
@@ -1102,6 +1132,7 @@ Here's the card's CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 100px;
     height: 60px;
     border-radius: 8px;
@@ -1181,6 +1212,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -1232,6 +1266,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -1279,6 +1316,7 @@ The cards in this section's pictures are bigger, on a dark background. Each card
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 250px;
     height: 150px;
     border-radius: 8px;

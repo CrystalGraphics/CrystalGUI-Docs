@@ -34,6 +34,9 @@ too. Only some of them have the word *Card* inside:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -110,6 +113,9 @@ too. Only some of them have the word *Card* inside:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -189,6 +195,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -248,6 +257,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -323,6 +335,9 @@ All three cards have this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 100px;
     height: 60px;
     border-radius: 8px;
@@ -637,6 +652,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;
@@ -777,6 +795,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     align-items: center;

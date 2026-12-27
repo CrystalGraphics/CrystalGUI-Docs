@@ -53,7 +53,7 @@ In anything made of several of the same. Nobody in these four has a class that s
     padding: 4px 18px;
     border-radius: 16px; background: #1d2431;
 }
-.opt { padding: 10px 0; align-items: center; }
+.opt { display: flex; flex-direction: column; padding: 10px 0; align-items: center; }
 .opt text { font-size: 21px; }
 .opt:not(:last-child) { border-bottom: 2px solid #56657f; }
 ```
@@ -61,9 +61,9 @@ In anything made of several of the same. Nobody in these four has a class that s
 **`.step:has(~ .now)`**
 
 ```css
-.col { align-items: center; gap: 18px; }
+.col { display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .cap { font-size: 22px; font-weight: bold; }
-.steps { flex-direction: row; gap: 8px; }
+.steps { display: flex; flex-direction: row; gap: 8px; }
 .step {
     width: 42px; height: 42px;
     align-items: center; justify-content: center;
@@ -93,7 +93,7 @@ In anything made of several of the same. Nobody in these four has a class that s
 **`.spell[element="fire"]`**
 
 ```css
-.col { width: 210px; gap: 10px; }
+.col { box-sizing: border-box; display: flex; flex-direction: column; width: 210px; gap: 10px; }
 .spell {
     flex-direction: row; align-items: center; gap: 12px;
     padding: 8px 14px;

@@ -316,7 +316,7 @@ Leaving out the background and the captions:
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
-.list { width: 300px; padding-left: 36px; }
+.list { box-sizing: border-box; width: 300px; padding-left: 36px; }
 ```
 
 </details>

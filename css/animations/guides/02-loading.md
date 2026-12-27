@@ -386,6 +386,7 @@ box("cup", box("coffee"))
 
 ```css
 .cup {
+    box-sizing: border-box;
     width: 50px;
     height: 46px;
     border: 3px solid #22211f;
@@ -421,6 +422,7 @@ box("map", box("square"), box("square"), box("square"), box("square"), box("squa
 
 ```css
 .map {
+    display: flex;
     width: 60px;
     height: 60px;
     flex-direction: row;
@@ -489,6 +491,8 @@ box("printer", box("slot"), box("tray", box("sheet")))
 
 ```css
 .printer {
+    display: flex;
+    flex-direction: column;
     align-items: center;
 }
 
@@ -549,6 +553,10 @@ box("clock", box("hand"))
 
 ```css
 .clock {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 54px;
     height: 54px;
     border: 3px solid #22211f;
@@ -556,6 +564,7 @@ box("clock", box("hand"))
 }
 
 .hand {
+    box-sizing: border-box;
     position: absolute;
     left: 22px;
     top: 6px;

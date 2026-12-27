@@ -104,7 +104,7 @@ Any time you've wanted a thin line between two things and ended up adding an emp
     display: grid; grid-template-columns: 58px 58px 58px; grid-template-rows: 58px 58px 58px; gap: 9px;
     rule: 3px solid #d9a93f;
 }
-.s { align-items: center; justify-content: center; }
+.s { display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .s text { font-size: 36px; }
 ```
 
@@ -534,7 +534,7 @@ Leaving out the background and the captions:
 .tabs {
     flex-direction: row; gap: 24px; rule: 3px solid #ffd257;
 }
-.tab { height: 120px; justify-content: center; }
+.tab { display: flex; flex-direction: column; height: 120px; justify-content: center; }
 ```
 
 </details>

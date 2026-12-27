@@ -47,7 +47,7 @@ what it was meant to look like on the right:
 
 ```css
 /* Wrong on purpose, in the rule for .old */
-.two { flex-direction: row; gap: 16px; }
+.two { display: flex; flex-direction: row; gap: 16px; }
 .col {
     width: 116px;
     align-items: center; gap: 10px;
@@ -68,7 +68,7 @@ what it was meant to look like on the right:
 
 ```css
 /* Wrong on purpose, in the rule for .old */
-.two { flex-direction: row; gap: 16px; }
+.two { display: flex; flex-direction: row; gap: 16px; }
 .col {
     width: 116px;
     align-items: center; gap: 10px;
@@ -91,7 +91,7 @@ what it was meant to look like on the right:
 
 ```css
 /* Wrong on purpose, in the rule for .old */
-.two { flex-direction: row; gap: 16px; }
+.two { display: flex; flex-direction: row; gap: 16px; }
 .col {
     width: 116px;
     align-items: center; gap: 10px;
@@ -117,7 +117,7 @@ what it was meant to look like on the right:
 
 ```css
 /* Wrong on purpose, in the rule for .old */
-.two { flex-direction: row; gap: 16px; }
+.two { display: flex; flex-direction: row; gap: 16px; }
 .col {
     width: 116px;
     align-items: center; gap: 10px;

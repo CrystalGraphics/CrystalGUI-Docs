@@ -32,6 +32,8 @@ panel. Except in the clips and the marker pictures, the card has this CSS too:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -81,6 +83,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -183,6 +187,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -248,6 +254,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -315,6 +323,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -376,6 +386,8 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -437,6 +449,8 @@ All three cards have this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;

@@ -34,6 +34,9 @@ Each label is the CSS that's different in that panel. The `UIText`'s own edges a
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -83,6 +86,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -138,6 +144,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -193,6 +202,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -248,6 +260,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -307,6 +322,9 @@ In this picture, the other pictures of marks and the one at the top of the page,
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -366,6 +384,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -419,6 +440,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -471,6 +495,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;
@@ -535,6 +562,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     height: 150px;
     justify-content: center;

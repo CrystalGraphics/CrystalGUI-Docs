@@ -304,7 +304,7 @@ Leaving out the background and the captions:
 .d { margin-top: -20px; }
 
 /* add up */
-.stack { width: 190px; padding: 0; }
+.stack { box-sizing: border-box; width: 190px; padding: 0; }
 .outer { margin: 24px; }
 .none .outer { margin: 0; }
 .blocks { display: block; }
@@ -368,7 +368,7 @@ Leaving out the background and the captions:
 .d { margin-top: auto; }
 
 /* auto row */
-.across { flex-direction: row; }
+.across { display: flex; flex-direction: row; }
 
 /* auto push */
 .bar {

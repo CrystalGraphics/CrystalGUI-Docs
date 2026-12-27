@@ -104,7 +104,7 @@ In each one, `.list` is the `ScrollerView` and `.box` is an ordinary element aro
     padding: 12px;
     border-radius: 18px; background: #1d2431;
 }
-.list { height: 80px; flex-direction: row; }
+.list { display: flex; height: 80px; flex-direction: row; }
 .s {
     width: 66px; height: 66px;
     flex-shrink: 0; align-items: center; justify-content: center;
@@ -223,7 +223,7 @@ Leaving out the background and the captions:
 ```css
 /* overflow */
 .hold { width: 112px; height: 120px; }
-.line .col { height: 260px; }
+.line .col { display: flex; flex-direction: column; height: 260px; }
 .o1 { overflow: hidden; }
 .o2 { overflow: clip; }
 .o3 { overflow: scroll; }

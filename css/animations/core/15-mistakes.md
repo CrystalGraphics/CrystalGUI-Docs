@@ -435,6 +435,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 }
 
 .arrow {
+    box-sizing: border-box;
     width: 9px;
     height: 9px;
     border-right: 3px solid #8c7a64;
@@ -461,6 +462,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 }
 
 .page button {
+    box-sizing: border-box;
     height: 40px;
     padding: 0 22px;
     border: none;

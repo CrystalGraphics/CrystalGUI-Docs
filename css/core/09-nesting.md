@@ -50,6 +50,8 @@ UI tucked inside it:
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 58px; height: 58px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 12px; background: #1d2431;
@@ -79,7 +81,7 @@ UI tucked inside it:
 **`.tab { }`**
 
 ```css
-.tabs { flex-direction: row; gap: 2px; }
+.tabs { display: flex; flex-direction: row; gap: 2px; }
 .tab {
     width: 80px; height: 48px;
     align-items: center; justify-content: center;
@@ -87,7 +89,7 @@ UI tucked inside it:
 
     &:first-child { border-top-left-radius: 16px; border-bottom-left-radius: 16px; }
     &:last-child { border-top-right-radius: 16px; border-bottom-right-radius: 16px; }
-    &.open { background: #d9a93f; }
+    &.open { display: flex; flex-direction: column; background: #d9a93f; }
     &.open text { color: #2b1d0c; font-weight: bold; }
 }
 ```
@@ -95,7 +97,7 @@ UI tucked inside it:
 **`.toast { }`**
 
 ```css
-.col { width: 230px; gap: 10px; }
+.col { display: flex; flex-direction: column; width: 230px; gap: 10px; }
 .toast {
     padding: 10px 14px;
     border-left: 6px solid #5b9bd5; border-radius: 10px; background: #1d2431;
@@ -252,6 +254,8 @@ Find `.slot` in `abilities.css`. Normally you'd write a second rule called `.slo
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -290,6 +294,8 @@ recognise it.** Delete the `&`:
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -322,6 +328,8 @@ picture jumped.
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -357,6 +365,8 @@ that's a rule inside the hover, which is inside the slot:
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -401,6 +411,8 @@ them, and write them inside, above the hover:
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -451,6 +463,8 @@ cooling*. You know how to say *me*:
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -508,6 +522,8 @@ One more class, and only two lines:
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -577,6 +593,8 @@ Put `fighting` **in front of** the `&`:
 
 ```css
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;
@@ -744,6 +762,8 @@ This lesson's mod with every step in it. Only `abilities.css` changed.
 }
 
 .slot {
+    position: relative;
+    display: flex; flex-direction: column;
     width: 84px; height: 84px;
     align-items: center; justify-content: center;
     border: 3px solid #4d5d85;

@@ -31,6 +31,8 @@ the first picture have this CSS too:
 
 ```css
 .card {
+    display: flex;
+    box-sizing: border-box;
     width: 180px;
     height: 90px;
     align-items: center;
@@ -44,6 +46,8 @@ The cards in the other still pictures have this CSS:
 
 ```css
 .card {
+    display: flex;
+    box-sizing: border-box;
     width: 140px;
     height: 80px;
     align-items: center;
@@ -184,6 +188,8 @@ The cards have this rule, and each panel's label is the CSS that's different in 
 
 ```css
 .card {
+    display: flex;
+    box-sizing: border-box;
     width: 200px;
     height: 90px;
     flex-direction: row;
@@ -303,6 +309,8 @@ All three cards have this CSS:
 
 ```css
 .card {
+    display: flex;
+    box-sizing: border-box;
     width: 140px;
     height: 80px;
     align-items: center;

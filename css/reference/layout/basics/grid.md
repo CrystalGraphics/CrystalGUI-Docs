@@ -24,8 +24,8 @@ to the next. A grid lines them up:
 Leaving out the background and the captions:
 
 ```css
-.hold { width: 330px; gap: 6px; }
-.fx { flex-direction: row; flex-wrap: wrap; }
+.hold { display: flex; flex-direction: column; width: 330px; gap: 6px; }
+.fx { display: flex; flex-direction: row; flex-wrap: wrap; }
 .gd { display: grid; grid-template-columns: repeat(3, 1fr); }
 ```
 
@@ -159,7 +159,7 @@ Leaving out the background and the captions:
 .l2 { left: 206px; }
 .l3 { left: 346px; }
 .l4 { left: 486px; }
-.name { width: 80px; align-items: center; }
+.name { display: flex; flex-direction: column; width: 80px; align-items: center; }
 .n1 { left: 110px; top: 14px; }
 .n2 { left: 250px; top: 14px; }
 .n3 { left: 390px; top: 14px; }
@@ -212,7 +212,7 @@ Leaving out the background and the captions:
 ```css
 .bag { width: 320px; }
 .s1, .s2, .s3 { display: grid; grid-template-columns: repeat(3, 1fr); }
-.s2, .s3 { gap: 8px; }
+.s2, .s3 { display: flex; flex-direction: column; gap: 8px; }
 .s3 .item:first-child { grid-column: span 2; }
 ```
 
@@ -261,7 +261,7 @@ Leaving out the background and the captions:
 ```css
 /* columns */
 .g { display: grid; gap: 6px; }
-.bar { width: 420px; }
+.bar { box-sizing: border-box; width: 420px; }
 .c0 { grid-template-columns: none; }
 .c1 { grid-template-columns: 120px 120px 120px; }
 .c2 { grid-template-columns: 1fr 2fr 1fr; }
@@ -271,7 +271,7 @@ Leaving out the background and the captions:
 .c6 { grid-template-columns: repeat(auto-fill, 90px); }
 
 /* fr sizes */
-.bar { width: 612px; display: grid; }
+.bar { box-sizing: border-box; width: 612px; display: grid; }
 .f0 { grid-template-columns: 1fr 1fr 1fr; }
 .f1 { grid-template-columns: 1fr 2fr 1fr; }
 .f2 { grid-template-columns: 200px 1fr 3fr; }
@@ -279,7 +279,7 @@ Leaving out the background and the captions:
 /* auto widths */
 .w0 { grid-template-columns: auto auto; }
 .w1 { grid-template-columns: auto 1fr; }
-.w2 { justify-content: start; grid-template-columns: auto auto; }
+.w2 { display: flex; flex-direction: column; justify-content: start; grid-template-columns: auto auto; }
 .w3 { grid-template-columns: min-content min-content; }
 .w4 { grid-template-columns: max-content max-content; }
 ```
@@ -1068,7 +1068,7 @@ Leaving out the background and the captions:
     grid-template-columns: 1fr 1fr; gap: 4px;
 }
 .k1 { justify-items: center; }
-.k2 { align-items: center; }
+.k2 { display: flex; flex-direction: column; align-items: center; }
 .k3 .a { justify-self: end; }
 ```
 
@@ -1141,14 +1141,14 @@ Leaving out the background and the captions:
     width: 152px; height: 130px;
     grid-template-columns: 40px 40px; grid-template-rows: 36px 36px; gap: 4px;
 }
-.k0 { justify-content: start; }
-.k1 { justify-content: center; }
-.k2 { justify-content: end; }
-.k3 { justify-content: space-between; }
-.k4 { align-content: start; }
-.k5 { align-content: center; }
-.k6 { align-content: end; }
-.k7 { align-content: space-between; }
+.k0 { display: flex; flex-direction: column; justify-content: start; }
+.k1 { display: flex; flex-direction: column; justify-content: center; }
+.k2 { display: flex; flex-direction: column; justify-content: end; }
+.k3 { display: flex; flex-direction: column; justify-content: space-between; }
+.k4 { display: flex; flex-direction: column; align-content: start; }
+.k5 { display: flex; flex-direction: column; align-content: center; }
+.k6 { display: flex; flex-direction: column; align-content: end; }
+.k7 { display: flex; flex-direction: column; align-content: space-between; }
 ```
 
 </details>

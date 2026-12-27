@@ -28,6 +28,8 @@ The card is inside `.track`, the dark strip. It has this CSS, as well as the CSS
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 90px;
     height: 60px;
     border-radius: 10px;
@@ -36,6 +38,8 @@ The card is inside `.track`, the dark strip. It has this CSS, as well as the CSS
 }
 
 .track:hover .card {
+    display: flex;
+    flex-direction: column;
     transform: translateX(220px);
 }
 ```
@@ -66,6 +70,8 @@ each panel, the card has this CSS, as well as the CSS in the label:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 36px;
     height: 24px;
     border-radius: 6px;
@@ -74,6 +80,8 @@ each panel, the card has this CSS, as well as the CSS in the label:
 }
 
 .track:hover .card {
+    display: flex;
+    flex-direction: column;
     transform: translateX(220px);
 }
 ```
@@ -82,6 +90,8 @@ In the clip that compares properties, the card also changes colour:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 36px;
     height: 24px;
     border-radius: 6px;
@@ -90,6 +100,8 @@ In the clip that compares properties, the card also changes colour:
 }
 
 .track:hover .card {
+    display: flex;
+    flex-direction: column;
     background: #3f8fd9;
     transform: translateX(220px);
 }
@@ -292,6 +304,8 @@ Each card is inside a `.track`, a dark strip. It has this CSS, as well as the CS
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 90px;
     height: 60px;
     border-radius: 6px;
@@ -300,6 +314,8 @@ Each card is inside a `.track`, a dark strip. It has this CSS, as well as the CS
 }
 
 .track:hover .card {
+    display: flex;
+    flex-direction: column;
     border-radius: 30px;
     background: #3f8fd9;
     transform: translateX(220px);

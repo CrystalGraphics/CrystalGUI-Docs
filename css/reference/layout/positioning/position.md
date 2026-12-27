@@ -418,7 +418,7 @@ Leaving out the background and the captions:
     width: 150px; height: 100px;
     padding: 0;
 }
-.ghost, .mover { width: 56px; height: 34px; }
+.ghost, .mover { box-sizing: border-box; width: 56px; height: 34px; }
 .ghost {
     position: absolute; left: 45px; top: 31px;
     border: 2px dashed #cbd5e1;

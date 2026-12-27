@@ -211,6 +211,7 @@ Paper goes brown from the outside, and it lies *on* the table. You could add mor
 
 ```css
 .paper {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;
@@ -370,11 +371,14 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .small {
+    position: relative;
+    box-sizing: border-box;
     width: 200px;
     height: 170px;
 }
 
 .paper {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;

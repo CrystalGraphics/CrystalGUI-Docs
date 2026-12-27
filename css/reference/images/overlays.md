@@ -29,6 +29,9 @@ Each card has a picture of a moon gate, and this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 180px;
     height: 120px;
 }
@@ -75,6 +78,10 @@ card has this CSS too. Some have the words *Moon gate* inside:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -153,6 +160,10 @@ gate, and this CSS. The gold circle is `.corner`, which is inside the card:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -161,6 +172,7 @@ gate, and this CSS. The gold circle is `.corner`, which is inside the card:
 }
 
 .corner {
+    box-sizing: border-box;
     position: absolute;
     right: 8px;
     top: 8px;
@@ -189,6 +201,9 @@ Both cards have this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -222,6 +237,9 @@ Each card has a picture of a moon gate, and this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     padding: 14px;
@@ -280,6 +298,9 @@ Each card has a picture of a moon gate, and this CSS. [clip-path](masks-and-clip
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     overlay: image("mymod:textures/gui/badge.png");
@@ -347,6 +368,9 @@ Each card has a picture of a moon gate, and this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     overlay: image("mymod:textures/gui/badge.png");
@@ -409,6 +433,9 @@ Each card has a picture of a moon gate, and this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     overlay: image("mymod:textures/gui/badge.png");

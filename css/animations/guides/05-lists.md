@@ -336,6 +336,7 @@ box("columns", box("column"), box("column"), box("card"))
 
 ```css
 .columns {
+    display: flex;
     width: 140px;
     height: 96px;
     flex-direction: row;
@@ -381,6 +382,8 @@ box("loaded", box("bar"), box("bar"), box("bar"), box("bar"), box("bar"))
 
 ```css
 .loaded {
+    display: flex;
+    flex-direction: column;
     width: 130px;
     gap: 7px;
 }
@@ -412,6 +415,8 @@ box("votes", text("vote", "Pizza"), text("vote", "Noodles"))
 
 ```css
 .votes {
+    display: flex;
+    flex-direction: column;
     width: 120px;
     gap: 6px;
 }
@@ -442,6 +447,8 @@ box("pinned", box("line"), box("line"), box("line"))
 
 ```css
 .pinned {
+    display: flex;
+    flex-direction: column;
     width: 130px;
     gap: 8px;
 }
@@ -472,6 +479,10 @@ box("flagged", text("flag-words", "Call the vet"), box("ribbon"))
 
 ```css
 .flagged {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 44px;
     padding: 0 14px;
@@ -481,6 +492,7 @@ box("flagged", text("flag-words", "Call the vet"), box("ribbon"))
 }
 
 .ribbon {
+    box-sizing: border-box;
     position: absolute;
     right: 14px;
     top: 0;

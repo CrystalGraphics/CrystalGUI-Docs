@@ -82,7 +82,7 @@ you didn't make. Here, each of those pieces has a look of its own:
 **`slider::part(thumb)`**
 
 ```css
-.col { width: 220px; gap: 18px; }
+.col { display: flex; flex-direction: column; width: 220px; gap: 18px; }
 .col text { font-size: 22px; font-weight: bold; }
 .v { width: 220px; height: 34px; }
 .v::part(fill) { height: 12px; background: #ff9f43; }
@@ -93,7 +93,7 @@ you didn't make. Here, each of those pieces has a look of its own:
 **`checkbox::part(mark)`**
 
 ```css
-.col { width: 200px; gap: 16px; }
+.col { display: flex; flex-direction: column; width: 200px; gap: 16px; }
 checkbox { color: #f8fafc; font-size: 20px; }
 checkbox::part(mark) {
     border: 2px solid #56657f; border-radius: 50%; background: #1d2431;

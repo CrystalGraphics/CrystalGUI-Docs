@@ -146,7 +146,7 @@ Leaving out the background and the captions:
     width: 220px; height: 120px;
     border: 2px solid #7f8da5;
 }
-.b { scroll-snap-type: y mandatory; }
+.b { display: flex; flex-direction: column; scroll-snap-type: y mandatory; }
 .b .item { scroll-snap-align: center; }
 ```
 
@@ -261,7 +261,7 @@ Leaving out the background and the captions:
     scroll-initial-target: nearest; scroll-snap-align: start;
     border: 3px solid #d9728f;
 }
-.b { scroll-padding-top: 30px; }
+.b { display: flex; flex-direction: column; scroll-padding-top: 30px; }
 .c .n2 { scroll-margin-top: 14px; }
 ```
 
@@ -323,7 +323,7 @@ Leaving out the background and the captions:
 }
 .a .n2, .c .n2 { scroll-margin-top: 14px; }
 .b .n2 { scroll-margin-top: -14px; }
-.c { scroll-padding-top: 30px; }
+.c { display: flex; flex-direction: column; scroll-padding-top: 30px; }
 ```
 
 </details>

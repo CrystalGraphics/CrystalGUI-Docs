@@ -548,6 +548,7 @@ box("stars", box("some"), box("others"))
 
 ```css
 .stars, .some, .others {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;
@@ -621,6 +622,7 @@ box("beam", box("dust"))
 
 ```css
 .beam {
+    box-sizing: border-box;
     position: absolute;
     left: 30px;
     top: 0;
@@ -653,6 +655,7 @@ box("waves", box("wave"), box("wave front-wave"))
 
 ```css
 .waves {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     bottom: 0;
@@ -691,6 +694,7 @@ box("flies", box("fly"), box("fly"), box("fly"), box("fly"))
 
 ```css
 .flies {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;
@@ -738,6 +742,7 @@ box("storm", box("bolt"), box("thick"))
 
 ```css
 .storm, .bolt, .thick {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;

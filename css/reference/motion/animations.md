@@ -674,12 +674,15 @@ a pause opens up between one note leaving and the next arriving:
 
 ```css
 .queue-page {
+    display: flex;
     width: 100%; height: 100%;
     flex-direction: row; align-items: center; justify-content: center; gap: 24px;
     background: #101012;
 }
 
 .column {
+    display: flex;
+    flex-direction: column;
     width: 200px;
     align-items: center; gap: 10px;
 }
@@ -690,6 +693,8 @@ a pause opens up between one note leaving and the next arriving:
 }
 
 .area {
+    display: flex;
+    flex-direction: column;
     width: 200px; height: 60px;
     align-items: center; justify-content: center;
 }

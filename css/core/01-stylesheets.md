@@ -67,7 +67,7 @@ Change the gold in that file, and every button in the game changes:
     padding: 14px;
     border-radius: 16px; background: #1d2431;
 }
-.side { gap: 6px; align-items: flex-start; }
+.side { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .icon { font-size: 58px; }
 .name { font-weight: bold; }
 .cost { color: #7be08a; }
@@ -109,7 +109,7 @@ Change the gold in that file, and every button in the game changes:
     border-radius: 16px; background: #1d2431;
 }
 .name { font-size: 18px; font-weight: bold; }
-.row { flex-direction: row; gap: 12px; }
+.row { display: flex; flex-direction: row; gap: 12px; }
 .no {
     border-color: #ffb3b3; background: linear-gradient(to bottom, #ff8f8f, #c94a4a);
     box-shadow: 0 5px 0 #6b1f1f;

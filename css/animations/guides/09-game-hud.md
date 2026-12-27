@@ -937,6 +937,7 @@ box("danger")
 
 ```css
 .danger {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;
@@ -965,6 +966,7 @@ box("ammo", box("bullet"), box("bullet"), box("bullet"), box("bullet"), box("bul
 
 ```css
 .ammo {
+    display: flex;
     flex-direction: row-reverse;
     gap: 6px;
 }
@@ -1069,6 +1071,8 @@ box("compass", box("strip", text("way", "N"), text("way", "NE"), text("way", "E"
 
 ```css
 .compass {
+    display: flex;
+    flex-direction: column;
     width: 160px;
     height: 34px;
     overflow: hidden;
@@ -1076,6 +1080,7 @@ box("compass", box("strip", text("way", "N"), text("way", "NE"), text("way", "E"
 }
 
 .strip {
+    display: flex;
     width: 320px;
     flex-direction: row;
     animation: swing 3.6s ease-in-out infinite;
@@ -1167,12 +1172,14 @@ box("quest", box("tick-box", box("fill")), box("aim", text("aim-words", "Light t
 
 ```css
 .quest {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 9px;
 }
 
 .tick-box {
+    box-sizing: border-box;
     width: 18px;
     height: 18px;
     border: 2px solid #ffd257;
@@ -1196,6 +1203,7 @@ box("quest", box("tick-box", box("fill")), box("aim", text("aim-words", "Light t
 }
 
 .through {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 50%;

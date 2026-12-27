@@ -191,6 +191,7 @@ Then give every button a colour, with one more line in `.tool`:
 
 ```css
 .tool {
+    box-sizing: border-box;
     width: 48px;
     height: 48px;
     border: none;
@@ -510,6 +511,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .tool {
+    box-sizing: border-box;
     width: 48px;
     height: 48px;
     border: none;

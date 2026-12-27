@@ -57,7 +57,7 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 **A party list**
 
 ```css
-.row { flex-direction: row; }
+.row { display: flex; flex-direction: row; }
 .p {
     width: 106px; height: 106px;
     align-items: center; justify-content: center;

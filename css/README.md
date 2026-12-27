@@ -36,6 +36,7 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 ```css
 .frame { background: #dfe8f2; }
 .stay {
+    box-sizing: border-box;
     display: grid; grid-template: "photo photo" 112px "name price" auto "where book" auto / 1fr auto;
     width: 236px; padding-bottom: 12px;
     overflow: hidden; border-radius: 16px; background: white;
@@ -78,6 +79,9 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 
 ```css
 .stay {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: relative; align-items: center; justify-content: end;
     width: 100%; height: 100%; padding-bottom: 14px;
 }
@@ -113,6 +117,9 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 
 ```css
 .stay {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: relative; justify-content: end; align-items: start; gap: 2px;
     width: 100%; height: 100%; padding: 16px;
     background: #0d1014;
@@ -151,6 +158,7 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 ```css
 .frame { background: #1e1f22; }
 .stay {
+    box-sizing: border-box;
     display: grid; grid-template-columns: 62px 1fr; gap: 1px;
     width: 244px; border: 1px solid #43454a; background: #43454a;
 }
@@ -185,6 +193,9 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 ```css
 .frame { background: #f4efe2; }
 .stay {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: relative; align-items: start; justify-content: end;
     width: 236px; height: 192px; padding: 10px 12px;
     border: 4px solid #111111; background: #ffcf24;

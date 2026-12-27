@@ -366,10 +366,13 @@ box("pass", box("main-part", text("words", "OSL  ›  LIS")), box("stub", text("
 
 ```css
 .pass {
+    display: flex;
     flex-direction: row;
 }
 
 .main-part, .stub {
+    display: flex;
+    flex-direction: column;
     height: 62px;
     align-items: center;
     justify-content: center;
@@ -382,6 +385,7 @@ box("pass", box("main-part", text("words", "OSL  ›  LIS")), box("stub", text("
 }
 
 .stub {
+    box-sizing: border-box;
     width: 44px;
     border-left: 2px dashed #2a201880;
     border-radius: 0 6px 6px 0;
@@ -403,11 +407,14 @@ box("pile", box("photo"), box("photo"), box("photo"))
 
 ```css
 .pile {
+    display: flex;
+    flex-direction: column;
     width: 90px;
     height: 80px;
 }
 
 .photo {
+    box-sizing: border-box;
     position: absolute;
     left: 5px;
     top: 5px;
@@ -450,6 +457,7 @@ box("stamps", box("ring", box("ink")), box("ring", box("ink")), box("ring", box(
 
 ```css
 .stamps {
+    display: flex;
     padding: 14px 12px;
     flex-direction: row;
     gap: 7px;
@@ -458,6 +466,7 @@ box("stamps", box("ring", box("ink")), box("ring", box("ink")), box("ring", box(
 }
 
 .ring {
+    box-sizing: border-box;
     width: 24px;
     height: 24px;
     border-radius: 50%;
@@ -498,6 +507,8 @@ box("book", box("leaf", text("words", "One")), box("cover", text("words", "Owls"
 }
 
 .leaf, .cover {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;
@@ -532,12 +543,18 @@ box("peek", box("face", text("ace", "A")), box("hidden"), box("flap"))
 
 ```css
 .peek, .face, .hidden {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 72px;
     height: 102px;
     border-radius: 6px;
 }
 
 .face {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     padding: 2px 9px;
     align-items: flex-end;
     justify-content: flex-end;
@@ -586,11 +603,14 @@ box("stairs", box("sheet"), box("sheet"), box("sheet"), box("sheet"), box("sheet
 
 ```css
 .stairs {
+    display: flex;
+    flex-direction: column;
     width: 150px;
     height: 90px;
 }
 
 .sheet {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;

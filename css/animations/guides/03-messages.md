@@ -346,6 +346,7 @@ box("strength", box("piece"), box("piece"), box("piece"), box("piece"))
 
 ```css
 .strength {
+    display: flex;
     flex-direction: row;
     gap: 5px;
 }
@@ -399,6 +400,7 @@ box("caps", box("cap", text("words", "A")), text("words", "Caps lock is on"))
 
 ```css
 .caps {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
@@ -413,6 +415,9 @@ box("caps", box("cap", text("words", "A")), text("words", "Caps lock is on"))
 }
 
 .cap {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 26px;
     height: 26px;
     align-items: center;
@@ -430,6 +435,10 @@ box("step", box("full"), text("words", "2"))
 
 ```css
 .step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 44px;
     height: 44px;
     align-items: center;
@@ -443,6 +452,7 @@ box("step", box("full"), text("words", "2"))
 }
 
 .full {
+    box-sizing: border-box;
     position: absolute;
     left: 0;
     top: 0;
@@ -467,6 +477,7 @@ box("undo", text("words", "Deleted"), text("again", "Undo"))
 
 ```css
 .undo {
+    display: flex;
     padding: 9px 14px;
     flex-direction: row;
     gap: 16px;

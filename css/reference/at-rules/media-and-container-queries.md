@@ -27,11 +27,13 @@ Uses the rules inside it only while its condition is true, most often something 
 
 ```css
 .shop {
+    display: flex;
     flex-direction: row;
 }
 
 @media (max-width: 400px) {
     .shop {
+        display: flex;
         flex-direction: column;
     }
 }
@@ -68,6 +70,7 @@ Here the shop stacks its cards whenever the window is taller than it's wide:
 ```css
 @media (orientation: portrait) {
     .shop {
+        display: flex;
         flex-direction: column;
     }
 }
@@ -166,6 +169,7 @@ inventory.append(items);
 
 @container (min-width: 300px) {
     .items {
+        display: flex;
         flex-direction: row;
     }
 }
@@ -272,6 +276,7 @@ becomes `640px`:
 
 @media (--narrow) {
     .shop {
+        display: flex;
         flex-direction: column;
     }
 }

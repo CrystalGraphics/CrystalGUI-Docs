@@ -21,7 +21,7 @@ clicked:
 Leaving out the background and the captions:
 
 ```css
-.hold { align-items: center; gap: 8px; }
+.hold { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .track {
     width: 270px; height: 140px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth;
@@ -73,13 +73,13 @@ Same carousel, different dots:
 **A skin picker**
 
 ```css
-.scene { flex-direction: column; gap: 12px; }
+.scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #1d2431;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -97,13 +97,13 @@ Same carousel, different dots:
 **Screenshots**
 
 ```css
-.scene { flex-direction: column; gap: 12px; }
+.scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #4a3f22;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -122,13 +122,13 @@ Same carousel, different dots:
 **A tutorial**
 
 ```css
-.scene { flex-direction: column; gap: 12px; }
+.scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #2f4a3a;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -146,13 +146,13 @@ Same carousel, different dots:
 **A featured item**
 
 ```css
-.scene { flex-direction: column; gap: 12px; }
+.scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #4a2b45;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group { display: flex; flex-direction: column; gap: 9px; justify-content: center; }
 .s {
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
@@ -255,7 +255,7 @@ move. It starts as a row.
 Leaving out the background and the captions:
 
 ```css
-.hold { align-items: center; gap: 8px; }
+.hold { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .track {
     width: 270px; height: 140px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth;
@@ -337,7 +337,7 @@ Six looks for the same four markers:
 Leaving out the background and the captions:
 
 ```css
-.hold { align-items: center; gap: 8px; }
+.hold { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .track {
     width: 270px; height: 140px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth;
@@ -517,7 +517,7 @@ Leaving out the background and the captions:
     flex-shrink: 0; align-items: center; justify-content: center;
 }
 .b .head { position: sticky; top: 0; }
-.contents { gap: 6px; padding: 8px; }
+.contents { display: flex; flex-direction: column; gap: 6px; padding: 8px; }
 .contents { scroll-target-group: auto; }
 .link { padding: 6px 12px; width: 120px; }
 .list {

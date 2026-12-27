@@ -27,6 +27,9 @@ The fountain is an element inside each card. Each card has this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     overflow: hidden;
@@ -89,6 +92,9 @@ Each card has this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     border: 4px solid #ffd257;
@@ -152,6 +158,9 @@ Each card has this CSS, as well as `background: image("studio:textures/fountain.
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 180px;
     height: 120px;
 }
@@ -281,6 +290,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     border: 4px solid #ffd257;
@@ -360,6 +372,9 @@ In the first and third pictures, each card has this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     border: 4px solid #ffd257;
@@ -370,6 +385,9 @@ In the second picture, each card has this CSS instead:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     border: 4px solid #ffd257;
@@ -443,6 +461,9 @@ Each card has this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     padding: 14px;
@@ -510,6 +531,9 @@ In these pictures and the [mask-offset](#mask-offset) ones below, each card has 
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     mask: image("mymod:textures/gui/heart.png");
@@ -573,6 +597,9 @@ Each card has this CSS, and `background: image("studio:textures/fountain.png")`:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     mask: image("mymod:textures/gui/heart.png");
@@ -668,6 +695,10 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -715,6 +746,10 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -769,6 +804,10 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -838,6 +877,10 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -888,6 +931,9 @@ Both cards have this CSS, as well as `background: image("studio:textures/fountai
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     mask: #ffffff;
@@ -895,6 +941,8 @@ Both cards have this CSS, as well as `background: image("studio:textures/fountai
 }
 
 .scene:hover .card {
+    display: flex;
+    flex-direction: column;
     mask-offset: 0%;
 }
 ```
@@ -937,6 +985,10 @@ Each card has this CSS, as well as the CSS in the label:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -1155,6 +1207,10 @@ The gold circle is an element inside each card:
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     align-items: center;
@@ -1163,6 +1219,7 @@ The gold circle is an element inside each card:
 }
 
 .corner {
+    box-sizing: border-box;
     position: absolute;
     right: 8px;
     top: 8px;
@@ -1198,12 +1255,17 @@ All three cards have this CSS, as well as the CSS in the label:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px;
     height: 100px;
     transition: clip-path 1s;
 }
 
 .scene:hover .card {
+    display: flex;
+    flex-direction: column;
     clip-path: inset(0 0 50%);
 }
 ```

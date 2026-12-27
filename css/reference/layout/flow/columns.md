@@ -37,7 +37,7 @@ Leaving out the background and the captions:
 
 ```css
 /* column count */
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
 
 /* story */
@@ -114,7 +114,7 @@ One property, `column-count`, is doing the work in all four:
     padding: 14px 10px;
     border-radius: 16px; background: #1d2431;
 }
-.n { align-items: center; padding: 18px 2px; }
+.n { display: flex; flex-direction: column; align-items: center; padding: 18px 2px; }
 .n text { font-size: 15px; }
 ```
 
@@ -218,7 +218,7 @@ The number of columns follows the width you ask for. In a container `212px` wide
 Leaving out the background and the captions:
 
 ```css
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
 ```
 
@@ -259,7 +259,7 @@ Columns about `90px` wide, and never more than three of them.
 Leaving out the background and the captions:
 
 ```css
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
 ```
 
@@ -292,7 +292,7 @@ level, and start again below.
 Leaving out the background and the captions:
 
 ```css
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
 ```
 
@@ -340,9 +340,9 @@ Here the list is in three columns, with a heading over the wolves and one over t
 Leaving out the background and the captions:
 
 ```css
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
-.list { column-count: 3; }
+.list { display: flex; flex-direction: column; column-count: 3; }
 ```
 
 </details>
@@ -392,7 +392,7 @@ The first column fills to the bottom of the `200px` before anything goes in the 
 Leaving out the background and the captions:
 
 ```css
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
 ```
 
@@ -426,7 +426,7 @@ a colour, like a [border](../../borders/borders-and-corners.md#border):
 Leaving out the background and the captions:
 
 ```css
-.list { width: 212px; }
+.list { display: flex; flex-direction: column; width: 212px; }
 .head { padding: 3px 2px; }
 ```
 

@@ -59,6 +59,7 @@ The cards in the first row have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -71,6 +72,7 @@ The cards in the second row have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -83,6 +85,7 @@ The cards in the third row have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -95,6 +98,7 @@ The cards in the fourth row have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -107,6 +111,7 @@ The cards in the fifth row have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -120,6 +125,7 @@ The cards in the sixth row have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -307,6 +313,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -374,6 +383,9 @@ The cards in the first clip have this CSS:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -390,6 +402,9 @@ The cards in the second clip have this:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -422,6 +437,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -480,6 +498,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -537,6 +558,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -591,6 +615,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     height: 100px;
     align-items: center;
@@ -729,6 +756,7 @@ The cards before have this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;
@@ -741,6 +769,7 @@ The cards after have this:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 180px;
     height: 110px;
     background: #5c4526;

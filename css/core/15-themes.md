@@ -51,7 +51,7 @@ belongs to another team. This is one shop with one stylesheet, in four themes. T
 
 ```css
 .scene { background: var(--surface-panel); }
-.box { width: 220px; gap: 10px; }
+.box { display: flex; flex-direction: column; width: 220px; gap: 10px; }
 .box text { color: var(--fg); font-size: 18px; }
 .box .title {
     color: var(--accent);

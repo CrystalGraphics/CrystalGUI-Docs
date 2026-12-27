@@ -27,6 +27,9 @@ Each label is the CSS that's different in that card. Each card has this CSS too:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 120px;
     height: 70px;
     align-items: center;
@@ -79,6 +82,9 @@ panel, the card has this CSS, as well as the CSS in the label:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 120px;
     height: 70px;
     align-items: center;
@@ -142,6 +148,9 @@ this CSS, as well as the CSS in the label:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 130px;
     height: 92px;
     padding: 6px;
@@ -158,6 +167,9 @@ screenshot, and its CSS is the same as in the [opacity](#opacity) pictures, but 
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 120px;
     height: 70px;
     align-items: center;
@@ -227,6 +239,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     border-radius: 16px;
@@ -548,6 +563,9 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     border-radius: 16px;
@@ -605,6 +623,9 @@ show a window. In each panel, the card has this CSS, as well as the CSS or the p
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 140px;
     height: 90px;
     border-radius: 16px;

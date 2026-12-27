@@ -45,7 +45,7 @@ rules, once where there's plenty of room and once where there isn't:
 **An offer**
 
 ```css
-.col { gap: 12px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 12px; align-items: center; }
 .spot { container-type: inline-size; }
 .wide { width: 250px; }
 .thin { width: 116px; }
@@ -62,14 +62,14 @@ rules, once where there's plenty of room and once where there isn't:
 }
 .go text { color: #2b1d0c; font-weight: bold; }
 @container (max-width: 150px) {
-.offer { flex-direction: column; gap: 4px; }
+.offer { display: flex; flex-direction: column; gap: 4px; }
 }
 ```
 
 **A toolbar**
 
 ```css
-.col { gap: 24px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 24px; align-items: center; }
 .spot { container-type: inline-size; }
 .wide { width: 240px; }
 .thin { width: 120px; }
@@ -93,7 +93,7 @@ rules, once where there's plenty of room and once where there isn't:
 **A shop**
 
 ```css
-.col { gap: 12px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 12px; align-items: center; }
 .spot { container-type: inline-size; }
 .wide { width: 240px; }
 .thin { width: 116px; }
@@ -114,7 +114,7 @@ rules, once where there's plenty of room and once where there isn't:
 **A health bar**
 
 ```css
-.col { gap: 26px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 26px; align-items: center; }
 .spot { container-type: inline-size; }
 .wide { width: 250px; }
 .thin { width: 110px; }

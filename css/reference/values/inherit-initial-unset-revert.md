@@ -23,6 +23,7 @@ The next picture shows it on a property that is.)
 
 ```css
 .scene {
+    box-sizing: border-box;
     padding: 24px;
     background: #1f5c5c;
 }
@@ -90,6 +91,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .scene {
+    box-sizing: border-box;
     padding: 24px;
     background: #1f5c5c;
 }
