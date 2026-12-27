@@ -5,7 +5,8 @@
  *     .orbit                 turns once a year; Java sets --distance, --size and --year on it
  *       .planet              and its own name: .mercury to .saturn
  *
- * Its colours are the --orrery-* variables below.
+ * Its colours are the --orrery-* variables below. Every size is a number of --orrery-unit, so that it all grows with
+ * the window: the furthest planet's path is 276 of the 360 across the window's shorter side.
  */
 
 .sky {
@@ -16,6 +17,10 @@
     --orrery-sun-haze: #ff7a1899;
     --orrery-ring: #e8cf97aa;
 
+    /* cqmin is 1% of the shorter side of .sky, which container-type makes the thing to measure by */
+    --orrery-unit: calc(100cqmin / 360);
+
+    container-type: size;
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -33,17 +38,21 @@
 }
 
 .sun {
-    width: 42px;
-    height: 42px;
-    margin: -21px 0 0 -21px;
+    --size: 42;
+
+    width: calc(var(--size) * var(--orrery-unit));
+    height: calc(var(--size) * var(--orrery-unit));
+    margin: calc(var(--size) / -2 * var(--orrery-unit)) 0 0 calc(var(--size) / -2 * var(--orrery-unit));
     background: radial-gradient(circle, #fff6d8, #ffc24a 55%, #ff8a1f);
-    box-shadow: 0 0 24px var(--orrery-sunlight), 0 0 70px var(--orrery-sun-haze);
+    box-shadow:
+        0 0 calc(24 * var(--orrery-unit)) var(--orrery-sunlight),
+        0 0 calc(70 * var(--orrery-unit)) var(--orrery-sun-haze);
 }
 
 .orbit {
-    width: calc(var(--distance) * 2);
-    height: calc(var(--distance) * 2);
-    margin: calc(var(--distance) * -1) 0 0 calc(var(--distance) * -1);
+    width: calc(var(--distance) * 2 * var(--orrery-unit));
+    height: calc(var(--distance) * 2 * var(--orrery-unit));
+    margin: calc(var(--distance) * -1 * var(--orrery-unit)) 0 0 calc(var(--distance) * -1 * var(--orrery-unit));
     border: 1px solid var(--orrery-path);
     animation: year var(--year) linear infinite;
 }
@@ -61,9 +70,9 @@
     position: absolute;
     left: 100%;
     top: 50%;
-    width: var(--size);
-    height: var(--size);
-    margin: calc(var(--size) / -2) 0 0 calc(var(--size) / -2);
+    width: calc(var(--size) * var(--orrery-unit));
+    height: calc(var(--size) * var(--orrery-unit));
+    margin: calc(var(--size) / -2 * var(--orrery-unit)) 0 0 calc(var(--size) / -2 * var(--orrery-unit));
     border-radius: 50%;
 }
 
@@ -89,6 +98,6 @@
 
 .saturn {
     background: linear-gradient(90deg, #ffeebd, #c9a35c 55%, #5e4826);
-    outline: 2px solid var(--orrery-ring);
-    outline-offset: 4px;
+    outline: calc(2 * var(--orrery-unit)) solid var(--orrery-ring);
+    outline-offset: calc(4 * var(--orrery-unit));
 }

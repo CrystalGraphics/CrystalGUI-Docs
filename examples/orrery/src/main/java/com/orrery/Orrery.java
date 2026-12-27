@@ -28,11 +28,11 @@ public class Orrery {
         return sky;
     }
 
-    /** One planet: how far out it is, how big it is, and how many of our years it takes to go round. */
+    /** One planet: how far out it is and how big, in the stylesheet's units, and how many of our years it takes to go round. */
     static void planet(UIElement sky, String name, int distance, int size, double years) {
         UIElement orbit = new UIElement().addClass("orbit");
-        orbit.setVariable("--distance", distance + "px");
-        orbit.setVariable("--size", size + "px");
+        orbit.setVariable("--distance", String.valueOf(distance));
+        orbit.setVariable("--size", String.valueOf(size));
         orbit.setVariable("--year", years * 6 + "s");
         orbit.append(new UIElement().addClass("planet").addClass(name));
         sky.append(orbit);
