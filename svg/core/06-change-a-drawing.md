@@ -562,7 +562,13 @@ public final class BossPage extends UIElement {
 ```css
 /* The boss fight */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -582,6 +588,7 @@ public final class BossPage extends UIElement {
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }

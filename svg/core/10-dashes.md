@@ -672,7 +672,13 @@ open them all in [the finished mod](../../examples/svg/core/10-dashes-finished/)
 ```css
 /* The Brewing window */
 
+* {
+    box-sizing: border-box;
+}
+
 .brew-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

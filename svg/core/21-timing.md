@@ -420,7 +420,13 @@ The stylesheet is just as you got it:
 ```css
 /* The last page of a shop */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

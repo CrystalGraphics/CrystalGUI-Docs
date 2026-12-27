@@ -492,7 +492,13 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* The skill tree */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

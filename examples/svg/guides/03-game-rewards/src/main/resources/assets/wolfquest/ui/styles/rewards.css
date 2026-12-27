@@ -1,6 +1,12 @@
 /* Daily Rewards */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -15,12 +21,15 @@
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 10px;
 }
 
 .day {
+    display: flex;
+    flex-direction: column;
     width: 152px;
     align-items: center;
     gap: 10px;

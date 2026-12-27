@@ -252,6 +252,8 @@ The filter isn't about Juno. It takes *whatever it's given*. In `call.css`, give
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     gap: 6px;
     padding: 18px 22px;
     border-radius: 8px;
@@ -416,7 +418,12 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* Somebody's calling */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
     width: 100%;
     height: 100%;
     flex-direction: row;
@@ -433,6 +440,8 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     gap: 6px;
     padding: 18px 22px;
     border-radius: 8px;
@@ -447,6 +456,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 10px;
     margin-top: 10px;

@@ -86,6 +86,10 @@ adds `WolfQuest.APP`, and put this one below it:
 ```css
 /* Your drawing, with the numbered grid behind it */
 
+* {
+    box-sizing: border-box;
+}
+
 .board {
     width: 100%;
     height: 100%;

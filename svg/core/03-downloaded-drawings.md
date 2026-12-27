@@ -482,7 +482,13 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* The notes app */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 0 24px 24px;
@@ -492,6 +498,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .toolbar {
+    display: flex;
     flex-direction: row;
     gap: 4px;
     padding: 8px 0;

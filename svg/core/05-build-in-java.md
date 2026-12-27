@@ -552,7 +552,13 @@ public final class ChartPage extends UIElement {
 ```css
 /* The practice chart */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

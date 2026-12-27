@@ -288,6 +288,7 @@ And in the stylesheet, a grey background, and darker words, since stone is busie
 }
 
 .note {
+    position: relative;
     color: #15161a;
 }
 ```
@@ -330,7 +331,12 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* Two notes on a table */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
     width: 100%;
     height: 100%;
     flex-direction: row;
@@ -351,11 +357,15 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .note {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     padding: 34px 32px;
     gap: 12px;
 }
 
 .large {
+    position: relative;
     width: 340px;
     height: 290px;
 }

@@ -398,7 +398,13 @@ The stylesheet is just as you got it:
 ```css
 /* Something's on its way */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -418,6 +424,7 @@ The stylesheet is just as you got it:
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 10px;

@@ -319,7 +319,13 @@ The stylesheet is just as you got it:
 ```css
 /* For the best pie in the harbour */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

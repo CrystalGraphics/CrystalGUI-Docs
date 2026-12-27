@@ -39,6 +39,7 @@ public final class QuestPage extends UIElement {
         panel.addClass("panel");
         panel.append(title, details, bottom);
 
+        addClass("page");
         append(panel);
     }
 }

@@ -418,6 +418,15 @@ compare them with yours, one line at a time:
 ```css
 /* The quest panel's styles */
 
+* {
+    box-sizing: border-box;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+}
+
 .title {
     color: #ffd257;
     font-size: 28px;
@@ -425,6 +434,8 @@ compare them with yours, one line at a time:
 }
 
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 440px;
     padding: 20px;
     border: 2px solid #c9a15a;
@@ -436,6 +447,7 @@ compare them with yours, one line at a time:
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;

@@ -416,6 +416,10 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* Exploring an island */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -428,6 +432,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .strip {
+    display: flex;
     height: 100px;
     flex-direction: row;
     align-items: center;

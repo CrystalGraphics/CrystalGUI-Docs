@@ -1,5 +1,9 @@
 /* Exploring an island */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -12,6 +16,7 @@
 }
 
 .strip {
+    display: flex;
     height: 100px;
     flex-direction: row;
     align-items: center;

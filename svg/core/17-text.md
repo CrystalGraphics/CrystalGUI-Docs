@@ -393,7 +393,13 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* A badge for every member */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -408,6 +414,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .people {
+    display: flex;
     flex-direction: row;
     gap: 10px;
 }

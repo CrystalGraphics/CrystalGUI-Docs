@@ -472,6 +472,10 @@ public final class MapPage extends UIElement {
 ```css
 /* The map to choose from */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -484,6 +488,8 @@ public final class MapPage extends UIElement {
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     height: 80px;
     padding: 0 20px;
     justify-content: center;

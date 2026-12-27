@@ -269,6 +269,7 @@ It needs two more `import`s, `com.crystalgraphics.svg.paint.SvgGradient` and `co
 
 ```css
 .choices {
+    display: flex;
     flex-direction: row;
     gap: 10px;
     margin-top: 12px;
@@ -384,7 +385,13 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* The level bar */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -427,6 +434,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .choices {
+    display: flex;
     flex-direction: row;
     gap: 10px;
     margin-top: 12px;

@@ -338,7 +338,12 @@ These are the files you changed. The rest are the same as in the mod you started
 ```css
 /* A profile, and some friends */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
     width: 100%;
     height: 100%;
     flex-direction: row;
@@ -355,6 +360,8 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .words {
+    display: flex;
+    flex-direction: column;
     gap: 4px;
 }
 
@@ -365,6 +372,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .friends {
+    display: flex;
     flex-direction: row;
     gap: 10px;
     margin-top: 18px;

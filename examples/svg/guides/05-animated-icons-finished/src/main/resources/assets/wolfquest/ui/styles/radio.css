@@ -1,6 +1,12 @@
 /* Radio */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -10,6 +16,7 @@
 }
 
 .top {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 6px;
@@ -37,6 +44,7 @@
 /* A song */
 
 .song {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 4px;
@@ -60,6 +68,8 @@
 }
 
 .words {
+    display: flex;
+    flex-direction: column;
     width: 0;
     flex-grow: 1;
     align-items: flex-start;
