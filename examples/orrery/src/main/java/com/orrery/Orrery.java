@@ -6,10 +6,10 @@ import com.crystalgui.ui.dom.UIElement;
 /** A little solar system that keeps time. A year on Earth takes six seconds. */
 public class Orrery {
     public static final ApplicationKind APP = ApplicationKind.define("orrery:sky")
-            .title("Orrery")
-            .icon("@orrery:orrery")         // its ui/icons/orrery.svg
-            .window(w -> w.size(420, 420))
             .sheet("@orrery:orrery")        // this project's ui/styles/orrery.css
+            .icon("@orrery:orrery")         // its ui/icons/orrery.svg
+            .title("Orrery")
+            .window(w -> w.size(420, 420))
             .routes(r -> r.page("main", _ -> sky()))
             .start("main")
             .build();
