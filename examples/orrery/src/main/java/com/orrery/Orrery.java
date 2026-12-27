@@ -7,6 +7,7 @@ import com.crystalgui.ui.dom.UIElement;
 public class Orrery {
     public static final ApplicationKind APP = ApplicationKind.define("orrery:sky")
             .title("Orrery")
+            .icon("@orrery:orrery")         // its ui/icons/orrery.svg
             .window(w -> w.size(420, 420))
             .sheet("@orrery:orrery")        // this project's ui/styles/orrery.css
             .routes(r -> r.page("main", _ -> sky()))

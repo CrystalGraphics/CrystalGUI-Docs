@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Orrery</title>
+  <defs>
+    <!-- Saturn's sky -->
+    <radialGradient id="sky" cx="0.68" cy="0.3" r="0.95">
+      <stop offset="0" stop-color="#2f8aa3"/>
+      <stop offset="0.45" stop-color="#1d6076"/>
+      <stop offset="1" stop-color="#0b2836"/>
+    </radialGradient>
+    <linearGradient id="bands" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c79a5c"/>
+      <stop offset="0.22" stop-color="#f3d59c"/>
+      <stop offset="0.4" stop-color="#fbe9c2"/>
+      <stop offset="0.52" stop-color="#dcae6a"/>
+      <stop offset="0.64" stop-color="#ecc88b"/>
+      <stop offset="1" stop-color="#b07f42"/>
+    </linearGradient>
+    <!-- The sun is up and to the left -->
+    <radialGradient id="shade" cx="0.32" cy="0.28" r="0.78">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#0b2836" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b2836" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="60" y2="0">
+      <stop offset="0" stop-color="#fff3dc"/>
+      <stop offset="0.45" stop-color="#f3dcae"/>
+      <stop offset="1" stop-color="#cba56a"/>
+    </linearGradient>
+    <!-- Behind the globe, its shadow falls on the rings -->
+    <linearGradient id="ring-back" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="60" y2="0">
+      <stop offset="0" stop-color="#ecd3a4"/>
+      <stop offset="0.5" stop-color="#b98f55"/>
+      <stop offset="0.72" stop-color="#5f5a4c"/>
+      <stop offset="1" stop-color="#c39d63"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
+
+  <circle cx="13" cy="15" r="1.2" fill="#fff3dc" fill-opacity="0.8"/>
+  <circle cx="25" cy="8.5" r="0.8" fill="#fff3dc" fill-opacity="0.5"/>
+  <circle cx="51" cy="53" r="1" fill="#fff3dc" fill-opacity="0.55"/>
+  <circle cx="17" cy="53" r="3" fill="#f6dfae"/>
+
+  <g transform="rotate(-20 32 32)">
+    <!-- The far half of the rings, and the gap in them -->
+    <path d="M3 32A29 10 0 0 1 61 32L51.5 32A19.5 6.4 0 0 0 12.5 32Z" fill="url(#ring-back)"/>
+    <path d="M7 32A25 8.5 0 0 1 57 32" fill="none" stroke="#1d6076" stroke-width="1"/>
+
+    <circle cx="32" cy="32" r="15.5" fill="url(#bands)"/>
+    <circle cx="32" cy="32" r="15.5" fill="url(#shade)"/>
+
+    <!-- The near half, and its shadow on the globe -->
+    <path d="M18.5 36.6A19.5 6.4 0 0 0 45.5 36.6" fill="none" stroke="#4a2f12" stroke-opacity="0.5" stroke-width="2.4"/>
+    <path d="M3 32A29 10 0 0 0 61 32L51.5 32A19.5 6.4 0 0 1 12.5 32Z" fill="url(#ring)"/>
+    <path d="M7 32A25 8.5 0 0 0 57 32" fill="none" stroke="#8a6a3a" stroke-width="1"/>
+  </g>
+</svg>
