@@ -288,7 +288,7 @@ Leaving out the background and the captions:
 |---|---|---|
 | `visible` | the contents are there as usual | `content-visibility: visible` |
 | `hidden` | the contents aren't laid out, drawn or clickable. An element that took its size from them gets smaller, so give it a size if it shouldn't | `content-visibility: hidden` |
-| `auto` | the same as `visible`. A browser uses it to skip contents that are scrolled out of view | `content-visibility: auto` |
+| `auto` | the contents are left out while the element is scrolled far out of view, and come back before it can be seen. It makes a long page scroll faster. `contain-intrinsic-size` says how big the contents count as until they've been shown | `content-visibility: auto; contain-intrinsic-size: auto 100px` |
 
 **How it combines:** [visibility](#visibility) keeps the room the contents take, and an element inside can show itself
 again. `content-visibility: hidden` keeps no room for them, and nothing inside can.
