@@ -50,7 +50,13 @@ app instead. Give its page the class `tip-page`, add the CSS below to the app's 
 Put the styles in `src/main/resources/assets/tips/ui/styles/tips.css`:
 
 ```css
+* {
+    box-sizing: border-box;
+}
+
 .tip-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 24px;
@@ -64,6 +70,9 @@ Put the styles in `src/main/resources/assets/tips/ui/styles/tips.css`:
     font-size: 28px;
 }
 ```
+
+The first rule counts the page's `24px` of padding inside its `100%`. Without it, the page would be `48px` wider and
+taller than its window.
 
 Put the page in `src/main/java/com/example/tips/TipPage.java`:
 
