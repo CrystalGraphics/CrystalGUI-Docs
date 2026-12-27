@@ -1,36 +1,215 @@
-/* Saturn's card */
-#root { width: 100%; height: 100%; }
-#card { position: relative; width: 100%; height: 100%; overflow: hidden;
-    background: radial-gradient(circle at 74% 34%, #1d6076, #123f52 62%); }
-#card text { color: #fff3dc; }
+/* Saturn's card: the planet, three facts about it, and the controls for its moons and rings.
+ *
+ *   #root
+ *     #card
+ *       #planet
+ *         #ring-back           the whole rings, behind the globe
+ *         #globe
+ *         #ring-front          their lower half again, in front of it
+ *       #title                 .saturn and .place
+ *       #facts
+ *         .fact                #year, #day and #width
+ *           #year-value        and #day-value, #width-value: .value and its .unit
+ *           .name
+ *       #controls
+ *         #moons-row           .label and the #moons switch
+ *         #tilt-row            .label and the #tilt slider
+ *
+ * Its colours are the --saturn-* variables below.
+ */
 
-#title { position: absolute; left: 40px; top: 34px; }
-.saturn { font-size: 92px; font-weight: 700; letter-spacing: -3px; line-height: 0.95; }
-.place { font-size: 20px; opacity: 0.8; padding-left: 5px; }
+#root {
+    --saturn-sky: #1d6076;
+    --saturn-sky-edge: #123f52;
+    --saturn-fg: #fff3dc;
+    --saturn-accent: #e6c184;
+    --saturn-controls-bg: #0b2836;
 
-/* The same rings twice: behind the planet, then only their lower half in front of it */
-#planet { position: absolute; left: 420px; top: 10px; width: 340px; height: 300px; rotate: -16deg; }
-#globe { position: absolute; left: 75px; top: 55px; width: 190px; height: 190px; border-radius: 50%;
-    background: radial-gradient(circle at 24% 26%, #ffffff66, #ffffff00 42%),
-        radial-gradient(circle at 26% 30%, #00000000 52%, #0b2836cc 100%),
-        linear-gradient(#c79a5c, #e6c184 14%, #f6dfae 26%, #dcb273 36%, #f3d59c 47%, #fbe9c2 56%, #d7a866 66%, #ecc88b 78%, #b98a4e); }
-#ring-back, #ring-front { position: absolute; left: -50px; top: 85px; width: 440px; height: 130px;
-    background: radial-gradient(closest-side, #00000000 57%, #a98a5e 57.5%, #cbaa76 64%, #f3dcae 66%, #e2c590 78%, #f7e6c0 82%,
-        #00000000 82.8%, #00000000 85.5%, #d6b985 86%, #c3a472 97%, #00000000 98%); }
-#ring-front { clip-path: inset(50% 0 0 0); }
+    --saturn-light: radial-gradient(circle at 24% 26%, #ffffff66, #ffffff00 42%);
+    --saturn-shade: radial-gradient(circle at 26% 30%, #00000000 52%, #0b2836cc 100%);
+    --saturn-bands: linear-gradient(
+        #c79a5c,
+        #e6c184 14%,
+        #f6dfae 26%,
+        #dcb273 36%,
+        #f3d59c 47%,
+        #fbe9c2 56%,
+        #d7a866 66%,
+        #ecc88b 78%,
+        #b98a4e
+    );
+    /* The see-through stops are the gap between the planet and its rings, and the thin one inside them */
+    --saturn-rings: radial-gradient(
+        closest-side,
+        #00000000 57%,
+        #a98a5e 57.5%,
+        #cbaa76 64%,
+        #f3dcae 66%,
+        #e2c590 78%,
+        #f7e6c0 82%,
+        #00000000 82.8%,
+        #00000000 85.5%,
+        #d6b985 86%,
+        #c3a472 97%,
+        #00000000 98%
+    );
 
-#facts { position: absolute; left: 40px; right: 40px; top: 308px; flex-direction: row; gap: 44px; }
-#year-value, #day-value, #width-value { flex-direction: row; align-items: flex-end; gap: 7px; }
-.value { font-size: 40px; font-weight: 700; letter-spacing: -1px; line-height: 1; }
-.unit { font-size: 18px; line-height: 1.35; }
-.name { font-size: 16px; opacity: 0.75; margin-top: 4px; }
+    width: 100%;
+    height: 100%;
+}
 
-#controls { position: absolute; left: 0; right: 0; bottom: 0; height: 68px; padding: 0 40px;
-    flex-direction: row; align-items: center; gap: 48px; background: #0b2836; }
-#moons-row, #tilt-row { flex-direction: row; align-items: center; gap: 14px; }
-#tilt-row { flex-grow: 1; }
-.label { font-size: 17px; }
-#tilt { flex-grow: 1; }
-switch:checked { background: #e6c184; }
-slider::part(fill) { background: #e6c184; }
-slider::part(thumb), switch::part(knob) { background-color: #fff3dc; }
+#card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: radial-gradient(circle at 74% 34%, var(--saturn-sky), var(--saturn-sky-edge) 62%);
+
+    text {
+        color: var(--saturn-fg);
+    }
+}
+
+/* ── The planet ───────────────────────────────────────────────────────────── */
+
+#planet {
+    position: absolute;
+    left: 420px;
+    top: 10px;
+    width: 340px;
+    height: 300px;
+    rotate: -16deg;
+}
+
+#ring-back,
+#ring-front {
+    position: absolute;
+    left: -50px;
+    top: 85px;
+    width: 440px;
+    height: 130px;
+    background: var(--saturn-rings);
+}
+
+#ring-front {
+    clip-path: inset(50% 0 0 0);
+}
+
+#globe {
+    position: absolute;
+    left: 75px;
+    top: 55px;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: var(--saturn-light), var(--saturn-shade), var(--saturn-bands);
+}
+
+/* ── The title ────────────────────────────────────────────────────────────── */
+
+#title {
+    position: absolute;
+    left: 40px;
+    top: 34px;
+}
+
+.saturn {
+    font-size: 92px;
+    font-weight: 700;
+    letter-spacing: -3px;
+    line-height: 0.95;
+}
+
+.place {
+    /* Lines it up with the S above, which starts inside its own box */
+    padding-left: 4px;
+    font-size: var(--font-size-body);
+    opacity: 0.8;
+}
+
+/* ── The facts ────────────────────────────────────────────────────────────── */
+
+#facts {
+    position: absolute;
+    inset-inline: 40px;
+    top: 308px;
+    flex-direction: row;
+    gap: 44px;
+}
+
+#year-value,
+#day-value,
+#width-value {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.value {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1;
+}
+
+.unit {
+    font-size: var(--font-size-label);
+    line-height: 1.35;
+}
+
+.name {
+    margin-top: 4px;
+    font-size: var(--font-size-small);
+    opacity: 0.75;
+}
+
+/* ── The controls ─────────────────────────────────────────────────────────── */
+
+#controls {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 68px;
+    flex-direction: row;
+    align-items: center;
+    gap: 48px;
+    padding-inline: 40px;
+    background: var(--saturn-controls-bg);
+}
+
+#moons-row,
+#tilt-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+#tilt-row {
+    flex-grow: 1;
+}
+
+.label {
+    font-size: var(--font-size-label);
+}
+
+#moons {
+    &:checked {
+        background: var(--saturn-accent);
+    }
+
+    &::part(knob) {
+        background-color: var(--saturn-fg);
+    }
+}
+
+#tilt {
+    flex-grow: 1;
+
+    &::part(fill) {
+        background: var(--saturn-accent);
+    }
+
+    &::part(thumb) {
+        background-color: var(--saturn-fg);
+    }
+}
