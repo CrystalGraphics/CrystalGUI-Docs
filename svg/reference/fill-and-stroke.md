@@ -116,6 +116,7 @@ The other pictures on this page use the same `.card`, unless they say so.
 | A colour | colours the inside, or the line | `fill: #b04fd6` |
 | `none` | draws nothing there | `fill: none` |
 | `url(#id)` | uses a gradient or a pattern in the same SVG. [SVG gradients and patterns](gradients-and-patterns.md) shows how to make one | `fill: url(#brew)` |
+| A file's name in front of the id | uses a gradient or a pattern from another SVG file | `fill: url("mymod:textures/gui/brews.svg#brew")` |
 | One of those, a comma, then a colour | uses the colour if nothing has that id. In an attribute, there's a space instead: `fill="url(#brew) gold"` | `fill: url(#brew), gold` |
 | `currentcolor` | uses the shape's own [color](../../css/reference/text/effects.md#color), which it gets from the elements it's in | `fill: currentcolor` |
 | `context-fill` or `context-stroke` | copies the colour of the shape an arrowhead is on. [Give arrowheads the line's colour](#give-arrowheads-the-lines-colour) shows it | `fill: context-stroke` |
@@ -645,6 +646,7 @@ You draw a marker once, in a `marker` element with an `id`, and then name it in 
 |---|---|---|
 | `none` | no marker | `marker-end: none` |
 | `url(#id)` | draws the `marker` with that id, from the same SVG | `marker-end: url(#arrow)` |
+| A file's name in front of the id | draws a `marker` from another SVG file | `marker-end: url("mymod:textures/gui/arrows.svg#arrow")` |
 
 **How it combines:**
 

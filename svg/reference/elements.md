@@ -400,6 +400,8 @@ Makes a window in the drawing, with a grid of its own. What sticks out is cut of
 outer grid, and its `viewBox` sets the inner one. Here, the inner grid is `40` units across, and fills `80` of the outer one's,
 so a circle with a radius of `9` is drawn with one of `18`.
 
+**Write its `width` and `height` as attributes, or in Java.** In a stylesheet or a `style`, they do nothing to an `svg` that's inside another one.
+
 **In Java:**
 
 ```java

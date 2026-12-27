@@ -643,8 +643,19 @@ uses them changes:
 </svg>
 ```
 
-`liquid` goes from top to bottom and `bubble` goes outwards, both from yellow to pink. **It only takes the stops.** Write
-the line or the circle, and `spreadMethod`, on each one.
+`liquid` goes from top to bottom and `bubble` goes outwards, both from yellow to pink. Neither of them has a
+stop of its own.
+
+**`href` brings everything else you don't write, too:**
+
+- **[spreadMethod](#spreadmethod-what-happens-past-the-ends), [gradientUnits](#gradientunits-share-one-gradient-between-shapes)
+  and [gradientTransform](#gradienttransform-turn-a-gradient).** With `spreadMethod="repeat"` on `potion`, both of the others repeat too.
+- **The line or the circle, from a gradient of the same kind.** Another `linearGradient` could take `liquid`'s line. `bubble`
+  can't, because it needs a circle.
+
+If you write one of these yourself, yours is used.
+
+**To use a gradient from another file,** write the file's name first: `href="mymod:textures/gui/brews.svg#potion"`.
 
 **In Java,** it's `SvgGradient.linear().href("potion")`.
 

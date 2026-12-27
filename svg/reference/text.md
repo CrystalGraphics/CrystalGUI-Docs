@@ -354,7 +354,8 @@ A `textPath` goes inside a `text`, and puts its letters along a `path`. Name the
 ```
 
 - **`startOffset` says where along the path to begin.** A number is in units, and a percentage is part of the path's
-  length. For the middle, use `50%` with [text-anchor: middle](#text-anchor).
+  length. If the path you name has a [pathLength](shapes.md#path-length), a number counts in that instead. For the middle, use
+  `50%` with [text-anchor: middle](#text-anchor).
 - **`side="right"`** puts the words on the other side of the path, starting from its other end.
 - **Letters that don't fit on the path aren't drawn.** If the end of your words is missing, make the path longer or the
   letters smaller.
