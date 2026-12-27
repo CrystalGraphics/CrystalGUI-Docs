@@ -4,11 +4,6 @@
     box-sizing: border-box;
 }
 
-.page {
-    display: flex;
-    flex-direction: column;
-}
-
 .title {
     font-size: 28px;
     font-weight: bold;
@@ -16,6 +11,11 @@
 
 text {
     color: #b8a88f;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
 }
 
 .panel {
@@ -50,8 +50,8 @@ text {
 }
 
 .words {
-    display: flex;
     flex-grow: 1;
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
