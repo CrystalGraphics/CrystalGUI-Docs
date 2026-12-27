@@ -77,6 +77,7 @@ from CSS. None of them is in the Java:
 }
 .f text { font-size: 21px; }
 .face {
+    position: relative;
     width: 50px; height: 50px;
     align-items: center; justify-content: center;
     border-radius: 25px; background: #1d2431;
@@ -308,6 +309,9 @@ Two things make a ribbon: it sits **on** the card, not in it, and it's crooked.
 | `transform: rotate(14deg);` | tilts it |
 | [box-shadow](../reference/borders/box-shadow.md#box-shadow) | puts a shadow under it, so it looks like it's on top |
 
+`top` and `right` are measured from the card, because the stylesheet you started with gives `.item`
+`position: relative`.
+
 **You should see:** a red ribbon hanging off the corner of the sword, and cards that are back to their proper size.
 
 <img src="../../images/css/core/10-before-and-after/step-3.avif" alt="The three cards. A tilted red SALE ribbon with a shadow sticks out past the top right corner of the sword's card" width="700">
@@ -336,6 +340,7 @@ corner, in a circle:
 .item::before {
     content: attr(count);
     position: absolute; top: -12px; left: -12px;
+    box-sizing: border-box;
     min-width: 34px; height: 34px;
     padding: 0 8px;
     border-radius: 17px;
@@ -345,6 +350,10 @@ corner, in a circle:
     line-height: 34px; text-align: center;
 }
 ```
+
+`box-sizing: border-box` counts the `padding` inside the `34px`, so a short number sits in a circle. Without it, the
+padding is added on, and the circle is `50px` wide: an oval. The `*` rule in the stylesheet doesn't reach a `::before`, so
+this rule says it for itself.
 
 `.item::before` and `.sale::after` are both on the sword's card now. That's fine. **An element can have one of each.**
 
@@ -569,6 +578,7 @@ This lesson's mod with every step in it. Only `shop.css` changed.
 .item {
     display: flex;
     flex-direction: column;
+    position: relative;
     width: 172px;
     align-items: center;
     gap: 6px;
@@ -576,6 +586,10 @@ This lesson's mod with every step in it. Only `shop.css` changed.
     border: 2px solid #5b4d94;
     border-radius: 20px;
     background: linear-gradient(to bottom, #443a75, #2a2350);
+}
+
+.art {
+    position: relative;
 }
 
 .picture {
@@ -660,6 +674,7 @@ This lesson's mod with every step in it. Only `shop.css` changed.
 .item::before {
     content: attr(count);
     position: absolute; top: -12px; left: -12px;
+    box-sizing: border-box;
     min-width: 34px; height: 34px;
     padding: 0 8px;
     border-radius: 17px;

@@ -22,6 +22,7 @@
 .item {
     display: flex;
     flex-direction: column;
+    position: relative;
     width: 172px;
     align-items: center;
     gap: 6px;
@@ -29,6 +30,10 @@
     border: 2px solid #5b4d94;
     border-radius: 20px;
     background: linear-gradient(to bottom, #443a75, #2a2350);
+}
+
+.art {
+    position: relative;
 }
 
 .picture {
