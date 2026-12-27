@@ -14,10 +14,6 @@
 
 /* Everything outside is 20px too big on each side, so that it can move */
 
-.scene {
-    position: relative;
-}
-
 .scene, .scene > * {
     position: absolute;
     left: 0;

@@ -100,7 +100,6 @@ Ticking something off is the best moment of a list. Don't waste it. Three things
 
 ```css
 .tick {
-    position: relative;
     transition: background 0.15s;
 }
 
@@ -125,7 +124,6 @@ Ticking something off is the best moment of a list. Don't waste it. Three things
 }
 
 .words {
-    position: relative;
     transition: opacity 0.25s 0.1s;
 }
 ```

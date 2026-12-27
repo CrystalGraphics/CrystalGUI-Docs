@@ -312,6 +312,7 @@ And in `.stamp`, the part that listens:
 - **`timeline-trigger`** makes the moment, and gives it a name. ***"`--seen` is when I'm in view, completely."*** `contain` is that last word: all of the card is in the window. Everything inside the card hears it, and so does the stamp.
 - **`animation`** is as usual, with a time.
 - **`animation-trigger`** joins the two. ***"When it's `--seen`, play once."***
+- **`position: relative`** was there already. It keeps the stamp in the corner of its own card.
 
 **You should see:** scroll until all of *Ice fishing* is in the window, and the stamp comes down hard. Scroll away and come back, and it's still there.
 
