@@ -40,7 +40,8 @@ By the end of this lesson, it'll look like this:
 Look at the left edge of the panel. The text, the emerald and the button touch it, so the panel looks cramped. Let's add
 some space **inside** the panel, between its edges and the elements it holds.
 
-Put `padding` under the `width` in the `.panel` rule. Then add one short rule **above** all your other rules:
+Put `padding` under the `width` in the `.panel` rule. On its own, it would also make the panel wider, so add one short
+rule **above** all your other rules too:
 
 ```css
 * {
@@ -58,11 +59,10 @@ An element's **contents** are its text, or the elements inside it. **Padding** i
 and its contents. Think of a parcel: padding is the bubble wrap between the cardboard and the present. `padding: 20px`
 adds 20 pixels of space on all four sides. The panel's background fills that space too.
 
-`*` chooses every element. `box-sizing: border-box` says that an element's `width` and `height` include its padding and
-its border. Without it, the padding would be added outside the `400px`, and the panel would get wider.
-
-With that rule, padding is part of the `width` you chose, so the panel is still `400px` wide. With `20px` of padding on the left and
-another `20px` on the right, there's `360px` left for the panel's contents.
+The rule at the top keeps the panel at the width you chose. `*` chooses every element, and `box-sizing: border-box` says
+that an element's `width` and `height` include its padding. So the panel is still `400px` wide. With `20px` of padding on
+the left and another `20px` on the right, there's `360px` left for its contents. Without that rule, the padding would go
+around the `400px`, and the panel would be `440px` wide.
 
 **You should see:** brown space on all four sides, between the panel's edges and its contents. The panel is taller, but
 it's still the same width.
@@ -72,7 +72,7 @@ it's still the same width.
 | <img src="../../images/css/introduction/04-choose-colours-and-sizes/own-sizes.avif" alt="The panel no longer reaches the right side of the window. The emerald is much bigger, with a clear 10 on it, and the Accept button is small, on the panel's left" width="380"> | <img src="../../images/css/introduction/05-make-room-around-elements/padding.avif" alt="Brown space between the panel's edges and everything in it" width="380"> |
 
 **If you don't:** make sure `padding` is in the `.panel` rule, between its two curly brackets. If the panel got wider,
-check the `*` rule.
+check that the `*` rule is there, and that it's outside the `.panel` rule's brackets.
 
 ---
 
@@ -99,8 +99,8 @@ between each part:
 - `solid` is the kind of line: one unbroken line. Here, *solid* isn't about whether you can see through the colour.
 - `#c9a15a` is the line's colour, a gold hex colour.
 
-The border is part of the panel's `width` too. It takes up another `2px` on the left and `2px` on the right, so there's
-`356px` left for the panel's contents. [Add borders, round corners and
+Your `*` rule makes the border part of the panel's `width` too. It takes up another `2px` on the left and `2px` on the
+right, so there's `356px` left for the panel's contents. [Add borders, round corners and
 outlines](../styling/add-borders-corners-and-outlines.md) shows how to give each side of an element a different border.
 
 **You should see:** a thin gold line all the way around the panel.
@@ -168,7 +168,8 @@ panel and the left edge of the window. You can see the window's background in th
 The panel is out of the corner, but a quest would look better in the middle of its window. How much margin would that
 take? It depends on the window's size, and players can change that. So let's ask CrystalGUI to work it out.
 
-Change the value of the panel's `margin` from `24px` to `auto`, and add a rule for the page above `.panel`:
+Change the value of the panel's `margin` from `24px` to `auto`. The page around the panel has to help, so add a rule for
+it above `.panel`:
 
 ```css
 .page {
@@ -185,14 +186,15 @@ Change the value of the panel's `margin` from `24px` to `auto`, and add a rule f
 }
 ```
 
-`.page` is the class your Java gave the page. A plain container only shares out the space on an element's left and
-right. `display: flex` and `flex-direction: column` tell the page to arrange its children itself, in a column, and then
-`margin: auto` can share out the space above and below too.
-[Lesson 6](06-arrange-elements-in-rows-and-columns.md) explains both.
-
 The page fills the window, so there's empty space around the panel. `margin: auto` shares that space out, like four
 springs pushing on the panel's sides. The left and right springs push equally, so the panel stops halfway across. The
 top and bottom springs push equally too, so it stops halfway down.
+
+`.page` is the class your Java gave the page. Without this rule, only the left and right springs would work, and the
+panel would stay at the top. `display: flex` lets the page share out the space above and below too, and
+`flex-direction: column` says that anything else on the page would go below the panel, not beside it. That's enough for
+now. [Lesson 6: Arrange elements in rows and columns](06-arrange-elements-in-rows-and-columns.md) shows what else they
+can do.
 
 **You should see:** the panel in the middle of the window, below the title bar. Make the window bigger, and the panel
 moves to stay in the middle.

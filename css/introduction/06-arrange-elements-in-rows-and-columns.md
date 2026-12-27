@@ -42,8 +42,10 @@ There's plenty of space around the panel now, but the elements inside it are sti
 element a margin, but then you'd have to keep all those margins the same. Instead, let's use one property on the panel
 to add the same space between all of them.
 
-That property is `gap`. It only works on a container that arranges its children itself, as your page does, so `.panel`
-needs the same two lines as `.page`. Put them at the top of the rule, and `gap` between `margin` and `background`:
+That property is `gap`. It works in a **flexbox**, which is a container that lines up its elements in a row or a column.
+`display: flex` turns a container into one. You've done it once already: your page is a flexbox, and that's how the panel
+got to the middle. Now `.panel` needs the same two lines. Put them at the top of its rule, and `gap` between `margin` and
+`background`:
 
 ```css
 .panel {
@@ -61,10 +63,11 @@ needs the same two lines as `.page`. Put them at the top of the rule, and `gap` 
 To see what `gap` does, go back to [your
 map](02-put-the-quest-panel-on-the-screen.md#1-copy-the-files-and-open-the-window). `title`, `details` and `bottom` are
 directly inside the panel. The panel is their **parent**, and they're the panel's **children**. The emerald, `words` and
-the button are children of `bottom` instead. A plain container stacks its children in a **column**, one below another.
-`display: flex` tells the panel to arrange them itself, with **flexbox**, and `flex-direction: column` keeps them in a
-column. `gap` adds space **between** an element's children, but not between them and the element's
-edges.
+the button are children of `bottom` instead.
+
+Any container puts its children one below another until your CSS says something else. `flex-direction: column` keeps the
+panel's children that way now that it's a flexbox. `gap` adds space **between** them, but not between them and the
+panel's edges.
 
 Working out the size and position of every element is called **layout**. CrystalGUI does it again whenever a change
 affects those sizes or positions. The rest of this lesson changes the layout of the elements in the panel.
@@ -84,8 +87,8 @@ The panel is a little taller, and still in the middle.
 ## 2. Put the reward beside the button
 
 The reward is what players get for accepting the quest, so let's put it beside the **Accept** button. The emerald,
-`words` and the button are all inside `bottom`, which still arranges its children in a column. If it uses a row instead,
-they'll be side by side.
+`words` and the button are all inside `bottom`, which still puts its children one below another. If it's a flexbox with a
+row, they'll be side by side.
 
 `bottom` doesn't have a rule yet. Add one **between** the `.panel` rule and the `.item` rule:
 
@@ -96,13 +99,12 @@ they'll be side by side.
 }
 ```
 
-`display: flex` makes `bottom` arrange its children with flexbox, and `flex-direction` chooses the direction. `row` puts
-them side by side, from left to right. `column` puts them one below another. A flexbox uses `row` unless you choose, but
-writing it shows what you meant.
+`flex-direction` chooses the direction. `row` puts the children side by side, from left to right. `column` puts them one
+below another, as in the panel. A flexbox uses `row` if you leave this line out, but writing it shows what you meant.
 
 Look at your map again. `bottom` arranges its three children in a row. One of them, `words`, is a container too, and it
-still arranges *Reward* and *Emeralds* in a column. You can build almost any layout this way: put containers inside
-other containers, and choose a row or a column for each container.
+still puts *Emeralds* below *Reward*. You can build almost any layout this way: put containers inside other containers,
+and choose a row or a column for each container.
 
 **You should see:** from left to right, the emerald, then *Reward* above *Emeralds*, then the **Accept** button. All
 three still touch, and their tops are level.
