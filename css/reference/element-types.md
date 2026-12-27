@@ -168,7 +168,7 @@ Here's how each of them looks with only the built-in styles, labelled with its J
 | `TextField` | `textfield` | typing one line of text | `32px` tall, with `6px` of padding |
 | `SearchField` | `searchfield` | typing a search, with a search icon and a clear button | `width: 100%` |
 | `SearchTree` | `searchtree` | searching a list that's sorted into folders | fills the width of its container, and the empty space in a column |
-| `Dropdown` | `dropdown` | choosing one option from a list | the same as `button`, but with its text on the left and its arrow on the right |
+| `Dropdown` | `dropdown` | choosing one option from a list | a box with a thin border, with its text on the left and its arrow on the right. The border is blue while its list is open |
 | `ColorSelector` | `colorselector` | choosing a colour | `376px` wide, with `6px` of padding |
 
 ---
