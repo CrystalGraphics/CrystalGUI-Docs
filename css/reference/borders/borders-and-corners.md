@@ -231,10 +231,10 @@ width and colour do, but the style doesn't. [border-width](#border-width) says h
 Sets how thick the border is. `border-width` sets all four sides. `border-top-width`, `border-right-width`,
 `border-bottom-width` and `border-left-width` each set one side.
 
-The first three cards have one value, so all four sides are the same. `1em` is the size of the card's text, and `5%` is
-part of its container's width. The others have two, three and four values:
+The first three cards have one value, so all four sides are the same. `1em` is the size of the card's text. The others
+have two, three and four values:
 
-<p><img src="../../../images/css/reference/borders/borders-and-corners/border-width.avif" alt="Six cards with gold borders. With 1px, it's a thin line on every side. 1em is thicker, and 5% is thick too. With 1px 4px, the sides are thicker than the top and bottom. With three values, the top, sides and bottom are all different. With four, there's no top border, and the right, bottom and left ones get thicker in that order" width="724"></p>
+<p><img src="../../../images/css/reference/borders/borders-and-corners/border-width.avif" alt="Six cards with gold borders. With 1px, it's a thin line on every side. 8px is thicker, and 1em is thicker still. With 1px 4px, the sides are thicker than the top and bottom. With three values, the top, sides and bottom are all different. With four, there's no top border, and the right, bottom and left ones get thicker in that order" width="724"></p>
 
 <details>
 <summary>The CSS in these pictures</summary>
@@ -272,13 +272,13 @@ values](../shorthands.md#one-to-four-values) says which sides each one sets.
 | Value | What it does | Try |
 |---|---|---|
 | A length | sets how thick the border is, in `px` or `em`. CrystalGUI skips a length below `0` | `border-top-width: 4px` |
-| A percentage | sets how thick it is, as a percentage of the **width** of the space inside the element's container. This is the same for the top and bottom | `border-width: 2%` |
 | `thin`, `medium`, `thick` | `1px`, `3px` or `5px` | `border-width: thick` |
 | `0` | there's no border on that side | `border-left-width: 0` |
 
 - **A width only shows on a side with a [style](#border-style).**
 - **CrystalGUI rounds each length down to a whole number of the screen's own pixels,** which keeps the line sharp. Any
-  length above `0` is always at least one of those pixels. Percentages aren't rounded like this.
+  length above `0` is always at least one of those pixels.
+- **A width can't be a percentage,** as on the web. CrystalGUI skips a line that has one.
 
 **How it combines:** `border-width` is a [shorthand](../shorthands.md) for the widths of the four sides.
 
@@ -287,8 +287,7 @@ values](../shorthands.md#one-to-four-values) says which sides each one sets.
 - **[border](#border) sets the widths too**, so put `border-width`, or a single side's width, below it.
 
 **Default:** `3px`, on a side with a [style](#border-style). A side with no style has no width · **Inherited:** no · **Animates:** yes. Lengths change in steps,
-because each one is rounded to a whole number of the screen's own pixels. Both widths have to use `px` or `em`, or both
-have to use `%`. If they don't, the width changes all at once, halfway through
+because each one is rounded to a whole number of the screen's own pixels
 
 | From | To | What happens |
 |---|---|---|

@@ -174,9 +174,7 @@ gradients have the same shape, their colours change smoothly instead
 
 Sets how thick the outline is, on all four sides.
 
-`5%` is part of the card's own width:
-
-<p><img src="../../../images/css/reference/borders/outlines/outline-width.avif" alt="Three cards with gold outlines. With 1px, it's very thin. With 3px, it's thicker. With 5%, it's thicker still, and goes outside the card's edges" width="724"></p>
+<p><img src="../../../images/css/reference/borders/outlines/outline-width.avif" alt="Three cards with gold outlines. With 1px, it's very thin. With 3px, it's thicker. With 8px, it's thicker still, and goes outside the card's edges" width="724"></p>
 
 <details>
 <summary>The CSS in these pictures</summary>
@@ -211,14 +209,14 @@ This draws a gold line, `3px` thick. You can't choose a different width for each
 | Value | What it does | Try |
 |---|---|---|
 | A length | sets how thick the outline is, in `px`. CrystalGUI skips a length below `0` | `outline-width: 3px` |
-| A percentage | sets how thick it is, as a percentage of the element's own **width** | `outline-width: 2%` |
 | `thin`, `medium`, `thick` | `1px`, `3px` or `5px` | `outline-width: thick` |
 | `0` | there's no outline | `outline-width: 0` |
 | A length in `em` | a multiple of the element's [font-size](../text/fonts.md#font-size). With `20px` text, `0.2em` is `4px` | `outline-width: 0.2em` |
 
 - **A width only shows with a [style](#outline-style).**
-- **CrystalGUI rounds the width down to a whole number of the screen's own pixels,** even if it's a percentage. Any
-  width above `0` is always at least one of those pixels.
+- **CrystalGUI rounds the width down to a whole number of the screen's own pixels.** Any width above `0` is always at
+  least one of those pixels.
+- **A width can't be a percentage,** as on the web. CrystalGUI skips a line that has one.
 
 **How it combines:** a width is enough to draw an outline. The style starts as `solid`, and the colour as
 `currentcolor`.
@@ -228,8 +226,8 @@ This draws a gold line, `3px` thick. You can't choose a different width for each
   thick the frame is: [Outline images](outline-images.md).
 - **[outline](#outline) sets the width too**, so put `outline-width` below it.
 
-**Default:** `3px`, but nothing shows without a [style](#outline-style) · **Inherited:** no · **Animates:** yes, if both widths use `px`, or both use `%`. It changes in steps,
-because the width is rounded. If the units are different, it changes all at once, halfway through
+**Default:** `3px`, but nothing shows without a [style](#outline-style) · **Inherited:** no · **Animates:** yes. It changes in steps, because the width
+is rounded
 
 **Used in:** [Add borders, round corners and outlines](../../styling/add-borders-corners-and-outlines.md)
 
@@ -366,11 +364,10 @@ When players point at the card, its gold outline gradually turns orange-red.
 
 Moves the outline away from the element's edges, or inside them.
 
-`-2px` puts this `2px` outline just inside the edges. `0` puts it just outside. `10%` is part of the card's width on the
-left and right, and part of its height on the top and bottom. The last card has one value for the top and bottom, and
-another for the sides:
+`-2px` puts this `2px` outline just inside the edges. `0` puts it just outside. The last card has one value for the top
+and bottom, and another for the sides:
 
-<p><img src="../../../images/css/reference/borders/outlines/outline-offset.avif" alt="Six cards with thin gold outlines. With -2px, it's just inside the card's edges, and with 0, it's just outside them. With 4px, there's a small gap. With -12px, it's well inside the card. With 10%, the gaps on the sides are bigger than the ones above and below. With 4px 20px, there are small gaps above and below, and big ones on the sides" width="724"></p>
+<p><img src="../../../images/css/reference/borders/outlines/outline-offset.avif" alt="Six cards with thin gold outlines. With -2px, it's just inside the card's edges, and with 0, it's just outside them. With 4px, there's a small gap. With -12px, it's well inside the card. With 12px, the gap is bigger. With 4px 20px, there are small gaps above and below, and big ones on the sides" width="724"></p>
 
 <details>
 <summary>The CSS in these pictures</summary>
@@ -406,13 +403,13 @@ Use one to four of these. [One to four values](../shorthands.md#one-to-four-valu
 | Value | What it does | Try |
 |---|---|---|
 | A length | sets the gap between the element and its outline, in `px`. With `0`, the outline touches the outside of the element's edges. A negative length moves the outline inwards | `outline-offset: 4px` |
-| A percentage | sets the gap as a percentage of the element's own size. For the left and right, that's its width. For the top and bottom, it's its height | `outline-offset: 5%` |
 | A length in `em` | a multiple of the element's [font-size](../text/fonts.md#font-size). With `20px` text, `0.5em` is `10px` | `outline-offset: 0.5em` |
 
 - **To put the outline exactly inside the edges,** use its width as a negative offset. For example, use
   `outline-offset: -2px` for a `2px` outline. Any further in leaves a gap between the outline and the edges.
 - **CrystalGUI rounds each offset towards `0`, to a whole number of the screen's own pixels.** Any offset except `0` is
   always at least one of those pixels, outwards or inwards.
+- **An offset can't be a percentage,** as on the web. CrystalGUI skips a line that has one.
 
 **How it combines:** `outline-offset` is a [shorthand](../shorthands.md) that always sets all four sides. You can't set
 only one side, because CrystalGUI's names for them, such as `outline-offset-top`, don't work in CSS.
@@ -425,9 +422,8 @@ only one side, because CrystalGUI's names for them, such as `outline-offset-top`
 
 - **For a picture or gradient,** the offset makes its area bigger or smaller than the element.
 
-**Default:** `0`, but the built-in styles give every element `-2px` · **Inherited:** no · **Animates:** yes, if both
-values for that side use `px`, or both use `%`. The offset changes in steps, because it's rounded. If the units are
-different, it changes all at once, halfway through
+**Default:** `0`, but the built-in styles give every element `-2px` · **Inherited:** no · **Animates:** yes. It
+changes in steps, because the offset is rounded
 
 This clip shows the three parts of an outline that can change gradually. Each label is the CSS for while the mouse is
 over the card. The width and offset change in small steps:
