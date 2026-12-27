@@ -62,7 +62,7 @@ Two notes on a table. They're as flat as can be:
 
 <p><img src="../../images/svg/core/16-noise-and-light/start.avif" alt="The Notes window. Two plain beige rectangles on a dark brown background, with a recipe on one and a short message on the other" width="600"></p>
 
-Each note has **two layers**. At the back is an empty element with the class `paper`, which has the colour. The words are in front of it. The paper is stretched over the whole note with `position: absolute`, and the words have a `z-index: 1`, which keeps them in front of it. We'll only put the filter on the paper, and you'll see why at the end.
+Each note has **two layers**. At the back is an empty element with the class `paper`, which has the colour. The words are in front of it. The paper is stretched over the whole note with `position: absolute`, and the words have a `z-index: 1`, which keeps them in front of it. The note itself has `position: relative`, which keeps each paper on its own note. We'll only put the filter on the paper, and you'll see why at the end.
 
 ---
 
@@ -288,7 +288,6 @@ And in the stylesheet, a grey background, and darker words, since stone is busie
 }
 
 .note {
-    position: relative;
     color: #15161a;
 }
 ```
