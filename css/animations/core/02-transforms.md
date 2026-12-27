@@ -83,6 +83,7 @@ Let it glide there, with the line you know from the last lesson, in `.card`:
 
 ```css
 .card {
+    position: relative;
     width: 100%;
     height: 100%;
     transition: translate 0.2s;
@@ -131,6 +132,7 @@ Take that rule out again. The card should lift, and nothing else should.
 
 ```css
 .card {
+    position: relative;
     width: 100%;
     height: 100%;
     transition: translate 0.2s, rotate 0.2s, scale 0.2s;
@@ -186,6 +188,7 @@ You'll often see these three written as one property, `transform`, with a functi
 
 ```css
 .card {
+    position: relative;
     width: 100%;
     height: 100%;
     transform-origin: bottom center;
@@ -380,6 +383,7 @@ It's `x`:
 }
 
 .card {
+    position: relative;
     width: 100%;
     height: 100%;
     transform-origin: center;
@@ -407,7 +411,13 @@ This is the file you changed. The rest are the same as in the mod you started wi
 ```css
 /* A flash card, lying still on a desk */
 
+* {
+    box-sizing: border-box;
+}
+
 .desk {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -424,6 +434,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .card {
+    position: relative;
     width: 100%;
     height: 100%;
     transform-origin: bottom center;
@@ -432,6 +443,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .face {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;

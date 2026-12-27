@@ -2,6 +2,10 @@
 
 /* ---- 1: health in two stages ---- */
 
+* {
+    box-sizing: border-box;
+}
+
 .track .pale, .tube .pale {
     transition: scale 0.5s cubic-bezier(0.5, 0, 0.3, 1) 0.45s;
 }

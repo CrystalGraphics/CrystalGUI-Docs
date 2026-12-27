@@ -1,6 +1,11 @@
 /* A dial and a flag. Java gives the needle its --turn */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
     width: 100%;
     height: 100%;
     flex-direction: row;
@@ -11,6 +16,7 @@
 }
 
 .dial {
+    position: relative;
     width: 180px;
     height: 180px;
     border: 6px solid #26405c;

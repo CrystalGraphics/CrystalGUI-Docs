@@ -374,7 +374,13 @@ mod](../../../examples/css/animations/core/04-appear-and-leave-finished/).
 ```css
 /* A photo editor. Its notifications have a look, and no way in or out */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     background: #1d1f26;
@@ -386,6 +392,7 @@ mod](../../../examples/css/animations/core/04-appear-and-leave-finished/).
 }
 
 .bar {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -394,6 +401,7 @@ mod](../../../examples/css/animations/core/04-appear-and-leave-finished/).
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 8px;
 }
@@ -423,6 +431,7 @@ mod](../../../examples/css/animations/core/04-appear-and-leave-finished/).
 }
 
 .note {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -436,6 +445,8 @@ mod](../../../examples/css/animations/core/04-appear-and-leave-finished/).
 }
 
 .badge {
+    display: flex;
+    flex-direction: column;
     width: 40px;
     height: 40px;
     align-items: center;
@@ -462,6 +473,8 @@ mod](../../../examples/css/animations/core/04-appear-and-leave-finished/).
 }
 
 .words {
+    display: flex;
+    flex-direction: column;
     width: 0;
     flex-grow: 1;
     gap: 2px;

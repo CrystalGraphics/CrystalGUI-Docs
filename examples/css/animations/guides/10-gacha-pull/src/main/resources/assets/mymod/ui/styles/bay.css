@@ -4,6 +4,10 @@
     font-family: "Philosopher";
     src: url("mymod:ui/fonts/Philosopher-Regular.ttf");
     font-weight: 400;
+* {
+    box-sizing: border-box;
+}
+
 }
 
 @font-face {
@@ -296,6 +300,7 @@
 }
 
 .title {
+    display: flex;
     position: absolute;
     left: 40px;
     top: 22px;
@@ -307,6 +312,7 @@
 .title text { font-size: 24px; }
 
 .tabs {
+    display: flex;
     position: absolute;
     left: 0;
     width: 100%;
@@ -317,6 +323,7 @@
 }
 
 .tab {
+    position: relative;
     width: 104px;
     height: 46px;
     border-radius: 5px;
@@ -353,6 +360,7 @@
 }
 
 .purse {
+    display: flex;
     position: absolute;
     right: 40px;
     top: 24px;
@@ -499,6 +507,7 @@
 }
 
 .promise {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 9px;
@@ -508,12 +517,14 @@
 }
 
 .promise .spark {
+    flex-shrink: 0;
     width: 13px;
     height: 13px;
     background-tint: #ffffff;
 }
 
 .promise text {
+    flex-shrink: 0;
     font-size: 17px;
     line-height: 21px;
     width: 246px;
@@ -536,6 +547,8 @@
 }
 
 .plate {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 418px;
     top: 330px;
@@ -556,7 +569,9 @@
     background-tint: #8fe6ff;
 }
 
-.who { gap: 3px; }
+.who {
+    display: flex; flex-direction: column; gap: 3px;
+}
 
 .who-name {
     font-size: 25px;
@@ -564,6 +579,7 @@
 }
 
 .stars {
+    display: flex;
     flex-direction: row;
     gap: 3px;
 }
@@ -575,6 +591,7 @@
 }
 
 .chance {
+    display: flex;
     position: absolute;
     left: 40px;
     bottom: 32px;
@@ -591,6 +608,7 @@
 .page .many { color: #ffd66e; }
 
 .buttons {
+    display: flex;
     position: absolute;
     right: 40px;
     bottom: 22px;
@@ -599,6 +617,7 @@
 }
 
 .call {
+    display: flex;
     width: 214px;
     height: 60px;
     flex-direction: column;
@@ -622,6 +641,7 @@
 .call:active { scale: 0.96; }
 
 .cost {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 5px;
@@ -746,6 +766,8 @@
 }
 
 .name-plate {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 62px;
     top: 398px;
@@ -782,6 +804,8 @@
 }
 
 .stage .stars {
+    display: flex;
+    flex-direction: column;
     margin-top: 6px;
     gap: 5px;
 }
@@ -830,6 +854,7 @@
 .results .backdrop { background: material(mymod:reveal, _First -1, _Second -1); }
 
 .row {
+    display: flex;
     position: absolute;
     left: 0;
     top: 100px;
@@ -1013,6 +1038,8 @@
 }
 
 .card .stars {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     width: 106px;

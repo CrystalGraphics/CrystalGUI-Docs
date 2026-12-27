@@ -419,7 +419,13 @@ This is the file you changed. The rest are the same as in the mod you started wi
 ```css
 /* A chat on a slow connection. Everything is waiting, and nothing shows it */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 0 16px;
@@ -433,6 +439,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .head {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;
@@ -443,6 +450,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .face {
+    display: flex;
+    flex-direction: column;
     width: 40px;
     height: 40px;
     align-items: center;
@@ -500,11 +509,15 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .messages {
+    display: flex;
+    flex-direction: column;
     height: 96px;
     gap: 8px;
 }
 
 .photo {
+    display: flex;
+    flex-direction: column;
     align-self: flex-end;
     width: 250px;
     height: 160px;
@@ -515,6 +528,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .waiting {
+    display: flex;
+    flex-direction: column;
     height: 96px;
     gap: 8px;
 }
@@ -541,6 +556,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .typing {
+    display: flex;
     flex-direction: row;
     align-self: flex-start;
     gap: 6px;

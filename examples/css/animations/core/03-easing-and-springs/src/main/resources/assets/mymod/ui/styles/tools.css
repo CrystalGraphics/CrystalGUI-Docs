@@ -1,6 +1,12 @@
 /* Eight tools, each on a spring of its own */
 
+* {
+    box-sizing: border-box;
+}
+
 .table {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -9,6 +15,7 @@
 }
 
 .tools {
+    display: flex;
     flex-direction: row;
     padding: 12px;
     border-radius: 22px;
@@ -16,6 +23,8 @@
 }
 
 .place {
+    display: flex;
+    flex-direction: column;
     width: 64px;
     height: 64px;
     align-items: center;

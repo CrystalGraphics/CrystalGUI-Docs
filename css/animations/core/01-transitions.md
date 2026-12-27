@@ -66,6 +66,8 @@ This is the switch's look when it's off, and there's another rule, `.toggle.on`,
 
 ```css
 .toggle {
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     width: 46px;
     height: 28px;
@@ -334,6 +336,8 @@ The dark circle that makes the moon a crescent has the class `bite`. It changes 
 
 ```css
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -345,6 +349,7 @@ The dark circle that makes the moon a crescent has the class `bite`. It changes 
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -357,6 +362,8 @@ The dark circle that makes the moon a crescent has the class `bite`. It changes 
 }
 
 .sky {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     height: 96px;
@@ -402,7 +409,13 @@ This is the file you changed. The rest are the same as in the mod you started wi
 ```css
 /* The looks. Nothing here moves yet */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -422,6 +435,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -437,6 +451,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .toggle {
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     width: 46px;
     height: 28px;
@@ -479,6 +495,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .detail {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     padding: 12px 16px 2px 16px;
@@ -489,6 +506,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .sky {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     height: 96px;

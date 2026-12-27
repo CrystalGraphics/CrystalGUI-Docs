@@ -146,7 +146,13 @@ It's a box with two things in it: the button, and a `cover` that says the same. 
 Now lay the cover over the button, in `menu.css`:
 
 ```css
+.plain {
+    position: relative;
+}
+
 .cover {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;
@@ -164,6 +170,9 @@ Now lay the cover over the button, in `menu.css`:
 ```
 
 - **`position: absolute`** takes it out of the list, so that it can lie on the button. The four lines under it make it exactly as big.
+- **`position: relative`** on `.plain`, the box around the two, is what "exactly as big" is measured from. Without it,
+  the cover would be as big as the whole page.
+- **`display: flex`** makes the cover a flexbox, so `justify-content: center` can put its words halfway down.
 - **`padding: 0 16px`** is what the button has. That's why the words are in the same place.
 - **`pointer-events: none`** lets every press through to the real button underneath.
 

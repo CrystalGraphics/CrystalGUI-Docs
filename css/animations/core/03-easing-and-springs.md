@@ -343,6 +343,8 @@ By `45deg`, half of a quarter turn:
 }
 
 .plus {
+    display: flex;
+    flex-direction: column;
     width: 60px;
     height: 60px;
     align-items: center;
@@ -373,7 +375,13 @@ This is the file you changed. The rest are the same as in the mod you started wi
 ```css
 /* A notes app. Its menu is there, and then it isn't */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -388,6 +396,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .note {
+    display: flex;
+    flex-direction: column;
     padding: 14px 16px;
     gap: 4px;
     border-radius: 12px;
@@ -401,6 +411,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .add {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     right: 24px;
     bottom: 24px;
@@ -409,6 +421,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .plus {
+    display: flex;
+    flex-direction: column;
     width: 60px;
     height: 60px;
     align-items: center;
@@ -444,6 +458,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .choice {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;

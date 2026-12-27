@@ -1,6 +1,11 @@
 /* Files: a sidebar, some tools, four tabs and their pages */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
     width: 100%;
     height: 100%;
     flex-direction: row;
@@ -54,6 +59,7 @@
 }
 
 .fold, .place {
+    display: flex;
     width: 152px;
     height: 36px;
     padding: 7px;
@@ -75,12 +81,15 @@
 /* The tools, and the menu */
 
 .main {
+    display: flex;
+    flex-direction: column;
     width: 0;
     height: 100%;
     flex-grow: 1;
 }
 
 .bar {
+    display: flex;
     height: 56px;
     padding: 0 18px;
     flex-direction: row;
@@ -90,11 +99,14 @@
 }
 
 .tools {
+    display: flex;
     flex-direction: row;
     gap: 4px;
 }
 
 .tool {
+    display: flex;
+    flex-direction: column;
     width: 38px;
     height: 36px;
     align-items: center;
@@ -124,6 +136,7 @@
 }
 
 .sort {
+    display: flex;
     height: 36px;
     padding: 0 12px;
     flex-direction: row;
@@ -141,6 +154,10 @@
     height: 6px;
     background: #dfe2e4;
     clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.sorting {
+    position: relative;
 }
 
 .menu {
@@ -162,6 +179,8 @@
 }
 
 .choice {
+    display: flex;
+    flex-direction: column;
     z-index: 1;
     height: 32px;
     padding: 0 10px;
@@ -182,6 +201,8 @@
 /* The tabs, and their pages */
 
 .tabs {
+    position: relative;
+    display: flex;
     height: 38px;
     margin: 0 18px;
     flex-direction: row;
@@ -190,6 +211,8 @@
 }
 
 .tab {
+    display: flex;
+    flex-direction: column;
     height: 36px;
     justify-content: center;
 }
@@ -213,12 +236,14 @@
 }
 
 .sheets {
+    position: relative;
     height: 0;
     flex-grow: 1;
     overflow: hidden;
 }
 
 .sheet {
+    display: flex;
     position: absolute;
     left: 0;
     top: 0;
@@ -235,6 +260,8 @@
 }
 
 .file {
+    display: flex;
+    flex-direction: column;
     width: 112px;
     gap: 6px;
 }

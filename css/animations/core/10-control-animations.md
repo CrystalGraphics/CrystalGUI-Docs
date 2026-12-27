@@ -600,7 +600,13 @@ The stylesheet is just as you got it:
 ```css
 /* A replay. The movement is finished: six seconds, once */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 18px 24px;
@@ -614,10 +620,14 @@ The stylesheet is just as you got it:
 }
 
 .scene {
+    display: flex;
+    flex-direction: column;
     gap: 12px;
 }
 
 .board {
+    position: relative;
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
@@ -631,6 +641,7 @@ The stylesheet is just as you got it:
 }
 
 .score, .clock {
+    display: flex;
     flex-direction: row;
     padding: 5px 12px;
     border-radius: 8px;
@@ -681,6 +692,7 @@ The stylesheet is just as you got it:
 }
 
 .pitch {
+    position: relative;
     width: 540px;
     height: 300px;
     border-radius: 12px;
@@ -695,6 +707,8 @@ The stylesheet is just as you got it:
 }
 
 .player {
+    display: flex;
+    flex-direction: column;
     width: 34px;
     height: 34px;
     align-items: center;
@@ -761,6 +775,8 @@ The stylesheet is just as you got it:
 }
 
 .goal {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 104px;
@@ -802,12 +818,14 @@ The stylesheet is just as you got it:
 }
 
 .page slider {
+    flex-shrink: 0;
     width: 540px;
     height: 24px;
     padding: 0;
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 10px;
 }

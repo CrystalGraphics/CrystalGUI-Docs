@@ -293,6 +293,10 @@ mod](../../../examples/css/animations/core/09-view-transitions-finished/).
 ```css
 /* A music library. One view, and then another */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -305,6 +309,7 @@ mod](../../../examples/css/animations/core/09-view-transitions-finished/).
 }
 
 .bar {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -332,6 +337,7 @@ mod](../../../examples/css/animations/core/09-view-transitions-finished/).
 }
 
 .grid {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 18px 24px;
@@ -339,6 +345,8 @@ mod](../../../examples/css/animations/core/09-view-transitions-finished/).
 }
 
 .tile {
+    display: flex;
+    flex-direction: column;
     width: 154px;
     gap: 3px;
     cursor: pointer;
@@ -362,12 +370,15 @@ mod](../../../examples/css/animations/core/09-view-transitions-finished/).
 }
 
 .album {
+    display: flex;
     flex-direction: row;
     gap: 28px;
     padding: 6px 24px;
 }
 
 .about {
+    display: flex;
+    flex-direction: column;
     width: 0;
     flex-grow: 1;
     gap: 4px;
@@ -378,6 +389,7 @@ mod](../../../examples/css/animations/core/09-view-transitions-finished/).
 }
 
 .song {
+    display: flex;
     flex-direction: row;
     gap: 14px;
     align-items: center;

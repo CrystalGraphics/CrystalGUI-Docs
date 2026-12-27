@@ -159,6 +159,8 @@ A name like that is only heard by what's *inside* the notes. So the page has to 
 
 ```css
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     background: #101a33;
@@ -284,6 +286,9 @@ When should it land? Once the whole **card** is in. Before that, the card's stil
 
 ```css
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     width: 432px;
     margin: 0 24px 14px 24px;
     padding: 18px 20px;
@@ -366,6 +371,9 @@ And one more thing to think about: `leave` shouldn't touch the card before its t
 }
 
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     width: 432px;
     margin: 0 24px 14px 24px;
     padding: 18px 20px;
@@ -395,7 +403,13 @@ This is the file you changed. The rest are the same as in the mod you started wi
 ```css
 /* What's new in version 2.4. Nothing notices that you're reading */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     background: #101a33;
@@ -408,6 +422,9 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .head {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     height: 64px;
     padding: 0 24px;
     justify-content: center;
@@ -438,6 +455,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .notes {
+    position: relative;
     width: 100%;
     height: 0;
     flex-grow: 1;
@@ -464,6 +482,9 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     width: 432px;
     margin: 0 24px 14px 24px;
     padding: 18px 20px;

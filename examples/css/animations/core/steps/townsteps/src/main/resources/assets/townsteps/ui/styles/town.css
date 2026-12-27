@@ -1,5 +1,9 @@
 /* A map, and a drawer that's always open */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -29,6 +33,8 @@
 }
 
 .drawer {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     bottom: 0;
@@ -91,6 +97,7 @@
 }
 
 .photos {
+    display: flex;
     flex-direction: row;
     gap: 12px;
     margin: 10px 0;

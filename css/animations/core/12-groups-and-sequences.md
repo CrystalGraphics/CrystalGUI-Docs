@@ -457,6 +457,10 @@ The stylesheet is just as you got it:
 ```css
 /* The end of a race, as it looks when everything has come. Java brings it in */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -478,6 +482,7 @@ The stylesheet is just as you got it:
 }
 
 .title {
+    display: flex;
     position: absolute;
     left: 40px;
     top: 34px;
@@ -501,6 +506,7 @@ The stylesheet is just as you got it:
 }
 
 .stats {
+    display: flex;
     position: absolute;
     left: 44px;
     top: 196px;
@@ -556,6 +562,7 @@ The stylesheet is just as you got it:
 }
 
 .buttons {
+    display: flex;
     position: absolute;
     left: 44px;
     bottom: 30px;

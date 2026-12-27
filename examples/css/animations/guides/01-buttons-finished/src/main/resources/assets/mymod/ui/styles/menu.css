@@ -1,6 +1,11 @@
 /* The main menu of The Frozen Harbour */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    position: relative;
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -41,6 +46,7 @@
 }
 
 button {
+    display: flex;
     width: 300px;
     height: 44px;
     padding: 0 16px;
@@ -101,6 +107,8 @@ button:disabled {
 /* 3. A colour that fills in */
 
 .cover {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;
@@ -118,6 +126,10 @@ button:disabled {
     color: #10203c;
 }
 
+.plain {
+    position: relative;
+}
+
 .plain:hover .cover {
     clip-path: inset(0 0 0 0);
 }
@@ -125,6 +137,7 @@ button:disabled {
 /* 4. A ripple */
 
 .levels {
+    display: flex;
     flex-direction: row;
     gap: 8px;
     margin-top: 16px;
@@ -176,6 +189,7 @@ button:disabled {
 /* 5. Hold to confirm */
 
 .erase {
+    position: relative;
     margin-top: 16px;
 }
 

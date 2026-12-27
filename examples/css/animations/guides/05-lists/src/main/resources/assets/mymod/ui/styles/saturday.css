@@ -1,6 +1,12 @@
 /* Saturday: a list, and everything you can do to a row */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 22px 24px;
@@ -13,6 +19,7 @@
 }
 
 .top, .adding {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -24,6 +31,7 @@
 }
 
 .choices {
+    display: flex;
     padding: 3px;
     flex-direction: row;
     border-radius: 8px;
@@ -57,6 +65,8 @@
 }
 
 .shuffle {
+    display: flex;
+    flex-direction: column;
     height: 42px;
     padding: 0 14px;
     justify-content: center;
@@ -71,6 +81,7 @@
 /* Each row lies at its place: 0, 1, 2 and so on. A row and its gap are 50px */
 
 .list {
+    position: relative;
     height: 0;
     flex-grow: 1;
 }
@@ -85,6 +96,8 @@
 }
 
 .heading {
+    display: flex;
+    flex-direction: column;
     padding: 0 4px;
     justify-content: center;
 }
@@ -101,6 +114,8 @@
 }
 
 .floor {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;
@@ -122,6 +137,7 @@
 }
 
 .face {
+    display: flex;
     width: 100%;
     height: 44px;
     padding: 0 14px;
@@ -134,6 +150,7 @@
 }
 
 .tick {
+    position: relative;
     width: 24px;
     height: 24px;
     border-radius: 50%;
@@ -158,6 +175,7 @@
 }
 
 .body {
+    display: flex;
     width: 0;
     height: 44px;
     flex-grow: 1;
@@ -177,6 +195,10 @@
 
 .done .strike {
     scale: 1 1;
+}
+
+.words {
+    position: relative;
 }
 
 .done .words {

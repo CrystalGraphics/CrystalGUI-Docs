@@ -448,7 +448,13 @@ The stylesheet is just as you got it:
 ```css
 /* A total, a scale and a line */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 22px 26px;
@@ -461,6 +467,7 @@ The stylesheet is just as you got it:
 }
 
 .ranges {
+    display: flex;
     flex-direction: row;
     gap: 6px;
 }
@@ -475,6 +482,7 @@ The stylesheet is just as you got it:
 }
 
 .sum {
+    display: flex;
     flex-direction: row;
     align-items: baseline;
     gap: 10px;
@@ -491,11 +499,14 @@ The stylesheet is just as you got it:
 }
 
 .plot {
+    display: flex;
     flex-direction: row;
     gap: 14px;
 }
 
 .scale {
+    display: flex;
+    flex-direction: column;
     justify-content: space-between;
     align-items: flex-end;
     width: 56px;

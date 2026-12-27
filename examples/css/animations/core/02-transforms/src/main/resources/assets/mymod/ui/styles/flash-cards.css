@@ -1,6 +1,12 @@
 /* A flash card, lying still on a desk */
 
+* {
+    box-sizing: border-box;
+}
+
 .desk {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -16,11 +22,14 @@
 }
 
 .card {
+    position: relative;
     width: 100%;
     height: 100%;
 }
 
 .face {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;

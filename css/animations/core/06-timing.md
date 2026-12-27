@@ -387,6 +387,7 @@ You have everything you need: a drawing, a wait, and the right word for the *bef
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 14px;
@@ -420,7 +421,13 @@ mod](../../../examples/css/animations/core/06-timing-finished/).
 ```css
 /* The end of a quiz night. Everybody's there already */
 
+* {
+    box-sizing: border-box;
+}
+
 .stage {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px 28px;
@@ -440,11 +447,14 @@ mod](../../../examples/css/animations/core/06-timing-finished/).
 }
 
 .board {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     gap: 8px;
 }
 
 .row {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 14px;
@@ -462,6 +472,8 @@ mod](../../../examples/css/animations/core/06-timing-finished/).
 }
 
 .place {
+    display: flex;
+    flex-direction: column;
     width: 30px;
     height: 30px;
     align-items: center;
@@ -491,6 +503,7 @@ mod](../../../examples/css/animations/core/06-timing-finished/).
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 10px;
 }

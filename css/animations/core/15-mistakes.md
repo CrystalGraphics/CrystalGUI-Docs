@@ -324,7 +324,13 @@ This is the file you changed. The Java is the same as in the mod you started wit
 ```css
 /* Where your bread is. Six movements in here are broken, on purpose */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 24px 26px;
@@ -349,6 +355,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 }
 
 .road {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     width: 408px;
@@ -367,6 +374,8 @@ This is the file you changed. The Java is the same as in the mod you started wit
 }
 
 .stop {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 8px;
     width: 92px;
@@ -413,6 +422,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 }
 
 .row, .line {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
@@ -443,6 +453,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 }
 
 .money {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 16px;

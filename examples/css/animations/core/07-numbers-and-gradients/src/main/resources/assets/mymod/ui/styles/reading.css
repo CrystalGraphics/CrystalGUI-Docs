@@ -1,6 +1,12 @@
 /* A year in review. The card has two looks, and no number yet */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -10,6 +16,8 @@
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 0;
     flex-grow: 1;
@@ -31,6 +39,8 @@
 }
 
 .middle {
+    display: flex;
+    flex-direction: column;
     width: 230px;
     height: 230px;
     align-items: center;
@@ -47,12 +57,15 @@
 }
 
 .words {
+    display: flex;
+    flex-direction: column;
     position: relative;
     z-index: 1;
     align-items: center;
 }
 
 .number, .books {
+    display: flex;
     flex-direction: row;
 }
 
@@ -71,6 +84,7 @@
 }
 
 .line {
+    display: flex;
     flex-direction: row;
     gap: 6px;
 }

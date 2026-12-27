@@ -384,6 +384,8 @@ Four: the card, for its variable at `0` and one more glide. The card when it's `
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 0;
     flex-grow: 1;
@@ -430,7 +432,13 @@ mod](../../../examples/css/animations/core/07-numbers-and-gradients-finished/).
 ```css
 /* A year in review. The card has two looks, and no number yet */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -440,6 +448,8 @@ mod](../../../examples/css/animations/core/07-numbers-and-gradients-finished/).
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 0;
     flex-grow: 1;
@@ -463,6 +473,8 @@ mod](../../../examples/css/animations/core/07-numbers-and-gradients-finished/).
 }
 
 .middle {
+    display: flex;
+    flex-direction: column;
     width: 230px;
     height: 230px;
     align-items: center;
@@ -479,12 +491,15 @@ mod](../../../examples/css/animations/core/07-numbers-and-gradients-finished/).
 }
 
 .words {
+    display: flex;
+    flex-direction: column;
     position: relative;
     z-index: 1;
     align-items: center;
 }
 
 .number, .books {
+    display: flex;
     flex-direction: row;
 }
 
@@ -505,6 +520,7 @@ mod](../../../examples/css/animations/core/07-numbers-and-gradients-finished/).
 }
 
 .line {
+    display: flex;
     flex-direction: row;
     gap: 6px;
 }

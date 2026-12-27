@@ -525,7 +525,13 @@ The stylesheet is just as you got it:
 ```css
 /* A chest, and the backpack that everything goes into. Nothing moves yet */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 22px 26px;
@@ -534,6 +540,7 @@ The stylesheet is just as you got it:
 }
 
 .chest {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-self: center;
@@ -605,6 +612,7 @@ The stylesheet is just as you got it:
 }
 
 .bottom {
+    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: flex-end;

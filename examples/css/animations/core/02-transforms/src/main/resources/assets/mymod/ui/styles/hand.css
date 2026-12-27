@@ -1,6 +1,12 @@
 /* Five cards, all turned round the same point far below them */
 
+* {
+    box-sizing: border-box;
+}
+
 .table {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -30,6 +36,8 @@
 .place:nth-child(5) { rotate: 20deg; }
 
 .card {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

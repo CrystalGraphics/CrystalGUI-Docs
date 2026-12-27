@@ -1,6 +1,12 @@
 /* What's new in version 2.4. Nothing notices that you're reading */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     background: #101a33;
@@ -12,6 +18,9 @@
 }
 
 .head {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     height: 64px;
     padding: 0 24px;
     justify-content: center;
@@ -35,6 +44,7 @@
 }
 
 .notes {
+    position: relative;
     width: 100%;
     height: 0;
     flex-grow: 1;
@@ -57,6 +67,9 @@
 }
 
 .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     width: 432px;
     margin: 0 24px 14px 24px;
     padding: 18px 20px;

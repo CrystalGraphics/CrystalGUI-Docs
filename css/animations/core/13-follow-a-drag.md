@@ -320,6 +320,7 @@ It's a new `@keyframes`, on `.photos`, with the same timeline. **`animation-rang
 }
 
 .photos {
+    display: flex;
     flex-direction: row;
     gap: 12px;
     margin: 10px 0;
@@ -345,6 +346,10 @@ mod](../../../examples/css/animations/core/13-follow-a-drag-finished/).
 
 ```css
 /* A map, and a drawer that's always open */
+
+* {
+    box-sizing: border-box;
+}
 
 .page {
     width: 100%;
@@ -375,6 +380,8 @@ mod](../../../examples/css/animations/core/13-follow-a-drag-finished/).
 }
 
 .drawer {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     bottom: 0;
@@ -437,6 +444,7 @@ mod](../../../examples/css/animations/core/13-follow-a-drag-finished/).
 }
 
 .photos {
+    display: flex;
     flex-direction: row;
     gap: 12px;
     margin: 10px 0;

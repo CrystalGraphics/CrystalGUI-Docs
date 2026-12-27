@@ -1,5 +1,9 @@
 /* Night Birds: a green table, cards, and one card held up */
 
+* {
+    box-sizing: border-box;
+}
+
 .page {
     width: 100%;
     height: 100%;
@@ -28,6 +32,7 @@
 }
 
 .art {
+    position: relative;
     width: 100%;
     height: 80%;
     border-radius: 5px;
@@ -141,6 +146,8 @@
 /* The card that's held up, over everything else */
 
 .veil {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 0;
     top: 0;
@@ -176,12 +183,15 @@
 }
 
 .facts {
+    display: flex;
+    flex-direction: column;
     margin-top: 8px;
     padding: 0 6px;
     gap: 3px;
 }
 
 .fact {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
 }
