@@ -234,6 +234,8 @@ scroll `800px`, `animation-range-end: 25%` finishes the animation after `200px`.
 - **Outside the range, [animation-fill-mode](animations.md#animation-fill-mode) decides what the element looks like.**
   With `both`, it holds the first frame before the range and the last frame after it, which is nearly always what you
   want.
+- **`animation-range` sets both ends at once.** If you give it only a start in a stage, the range ends where that stage
+  does: `animation-range: entry 25%` is from a quarter of the way in to completely in.
 
 **Default:** `normal` · **Inherited:** no · **Animates:** no
 
