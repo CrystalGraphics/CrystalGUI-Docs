@@ -429,7 +429,7 @@ only `32` pixels wide, so it's blurry at this size until the last one keeps its 
 | Write | What it does |
 |---|---|
 | `href` | the file: `mymod:textures/gui/healing-potion.png`, or a [data: address](../../css/reference/values/url.md#data-written-into-the-address) |
-| `x`, `y`, `width` and `height` | the space it's given. Without a `width` and `height`, it's as big as the file |
+| `x`, `y`, `width` and `height` | the space it's given. Without a `width` and `height`, it's as big as the file. With only one of them, the other one keeps the picture's shape |
 | `preserveAspectRatio` | what to do if the space has another shape. It's [the same as an svg's](files.md#fit-a-file-into-its-element) |
 | `image-rendering="pixelated"` | keeps the pixels square and sharp, as [image-rendering](../../css/reference/images/image-values.md#image-rendering) does |
 

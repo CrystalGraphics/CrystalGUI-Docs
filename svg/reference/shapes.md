@@ -643,7 +643,7 @@ this for a potion that brews.
 |---|---|---|
 | `none` | uses the outline's real length | `path-length: none` |
 | A number | is what the whole outline counts as. It has no unit, and can't be negative | `path-length: 100` |
-| `0` | does the same as `none` | `path-length: 0` |
+| `0` | draws a dashed line as one solid line | `path-length: 0` |
 
 **How it combines:**
 
