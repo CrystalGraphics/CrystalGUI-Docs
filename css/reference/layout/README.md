@@ -193,8 +193,8 @@ The things that catch nearly everyone, especially if you know CSS from a website
 
 | What you see | Why | Try |
 |---|---|---|
-| everything is stacked in a column | a container lays its elements out from top to bottom until you say otherwise | [flex-direction: row](basics/flexbox.md#flex-direction) |
-| a row is running off the side | elements don't shrink to fit here, unlike on the web | [flex-shrink: 1](basics/flexbox.md#flex-shrink), or [flex-wrap: wrap](basics/flexbox.md#flex-wrap) |
+| everything is stacked in a column | a container is a block until you say otherwise, so its elements go one under the other | [display: flex](basics/flexbox.md) |
+| a row is running off the side | an element stops shrinking at the width of its contents | [min-width: 0](basics/size.md#min-width), or [flex-wrap: wrap](basics/flexbox.md#flex-wrap) |
 | an element won't fill the space it's in | being allowed to grow is something you turn on | [flex-grow: 1](basics/flexbox.md#flex-grow) |
 | `height: 50%` does nothing | it's half of the container's height, and the container doesn't have one yet | give the container a [height](basics/size.md#height) |
 | `z-index: 999` and it's *still* behind | it's inside something that's behind, and it can't get out | [stacking contexts](positioning/stacking.md#stacking-contexts) |

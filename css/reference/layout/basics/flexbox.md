@@ -29,12 +29,14 @@ close.addClass("close");
 menu.append(close);
 ```
 
-**Every container in CrystalGUI is already a flexbox,** so there's nothing to switch on. Until you say otherwise, it puts its
-elements in a **column**, one under the other, each as wide as the container. Then you change that in CSS:
+**`display: flex` makes a container a flexbox.** Without it, the menu is a plain block, which puts its elements one under
+the other, each as wide as the container, and the other lines below would do nothing. As a flexbox, it lines them up in
+a **row** or in a **column**:
 
 ```css
 .menu {
-    flex-direction: row;       /* side by side */
+    display: flex;             /* a flexbox */
+    flex-direction: row;       /* side by side, which is also where a flexbox starts */
     gap: 10px;                 /* with room between them */
 }
 
@@ -63,11 +65,11 @@ Leaving out the background and the captions:
 
 ### Things you can make
 
-Once you have those three lines, you have most of a game's UI. All four of these are flexbox, and none needs more than a few properties:
+Once you have those lines, you have most of a game's UI. All four of these are flexbox, and none needs more than a few properties:
 
 <p><img src="../../../../images/css/reference/layout/basics/flexbox/make.avif" alt="Four UIs made with flexbox. A pause menu with three buttons stacked. A hotbar of four item slots in a row. A title bar with a back arrow at the left, the word Settings in the middle and a close button at the right. A player row with a fox avatar, the name Efe taking the room, and a green ping at the end" width="880"></p>
 
-- **A pause menu:** a column, which is what you get by default. The buttons stretch to the menu's width by themselves.
+- **A pause menu:** `display: flex` and `flex-direction: column`. The buttons stretch to the menu's width by themselves.
 - **A hotbar:** `flex-direction: row` and a `gap`. That's the whole thing.
 - **A title bar:** `justify-content: space-between` puts the first at one end, the last at the other, and the title between them.
 - **A player row:** the name has `flex-grow: 1`, so it takes all the room that's left and pushes the ping to the far end.
@@ -209,9 +211,6 @@ settings. If they need to line up in columns **and** rows at the same time, as i
 | an element inside | [flex-grow](#flex-grow), [flex-shrink](#flex-shrink), [flex-basis](#flex-basis), [flex](#flex) | how much of the room it takes |
 | an element inside | [order](#order) | moves it earlier or later in the line |
 
-**If you know CSS from the web:** here a container is already `display: flex`, the line starts as a `column`, and
-elements don't shrink.
-
 ---
 
 ## flex-direction
@@ -258,7 +257,7 @@ Leaving out the background and the captions:
 
 **How it combines:** it decides what "along" and "across" mean for every other property on this page.
 
-**Default:** `column`. The web starts at `row` · **Inherited:** no · **Animates:** no
+**Default:** `row` · **Inherited:** no · **Animates:** no
 
 **Used in:** [Arrange elements in rows and columns](../../../introduction/06-arrange-elements-in-rows-and-columns.md)
 
@@ -539,7 +538,7 @@ Leaving out the background and the captions:
 
 **How it combines:** it does nothing with `flex-wrap: nowrap`, which has one line.
 
-**Default:** `flex-start`. The web starts at `stretch` · **Inherited:** no · **Animates:** no
+**Default:** `normal`, which stretches the lines · **Inherited:** no · **Animates:** no
 
 ---
 
@@ -828,7 +827,7 @@ Lets an element get smaller when the line is too short for everything in it.
 
 ```css
 .label {
-    flex-shrink: 1;
+    flex-shrink: 0;
 }
 ```
 
@@ -905,10 +904,10 @@ that's `1 × 300` against `1 × 100`, so the first gives up three quarters of th
 | `0` | the element keeps its size, and the line overflows | `flex-shrink: 0` |
 | A number | that many parts of the extra. `2` gives up twice as much as a `1` of the same size | `flex-shrink: 1` |
 
-**How it combines:** an element can shrink narrower than its words, because [min-width](size.md#min-width) starts at
-`0`. Set a `min-width` to give it a floor.
+**How it combines:** an element in a row stops shrinking at the width of its contents, because
+[min-width](size.md#min-width) starts at `auto`. Write `min-width: 0` to let it go narrower than them.
 
-**Default:** `0`. The web starts at `1` · **Inherited:** no · **Animates:** yes
+**Default:** `1` · **Inherited:** no · **Animates:** yes
 
 ---
 
@@ -1091,14 +1090,14 @@ are equal. With `flex: auto`, *Quest log* stays bigger, because it started bigge
 | two numbers and a size | all three | `flex: 1 0 200px` |
 | `none` | `0`, `0`, `auto` | `flex: none` |
 | `auto` | `1`, `1`, `auto` | `flex: auto` |
-| `initial` | `0`, `0`, `auto`: each of the three goes back to its default value. On the web, the middle one is `1` | `flex: initial` |
+| `initial` | `0`, `1`, `auto`: each of the three goes back to its default value | `flex: initial` |
 
 **The size can go before or after the numbers,** so `flex: 200px 1` is the same as `flex: 1 200px`. After two numbers,
 a size needs a unit, unless it's `0`.
 
 **How it combines:** it sets all three, so `flex: 1` also lets the element shrink.
 
-**Default:** `0 0 auto`. The web starts at `0 1 auto` · **Inherited:** no · **Animates:** yes, as its three properties do
+**Default:** `0 1 auto` · **Inherited:** no · **Animates:** yes, as its three properties do
 
 ---
 

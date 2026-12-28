@@ -162,7 +162,7 @@ Leaving out the background and the captions:
 
   <img src="../../../../images/css/reference/layout/basics/display-and-visibility/block-margins.avif" alt="Two elements with a 20 pixel margin each. In a flex column they're 40 pixels apart, and in a block 20 pixels apart" width="560">
 
-**Default:** `flex`. The web starts at `block` or `inline` · **Inherited:** no · **Animates:** yes: an element fading to
+**Default:** `block` · **Inherited:** no · **Animates:** yes: an element fading to
 `none` stays until the [transition](../../motion/transitions.md#transition) ends
 
 ### Take away a wrapper, with display: contents

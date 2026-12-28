@@ -383,10 +383,10 @@ Leaving out the background and the captions:
 
 - **It wins over [width](#width) and over [max-width](#max-width).** In the last row, the smallest width is bigger than
   the largest, and the element is `300px`.
-- **It starts at `0`,** so an element can be made narrower than its contents. On the web, a flex item stops at its
-  contents instead.
+- **It starts at `auto`.** In a flexbox, an element stops shrinking at the size of its contents. Write `min-width: 0` to
+  let it go narrower than them.
 
-**Default:** `0` · **Inherited:** no · **Animates:** yes
+**Default:** `auto` · **Inherited:** no · **Animates:** yes
 
 ---
 
@@ -433,7 +433,7 @@ Leaving out the background and the captions:
 
 **How it combines:** it wins over [height](#height) and over [max-height](#max-height).
 
-**Default:** `0` · **Inherited:** no · **Animates:** yes
+**Default:** `auto` · **Inherited:** no · **Animates:** yes
 
 ---
 
@@ -624,7 +624,7 @@ Chooses what [width](#width) and [height](#height) measure.
 
 ```css
 .card {
-    box-sizing: content-box;
+    box-sizing: border-box;
 }
 ```
 
@@ -672,7 +672,7 @@ Leaving out the background and the captions:
 
 **How it combines:** [min-width](#min-width), [max-width](#max-width) and the height properties measure the same way.
 
-**Default:** `border-box`. The web starts at `content-box` · **Inherited:** no · **Animates:** no
+**Default:** `content-box` · **Inherited:** no · **Animates:** no
 
 ---
 
