@@ -64,8 +64,8 @@ text inside it tomato red. Each card adds one more line for the text's colour:
 `revert` gives gold here too: CrystalGUI's built-in styles don't set a colour for text, so without your rule it inherits
 the panel's.
 
-- **`initial` gives CrystalGUI's default, which sometimes differs from a web browser's.** For example, elements don't
-  shrink here unless you ask, so `flex-shrink: initial` is `0`.
+- **`initial` gives CrystalGUI's default, which sometimes differs from a web browser's.** For example,
+  `font-family: initial` is CrystalGUI's own font, not a browser's.
 - **There's a fifth word, for [layers](../at-rules/layers.md#go-back-to-the-layer-below-with-revert-layer):** `revert-layer` takes a
   property back to what the layers below give it.
 
