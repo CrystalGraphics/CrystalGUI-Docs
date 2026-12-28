@@ -324,7 +324,7 @@ and `config`, which use the element's `color`.
 | <img src="../../../images/css/reference/images/icons/files-python.avif" alt="Two snakes, one blue and one yellow" width="96"> | `crystalgui:files/python` | two snakes, one blue and one yellow | `.py` |
 | <img src="../../../images/css/reference/images/icons/files-c.avif" alt="A C in a purple hexagon" width="96"> | `crystalgui:files/c` | a *C* in a purple hexagon | `.c`, `.cpp`, `.h` and `.cs` |
 | <img src="../../../images/css/reference/images/icons/files-shader.avif" alt="A wheel of every colour" width="48"> | `crystalgui:files/shader` | a wheel of every colour | `.shader`, `.glsl` and `.shadergraph` |
-| <img src="../../../images/css/reference/images/icons/files-cgui.avif" alt="A glass page with Cg and UI on it" width="48"> | `crystalgui:files/cgui` | a glass page with *Cg* and *UI* on it | `.cgui`, which CrystalGUI's UI Builder makes |
+| <img src="../../../images/css/reference/images/icons/files-cgui.avif" alt="A green and purple page with a C, a pink gem and a UI badge on it" width="48"> | `crystalgui:files/cgui` | a green and purple page with a C, a pink gem and a *UI* badge on it | `.cgui`, which CrystalGUI's UI Builder makes |
 
 ---
 
