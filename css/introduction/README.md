@@ -43,8 +43,8 @@ What CSS is, and what it does that your Java doesn't.
 
 Copy its Java, open it in the game, and learn the name CSS has for every piece of it.
 
-<p><a href="02-put-the-quest-panel-on-the-screen.md"><img src="../../images/css/introduction/02-put-the-quest-panel-on-the-screen/panel-map.avif" alt="The finished panel with its nine elements numbered, and the name of each one beside it" width="61.5%"></a>
-<a href="02-put-the-quest-panel-on-the-screen.md"><img src="../../images/css/introduction/02-put-the-quest-panel-on-the-screen/start-menu.avif" alt="The launcher in the game, with its apps in folders and Wolf quest in the last one" width="36.3%"></a></p>
+<p><a href="02-put-the-quest-panel-on-the-screen.md"><img src="../../images/css/introduction/02-put-the-quest-panel-on-the-screen/panel-map.avif" alt="The finished panel with its nine elements numbered, and the name of each one beside it" width="55.4%"></a>
+<a href="02-put-the-quest-panel-on-the-screen.md"><img src="../../images/css/introduction/02-put-the-quest-panel-on-the-screen/start-menu.avif" alt="The launcher in the game, with its apps in folders and Wolf quest in the last one" width="42.4%"></a></p>
 
 ### [3. Write your first rules](03-write-your-first-rules.md)
 
