@@ -130,7 +130,7 @@ shows where it began until you `play()` or `cancel()` it.
 | `startTime()` | when it started, on the document's clock. `null` while it's paused, or waiting to start |
 | `startTime(ms)` | runs it as if it had started then. `startTime(null)` holds it |
 | `playbackRate()` | how fast it runs. `1` is normal |
-| `playbackRate(2)` | runs it twice as fast, from where it is. A negative number runs it backwards. `0` throws `IllegalArgumentException`: use `pause()` |
+| `playbackRate(2)` | runs it twice as fast, from where it is. A negative number runs it backwards, and `0` holds it still while it still counts as running |
 | `updatePlaybackRate(2)` | the same from the next frame. Until then, `playbackRate()` gives the old speed |
 | `overallProgress()` | how far through it is, from `0` to `1`. `null` if it repeats for ever |
 
