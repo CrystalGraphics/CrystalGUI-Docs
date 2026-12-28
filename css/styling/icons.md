@@ -40,10 +40,13 @@ classes and ids to match your own elements.
 Put the styles in `src/main/resources/assets/mymod/ui/styles/jukebox.css`:
 
 ```css
+* {
+    box-sizing: border-box;                /* a width or height includes the padding and the border */
+}
+
 .jukebox {
     display: flex;
     flex-direction: column;
-    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 24px;
@@ -71,7 +74,6 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/jukebox.css`:
 }
 
 .control {
-    box-sizing: border-box;
     width: 56px;
     height: 56px;
     padding: 14px;
