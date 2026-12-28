@@ -204,10 +204,11 @@ Now you can open your window:
 1. Start the game from your project, and open a world.
 2. Press **left Alt** to show CrystalGUI's desktop, where its windows open. If you've changed that key, look for **Show
    Desktop** in Minecraft's controls to see which one you chose.
-3. On CrystalGUI's taskbar, press **Start**, the button with a *C* and a gem on it. That opens the launcher, where you
-   can choose **Wolf quest**. The other apps in your launcher may be different.
+3. On CrystalGUI's taskbar, press **Start**, the button with a *C* and a gem on it. That opens the launcher.
+4. Your app is in the folder called **Other**. Its icon is a *W*, for **Wolf quest**, because you haven't given it a picture
+   of its own. Press it to open your app. The other apps in your launcher may be different.
 
-![CrystalGUI's desktop. The Start button is in the middle of the taskbar at the bottom of the screen. Above it, the launcher is open with Wolf quest highlighted](../../images/css/introduction/02-put-the-quest-panel-on-the-screen/start-menu.avif)
+![CrystalGUI's desktop. The Start button is in the middle of the taskbar at the bottom of the screen. Above it, the launcher is open. Its apps are in folders, and the mouse is over the W in the one called Other](../../images/css/introduction/02-put-the-quest-panel-on-the-screen/start-menu.avif)
 
 Find the game's **log** too. It's the list of messages the game writes as it runs, and it can show why a change didn't
 work. If you start the game from an editor such as IntelliJ, you'll find the log under *Run* in that editor.
