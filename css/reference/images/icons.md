@@ -496,7 +496,9 @@ players can tell it apart.
 | <img src="../../../images/css/reference/images/icons/apps-cue-selector.avif" alt="An orange spark" width="48"> | `crystalgui:apps/cue-selector` | an orange spark | Cue Selector |
 | <img src="../../../images/css/reference/images/icons/apps-frame-profiler.avif" alt="A green, yellow and red bar chart" width="48"> | `crystalgui:apps/frame-profiler` | a green, yellow and red bar chart | Frame Profiler |
 | <img src="../../../images/css/reference/images/icons/apps-app-inspector.avif" alt="A magnifying glass over a window" width="48"> | `crystalgui:apps/app-inspector` | a magnifying glass over a window, on a green and blue tile | Application Inspector |
-| <img src="../../../images/css/reference/images/icons/apps-game-gallery.avif" alt="A framed picture of a grass block" width="48"> | `crystalgui:apps/game-gallery` | a framed picture of a grass block, on an orange tile | Game Gallery |
+| <img src="../../../images/css/reference/images/icons/apps-game-gallery.avif" alt="A green emerald" width="48"> | `crystalgui:apps/game-gallery` | a glowing green emerald, on a dark tile | Game Gallery |
+| <img src="../../../images/css/reference/images/icons/apps-inventory.avif" alt="A wooden chest" width="48"> | `crystalgui:apps/inventory` | a wooden chest with light under its lid, on a dark tile | Inventory |
+| <img src="../../../images/css/reference/images/icons/apps-search.avif" alt="A blue and pink magnifying glass" width="48"> | `crystalgui:apps/search` | a magnifying glass, from blue to pink | the launcher's search box |
 | <img src="../../../images/css/reference/images/icons/apps-monogram.avif" alt="An empty dark tile" width="48"> | `crystalgui:apps/monogram` | an empty dark tile | goes behind the first letter of an app's title, when the app has no icon |
 
 ---
