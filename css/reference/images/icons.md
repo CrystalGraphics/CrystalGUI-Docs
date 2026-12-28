@@ -10,7 +10,7 @@ kind: reference
 <!-- remake: python tools/studio/studio.py take css/reference/images/icons -->
 
 An **icon** is a small, simple drawing that stands for something, such as a bin for *delete*. CrystalGUI comes with
-**185 icons** that your app can use, so you don't have to draw your own. They stay sharp at any size, and most of them can
+**186 icons** that your app can use, so you don't have to draw your own. They stay sharp at any size, and most of them can
 be any colour you like. This page has a picture of each one, and its name.
 
 Everything in these six pieces of UI is an icon from this page, some text and a little CSS:
@@ -352,6 +352,7 @@ and `runnable-mark` are small, because they go on top of another symbol. To put 
 | <img src="../../../images/css/reference/images/icons/symbols-package.avif" alt="A folder with a dot" width="96"> | `crystalgui:symbols/package` | a folder with a dot | a package |
 | <img src="../../../images/css/reference/images/icons/symbols-module.avif" alt="A folder with a blue square" width="96"> | `crystalgui:symbols/module` | a folder with a blue square | a module, which is one part of a bigger project |
 | <img src="../../../images/css/reference/images/icons/symbols-source-root.avif" alt="A blue folder" width="96"> | `crystalgui:symbols/source-root` | a blue folder | the folder a project's code starts in |
+| <img src="../../../images/css/reference/images/icons/symbols-resources-root.avif" alt="A violet folder" width="96"> | `crystalgui:symbols/resources-root` | a violet folder | the folder a project's stylesheets, pictures and other files are in |
 | <img src="../../../images/css/reference/images/icons/symbols-static-mark.avif" alt="A small diamond in the bottom-left corner" width="96"> | `crystalgui:symbols/static-mark` | a small diamond in the bottom-left corner | goes on top of another symbol, to say it's `static` |
 | <img src="../../../images/css/reference/images/icons/symbols-final-mark.avif" alt="A small pin in the top-left corner" width="96"> | `crystalgui:symbols/final-mark` | a small pin in the top-left corner | goes on top of another symbol, to say it's `final` |
 | <img src="../../../images/css/reference/images/icons/symbols-runnable-mark.avif" alt="A small green arrow in the top-right corner" width="96"> | `crystalgui:symbols/runnable-mark` | a small green arrow in the top-right corner | goes on top of another symbol, to say you can run it |
