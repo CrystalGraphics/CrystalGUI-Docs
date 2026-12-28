@@ -17,7 +17,8 @@ queue, and `top`, `right`, `bottom` and `left` put it wherever you like.
 
 ### How it works
 
-Put the badge **inside** the card in Java, then place it against the card's edges in CSS:
+Put the badge **inside** the card in Java. In CSS, give the card `position: relative`, then place the badge against the
+card's edges. Without the card's rule, the badge would be placed against the edges of something further out:
 
 ```java
 UIElement card = new UIElement();          // the container
@@ -31,6 +32,9 @@ card.append(badge);
 ```
 
 ```css
+.card {
+    position: relative;                    /* the badge measures from the card */
+}
 .badge {
     display: flex;
     flex-direction: column;
@@ -71,7 +75,8 @@ Leaving out the background and the captions:
 
 ### Things you can make
 
-Same two ideas every time: it's inside the thing it belongs to, and it's placed against that thing's edges.
+Same two ideas every time: it's inside the thing it belongs to, which has `position: relative`, and it's placed against
+that thing's edges.
 
 <p><img src="../../../../images/css/reference/layout/positioning/position/make.avif" alt="Four UIs made with position. A mail icon with a red 3 hanging off its top right corner. A map window with a round red close button on its corner. A game view with a small minimap in the top right. A game view with a green Saved message pinned to the bottom" width="880"></p>
 
@@ -234,14 +239,14 @@ Leaving out the background and the captions:
 
 **How it combines:**
 
-- **An absolute element is placed against its own container,** the element it's directly inside. If that container is
-  `static`, it's placed against the nearest one further up that isn't. On the web that happens more often, because
-  every element there starts out `static`.
+- **An absolute element is placed against the nearest container that isn't `static`.** Every element starts out
+  `static`, so give the one you mean `position: relative`. It doesn't move, and its absolute elements now measure from
+  its edges.
 - An absolute element is only as big as its contents, unless you set its size or two opposite edges.
 - <a id="position-scheme"></a>**`position` sets two properties:** this one, and `position-scheme`, which remembers
   whether you wrote `static`, `sticky` or `fixed`, and is `none` for the others. Write `position`, never `position-scheme`.
 
-**Default:** `relative`. The web starts at `static` · **Inherited:** no · **Animates:** no
+**Default:** `static` · **Inherited:** no · **Animates:** no
 
 ### fixed
 
