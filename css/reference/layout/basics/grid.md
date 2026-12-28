@@ -207,7 +207,7 @@ for (String name : List.of("Rex", "Luna", "Fang", "Moss", "Ash", "Pip")) {
 }
 ```
 
-A container is a flexbox until you say otherwise. CSS turns it into a grid and gives it columns:
+A container is a plain block until you say otherwise. CSS turns it into a grid and gives it columns:
 
 ```css
 .bag {

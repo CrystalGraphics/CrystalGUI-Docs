@@ -276,13 +276,11 @@ CrystalGUI yet, [the setup guide](https://github.com/CrystalGraphics/CrystalGUI/
 
 ## You know CSS already?
 
-Then you can start writing. These are the four differences that catch people out:
+Then you can start writing. These are the two differences that catch people out:
 
 | On the web | Here |
 |---|---|
 | you write the elements in HTML | you make them in Java, with `append(...)`. Each kind of element has [a name for CSS](reference/element-types.md), such as `button` |
-| a flexbox starts as a row | it starts as a [column](reference/layout/basics/flexbox.md#flex-direction), and every element is a flexbox unless you say otherwise |
-| `width` leaves out the padding and border | it [includes them](reference/layout/basics/size.md#box-sizing), as if you'd written `box-sizing: border-box` |
 | a browser has printing, touch screens and videos | CrystalGUI doesn't. [One page](reference/web-compatibility.md) says what happens to a stylesheet you've copied from a website |
 
 For everything else, keep [the map of CSS](MAP.md) open: it has every property, selector, function and unit that works here.
