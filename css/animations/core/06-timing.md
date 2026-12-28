@@ -323,7 +323,7 @@ What if a wait is a **minus**? Then it's as if it had started before you looked.
 <p><img src="../../../images/css/animations/core/06-timing/bars.avif" alt="A clip of two music players. On the first, four bars go up and down together, and it looks like a machine. On the second, each has a different minus delay, so they dance like music" width="700"></p>
 
 ```css
-.bar { animation: dance 0.9s ease-in-out infinite alternate; }
+.bar { flex-shrink: 0; animation: dance 0.9s ease-in-out infinite alternate; }
 
 .bar:nth-child(2) { animation-delay: -0.5s; }
 .bar:nth-child(3) { animation-delay: -0.2s; }

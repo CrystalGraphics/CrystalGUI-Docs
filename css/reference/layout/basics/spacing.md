@@ -35,12 +35,17 @@ Here's one quest card, four times. The elements and the colours never change. On
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 232px;
     border-radius: 18px; background: #1d2431;
 }
 .title { font-size: 21px; font-weight: bold; }
 .body { color: #aab6cb; font-size: 17px; }
 .btn {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     border-radius: 12px; background: #3f8f5f;
 }
@@ -166,13 +171,20 @@ Leaving out the background and the captions:
 ```css
 /* padding values */
 .inner {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     padding: 6px 10px;
 }
+.a, .b { box-sizing: border-box; }
 .a { padding: 0; }
 .b { padding: 12px; }
 .c { padding: 36px; }
-.d { padding: 8px 40px; }
+.d {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 40px;
+}
 .e { padding: 4px 16px 40px 48px; }
 .f { padding-left: 48px; }
 .g { padding-top: 40px; }
@@ -180,11 +192,13 @@ Leaving out the background and the captions:
 
 /* sides */
 .mid {
+    box-sizing: border-box;
     width: 80px; height: 34px;
     padding: 0;
 }
 .n { position: absolute; }
 .s0 {
+    box-sizing: border-box;
     width: 140px; height: 94px;
     padding: 30px 30px 30px 30px;
 }
@@ -193,6 +207,7 @@ Leaving out the background and the captions:
 .s0l { left: 3px; top: 38px; }
 .s0r { left: 113px; top: 38px; }
 .s1 {
+    box-sizing: border-box;
     width: 200px; height: 94px;
     padding: 30px 60px 30px 60px;
 }
@@ -201,6 +216,7 @@ Leaving out the background and the captions:
 .s1l { left: 18px; top: 38px; }
 .s1r { left: 158px; top: 38px; }
 .s2 {
+    box-sizing: border-box;
     width: 200px; height: 98px;
     padding: 20px 60px 44px 60px;
 }
@@ -209,6 +225,7 @@ Leaving out the background and the captions:
 .s2l { left: 18px; top: 28px; }
 .s2r { left: 158px; top: 28px; }
 .s3 {
+    box-sizing: border-box;
     width: 190px; height: 98px;
     padding: 20px 70px 44px 40px;
 }
@@ -372,6 +389,7 @@ Leaving out the background and the captions:
 
 /* auto push */
 .bar {
+    display: flex;
     width: 560px;
     flex-direction: row; gap: 8px;
 }

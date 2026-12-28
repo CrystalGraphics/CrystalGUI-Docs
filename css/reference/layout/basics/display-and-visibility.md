@@ -38,6 +38,8 @@ The same four items, and one line of CSS apart:
     display: flex; flex-direction: row; gap: 8px;
 }
 .i {
+    display: flex;
+    flex-direction: column;
     width: 58px; height: 58px;
     align-items: center; justify-content: center;
     border-radius: 14px; background: #1d2431;
@@ -112,6 +114,7 @@ Leaving out the background and the captions:
 ```css
 /* display */
 .hold {
+    flex-direction: column;
     width: 146px; height: 140px;
     gap: 4px;
 }
@@ -273,6 +276,9 @@ Leaving out the background and the captions:
 
 ```css
 .book {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 310px; height: 150px;
     gap: 12px;
     padding: 16px;

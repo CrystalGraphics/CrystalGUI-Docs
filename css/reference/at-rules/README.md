@@ -13,6 +13,9 @@ Most of a stylesheet is rules like this one: a selector, which picks elements, a
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     color: gold;
 }
 ```

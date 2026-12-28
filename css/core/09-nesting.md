@@ -46,6 +46,7 @@ UI tucked inside it:
 
 ```css
 .inv {
+    display: flex;
     width: 200px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
@@ -66,6 +67,8 @@ UI tucked inside it:
 
 ```css
 .chat {
+    display: flex;
+    flex-direction: column;
     width: 230px;
     gap: 10px; align-items: flex-start;
 }

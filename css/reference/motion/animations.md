@@ -97,6 +97,8 @@ The same two parts, keyframes and `animation`, on things you'd put in a game:
     animation: shade 2.4s ease-in-out infinite;
 }
 .loot {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 84px; top: 52px;
     width: 112px; height: 112px;
     align-items: center; justify-content: center;
@@ -124,6 +126,8 @@ The same two parts, keyframes and `animation`, on things you'd put in a game:
     animation: ring 1.2s ease-out infinite;
 }
 .heart {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 85px; top: 55px;
     width: 110px; height: 110px;
     align-items: center; justify-content: center;
@@ -145,6 +149,8 @@ The same two parts, keyframes and `animation`, on things you'd put in a game:
 
 ```css
 .gift {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 80px; top: 50px;
     width: 120px; height: 120px;
     align-items: center; justify-content: center;
@@ -171,6 +177,8 @@ The same two parts, keyframes and `animation`, on things you'd put in a game:
     animation: turn 2.4s linear infinite;
 }
 .hole {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 76px; top: 46px;
     width: 128px; height: 128px;
     align-items: center; justify-content: center;
@@ -1169,6 +1177,8 @@ screen*. Once it happens, the animation runs by the clock, for its usual time.
 
 ```css
 .item {
+    display: flex;
+    flex-direction: column;
     timeline-trigger: --seen view() contain;
     animation: arrive 0.5s ease-out both;
     animation-trigger: --seen play-forwards play-backwards;

@@ -50,10 +50,14 @@ state:
 
 ```css
 .inv {
+    display: flex;
     width: 190px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 12px; background: #1d2431;
@@ -84,6 +88,8 @@ button:active {
 
 ```css
 .row {
+    display: flex;
+    box-sizing: border-box;
     width: 230px;
     flex-direction: row; align-items: center; justify-content: space-between;
     padding: 18px;
@@ -99,6 +105,9 @@ button:active {
 ```css
 .cards { display: flex; flex-direction: row; gap: 14px; }
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 110px; height: 140px;
     align-items: center; justify-content: center; gap: 8px;
     border: 3px solid #3b475c; border-radius: 18px; background: #1d2431;

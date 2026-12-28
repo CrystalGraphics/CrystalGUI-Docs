@@ -574,7 +574,12 @@ The rules in each card, in order:
 ```css
 /* left: the three stay gold */
 .s:is(.rare, .food) { background: #d9a93f; }
-.s { background: #4a7fc0; }
+.s {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background: #4a7fc0;
+}
 
 /* right: all four turn blue */
 .s:where(.rare, .food) { background: #d9a93f; }

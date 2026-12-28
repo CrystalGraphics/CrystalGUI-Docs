@@ -28,11 +28,15 @@ Here a card and the panel inside it both draw their borders with a variable. Onl
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     --frame: #d9a93f;
     border-color: var(--frame);
 }
 
 .inner {
+    box-sizing: border-box;
     border-color: var(--frame);
 }
 ```

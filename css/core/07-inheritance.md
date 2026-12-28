@@ -52,6 +52,9 @@ picks it up:
 
 ```css
 .box {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 220px;
     gap: 6px;
     padding: 14px;

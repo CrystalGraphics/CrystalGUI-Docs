@@ -53,10 +53,13 @@ is one `@apply` line:
     box-shadow: 0 8px 0 color-mix(in srgb, var(--c) 55%, black);
 }
 .grid {
+    display: flex;
     width: 180px;
     flex-direction: row; flex-wrap: wrap; gap: 18px;
 }
 .k {
+    display: flex;
+    flex-direction: column;
     width: 74px; height: 70px;
     align-items: center; justify-content: center;
     border-radius: 14px;
@@ -79,7 +82,12 @@ is one `@apply` line:
     background: color-mix(in srgb, var(--c) 25%, #141a26);
 }
 .col { display: flex; flex-direction: column; width: 230px; gap: 12px; }
-.x { padding: 11px 14px; border-radius: 12px; }
+.x {
+    display: flex;
+    flex-direction: column;
+    padding: 11px 14px;
+    border-radius: 12px;
+}
 .x text { font-size: 18px; font-weight: bold; }
 .a { @apply --toast(#54d98c); }
 .b { @apply --toast(#ff6b5e); }
@@ -95,6 +103,8 @@ is one `@apply` line:
 }
 .row { display: flex; flex-direction: row; gap: 10px; }
 .o {
+    display: flex;
+    flex-direction: column;
     width: 80px; height: 80px;
     align-items: center; justify-content: center;
     border-radius: 40px;

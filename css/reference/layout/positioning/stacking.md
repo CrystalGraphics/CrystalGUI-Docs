@@ -36,18 +36,32 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 
 ```css
 .hand {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 256px; height: 180px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; top: 30px;
     width: 106px; height: 140px;
     align-items: center; justify-content: center;
     border: 4px solid #f1f5f9; border-radius: 16px;
 }
 .c text { font-size: 54px; }
-.a { left: 6px; background: #4a6a8a; }
+.a {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    left: 6px;
+    background: #4a6a8a;
+}
 .b {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     left: 75px; top: 8px; z-index: 1;
     background: #7a3b46;
 }
@@ -59,6 +73,9 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 ```css
 .row { display: flex; flex-direction: row; }
 .p {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 106px; height: 106px;
     align-items: center; justify-content: center;
     border: 5px solid #2b3445; border-radius: 50%;
@@ -81,6 +98,9 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 
 ```css
 .menu {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: relative;
     width: 256px; height: 196px;
     justify-content: center; gap: 10px;
@@ -97,6 +117,8 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
     border-radius: 18px; background: rgb(0 0 0 / 62%);
 }
 .dialog {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 16px; right: 16px; top: 66px; z-index: 2;
     align-items: center;
     padding: 20px 8px;
@@ -112,6 +134,8 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 
 ```css
 .item {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 176px; height: 176px;
     align-items: center; justify-content: center;
@@ -119,6 +143,8 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 }
 .e { font-size: 100px; }
 .tag {
+    display: flex;
+    flex-direction: column;
     position: absolute; top: 8px; right: -28px; z-index: 1;
     align-items: center;
     padding: 10px 26px;
@@ -159,6 +185,10 @@ Leaving out the background and the captions:
 .z4 .two { z-index: 2; }
 .z4 .three, .z1 .one, .z2 .two { z-index: 1; }
 .deck {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
     width: 150px; height: 130px;
     isolation: isolate;
 }
@@ -244,6 +274,8 @@ Leaving out the background and the captions:
     align-items: flex-end; justify-content: flex-end;
 }
 .pop {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 40px; top: 46px; z-index: 999;
     width: 90px; height: 38px;
     align-items: center; justify-content: center;
@@ -291,6 +323,8 @@ Makes an element a [stacking context](#stacking-contexts), without changing how 
 
 ```css
 .tray {
+    display: flex;
+    flex-direction: column;
     isolation: isolate;
 }
 ```
@@ -308,6 +342,8 @@ Leaving out the background and the captions:
 
 ```css
 .outer {
+    display: flex;
+    flex-direction: column;
     width: 200px; height: 130px;
     align-items: center; justify-content: center;
 }

@@ -23,6 +23,8 @@ Leaving out the background and the captions:
 ```css
 /* overview */
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -30,8 +32,15 @@ Leaving out the background and the captions:
 
 /* float */
 .card { height: 250px; }
-.note { box-sizing: border-box; display: block; width: 310px; }
+.note {
+    flex-shrink: 0;
+    box-sizing: border-box;
+    display: block;
+    width: 310px;
+}
 .pic {
+    display: flex;
+    flex-direction: column;
     width: 104px; height: 104px;
     margin: 4px 12px 4px 0;
 }
@@ -68,6 +77,7 @@ CSS makes them a sentence: give the container `display: block`.** Then style the
 }
 
 .amount {
+    flex-shrink: 0;
     color: #5fbf4a;
     font-weight: bold;
 }
@@ -94,12 +104,18 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
 
 ```css
 .p {
+    box-sizing: border-box;
+    flex-shrink: 0;
     width: 240px;
     display: block;
     padding: 16px;
     border-radius: 16px; background: #1d2431;
 }
-.p text { font-size: 20px; white-space: normal; }
+.p text {
+    display: inline;
+    font-size: 20px;
+    white-space: normal;
+}
 .name { color: #7cc4ff; font-weight: bold; }
 .gem { color: #5eead4; font-weight: bold; }
 ```
@@ -115,6 +131,8 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
 }
 .p text { font-size: 17px; white-space: normal; }
 .face {
+    display: flex;
+    flex-direction: column;
     width: 78px; height: 78px;
     float: left; align-items: center; justify-content: center;
     margin: 0 12px 4px 0;
@@ -250,6 +268,8 @@ hint.append(new UIText(" until your helmet is on."));
 }
 
 .warning {
+    box-sizing: border-box;
+    flex-shrink: 0;
     display: inline;
     background: #4a2b6b;
     padding: 0px 4px;

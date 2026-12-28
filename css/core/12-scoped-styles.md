@@ -75,6 +75,9 @@ own rules for them. All four could be on the screen at once, and none of their r
 
 ```css
 .box {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 210px;
     gap: 8px;
     padding: 14px;

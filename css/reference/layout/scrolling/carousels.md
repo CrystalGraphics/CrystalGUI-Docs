@@ -23,11 +23,14 @@ Leaving out the background and the captions:
 ```css
 .hold { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .track {
+    display: flex;
     width: 270px; height: 140px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth;
     scroll-duration: 0.3s;
 }
 .slide {
+    display: flex;
+    flex-direction: column;
     width: 270px; height: 140px;
     flex-shrink: 0; scroll-snap-align: start; align-items: center; justify-content: center;
 }
@@ -73,14 +76,22 @@ Same carousel, different dots:
 **A skin picker**
 
 ```css
-.scene { display: flex; flex-direction: column; gap: 12px; }
+.scene {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
 .t {
+    display: flex;
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #1d2431;
 }
 .t::scroll-marker-group { gap: 9px; justify-content: center; }
 .s {
+    display: flex;
+    flex-direction: column;
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
 }
@@ -506,6 +517,7 @@ part on screen is `:target-current`.
 Leaving out the background and the captions:
 
 ```css
+.list, .link { box-sizing: border-box; }
 .list {
     width: 200px; height: 190px;
     border: 2px solid #7f8da5;
@@ -513,6 +525,8 @@ Leaving out the background and the captions:
 .list { height: 230px; }
 .section { flex-shrink: 0; }
 .head {
+    display: flex;
+    flex-direction: column;
     height: 34px;
     flex-shrink: 0; align-items: center; justify-content: center;
 }

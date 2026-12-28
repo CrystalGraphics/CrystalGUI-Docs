@@ -51,6 +51,7 @@ from CSS. None of them is in the Java:
 ```css
 .col { display: flex; flex-direction: column; width: 220px; gap: 14px; }
 .task {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
 }
 .task text { font-size: 19px; }
@@ -73,10 +74,13 @@ from CSS. None of them is in the Java:
 ```css
 .col { display: flex; flex-direction: column; width: 190px; gap: 12px; }
 .f {
+    display: flex;
     flex-direction: row; align-items: center; gap: 16px;
 }
 .f text { font-size: 21px; }
 .face {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 50px; height: 50px;
     align-items: center; justify-content: center;
@@ -84,6 +88,7 @@ from CSS. None of them is in the Java:
 }
 .face text { font-size: 30px; }
 .face::after {
+    box-sizing: border-box;
     position: absolute; right: -2px; bottom: -2px;
     width: 18px; height: 18px;
     border: 3px solid #2b3445; border-radius: 9px; background: #64748b;
@@ -96,6 +101,7 @@ from CSS. None of them is in the Java:
 
 ```css
 .row {
+    display: flex;
     flex-direction: row;
     padding: 12px 14px;
     border-radius: 14px; background: #1d2431;
@@ -109,6 +115,9 @@ from CSS. None of them is in the Java:
 
 ```css
 .quote {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 220px;
     align-items: center; gap: 4px;
     padding: 10px;

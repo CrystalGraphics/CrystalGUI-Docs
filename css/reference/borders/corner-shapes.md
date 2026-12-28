@@ -27,6 +27,8 @@ ticket.append(new UIText("Admit one"));
 
 ```css
 .ticket {
+    display: flex;
+    flex-direction: column;
     background: #d9a93f;
     padding: 16px 28px;
     border-radius: 14px;        /* how big each corner is */

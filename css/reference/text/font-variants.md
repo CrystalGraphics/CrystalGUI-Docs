@@ -279,6 +279,8 @@ Each card is a `.cell` holding two `UIText`s with the same characters: `.joined`
 
 ```css
 .scene {
+    display: flex;
+    box-sizing: border-box;
     width: 880px;
     padding: 20px;
     flex-direction: row;
@@ -288,6 +290,7 @@ Each card is a `.cell` holding two `UIText`s with the same characters: `.joined`
 }
 
 .cell {
+    display: flex;
     width: 98px;
     height: 84px;
     flex-direction: column;

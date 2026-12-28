@@ -50,6 +50,9 @@ and its border, its name, its button and its glow all follow:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 170px; height: 176px;
     align-items: center; justify-content: center; gap: 8px;
     border: 3px solid var(--team); border-radius: 22px; background: #1d2431;

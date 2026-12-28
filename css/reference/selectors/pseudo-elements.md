@@ -196,6 +196,7 @@ reward.append(new UIText("Amulet"));
 
 ```css
 .reward {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 12px;

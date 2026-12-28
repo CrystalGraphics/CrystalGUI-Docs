@@ -53,6 +53,8 @@ Here's that inventory, and three more:
     display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 57px; gap: 8px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 11px; background: #1d2431;
 }
@@ -67,6 +69,8 @@ Here's that inventory, and three more:
     display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 96px; gap: 10px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center; gap: 4px;
     border-radius: 16px; background: #1d2431;
 }
@@ -86,6 +90,8 @@ Here's that inventory, and three more:
 }
 .s text { font-size: 28px; }
 .out {
+    display: flex;
+    flex-direction: column;
     grid-column: 4; grid-row: 1 / 4; align-items: center; justify-content: center;
     border: 3px solid #d9a93f; border-radius: 16px; background: #4a3f22;
 }
@@ -101,16 +107,22 @@ Here's that inventory, and three more:
     grid-template-areas: "head head" "side main"; gap: 8px;
 }
 .head {
+    display: flex;
+    flex-direction: column;
     grid-column: head; grid-row: head; align-items: center; justify-content: center;
     border-radius: 12px; background: #3b475c;
 }
 .side {
+    display: flex;
+    flex-direction: column;
     grid-column: side; grid-row: side; align-items: center;
     padding: 12px 0;
     border-radius: 12px; background: #1d2431;
 }
 .side text { font-size: 30px; }
 .main {
+    display: flex;
+    flex-direction: column;
     grid-column: main; grid-row: main; align-items: center; justify-content: center;
     border-radius: 12px; background: #2f5a41;
 }
@@ -132,6 +144,7 @@ Leaving out the background and the captions:
 .board { width: 560px; height: 280px; }
 .cellbox, .one, .two, .ln, .name { position: absolute; }
 .cellbox {
+    box-sizing: border-box;
     width: 140px; height: 90px;
     border: 2px dashed #7f8da5;
 }
@@ -141,16 +154,22 @@ Leaving out the background and the captions:
 .c1, .c2, .c3 { top: 70px; }
 .c4, .c5, .c6 { top: 160px; }
 .one {
+    display: flex;
+    flex-direction: column;
     left: 86px; top: 76px;
     width: 128px; height: 78px;
     align-items: center; justify-content: center;
 }
 .two {
+    display: flex;
+    flex-direction: column;
     left: 226px; top: 166px;
     width: 268px; height: 78px;
     align-items: center; justify-content: center;
 }
 .ln {
+    display: flex;
+    flex-direction: column;
     top: 38px;
     width: 28px;
     align-items: center;
@@ -519,6 +538,7 @@ Leaving out the background and the captions:
 .board { width: 570px; height: 208px; }
 .under, .over, .ln { position: absolute; }
 .under {
+    box-sizing: border-box;
     width: 120px; height: 50px;
     border: 1px dashed #7f8da5;
 }
@@ -694,11 +714,14 @@ Leaving out the background and the text's size:
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 10px;
 }
 .offer {
+    flex-direction: column;
     padding: 12px;
     border-radius: 14px; background: #1d2431;
 }
 .price { color: #7fe3ea; }
 .buy {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     padding: 7px 0;
     border-radius: 8px; background: #d9a93f;

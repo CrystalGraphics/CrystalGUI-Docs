@@ -51,6 +51,9 @@ bell.append(box("badge", text("count", "3")));
 
 ```css
 .badge {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
     animation: pop 0.4s ease-out;
 }
 

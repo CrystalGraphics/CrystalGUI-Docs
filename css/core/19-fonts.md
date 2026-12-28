@@ -78,6 +78,9 @@ font-family: "Poster";
 src: url("wolfquest:ui/fonts/medieval.ttf");
 }
 .poster {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 160px;
     align-items: center;
     padding: 12px;
@@ -94,6 +97,8 @@ src: url("wolfquest:ui/fonts/medieval.ttf");
 
 ```css
 .map {
+    display: flex;
+    flex-direction: column;
     gap: 4px;
     padding: 14px 20px;
     border-radius: 12px; background: #0f141d;
@@ -109,6 +114,9 @@ src: url("wolfquest:ui/fonts/medieval.ttf");
 
 ```css
 .tip {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 200px;
     gap: 6px;
     padding: 16px;

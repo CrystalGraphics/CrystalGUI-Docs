@@ -23,6 +23,8 @@ The next picture shows it on a property that is.)
 
 ```css
 .scene {
+    display: flex;
+    flex-direction: column;
     box-sizing: border-box;
     padding: 24px;
     background: #1f5c5c;

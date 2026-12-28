@@ -55,6 +55,8 @@ it's different. In each of these, **the second rule has to win**:
 ```css
 .row { flex-direction: row; gap: 14px; }
 .c {
+    display: flex;
+    flex-direction: column;
     width: 108px; height: 140px;
     align-items: center; justify-content: center; gap: 6px;
     border-radius: 16px; background: #1d2431;
@@ -71,10 +73,14 @@ it's different. In each of these, **the second rule has to win**:
 
 ```css
 .inv {
+    display: flex;
     width: 190px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 12px; background: #1d2431;
@@ -89,6 +95,7 @@ it's different. In each of these, **the second rule has to win**:
 ```css
 .col { display: flex; flex-direction: column; width: 210px; gap: 8px; }
 .hp {
+    box-sizing: border-box;
     height: 26px;
     padding: 4px; margin-bottom: 8px;
     border-radius: 13px; background: #141a26;
@@ -105,6 +112,8 @@ it's different. In each of these, **the second rule has to win**:
 ```css
 .col { display: flex; flex-direction: column; gap: 18px; }
 .b {
+    display: flex;
+    flex-direction: column;
     width: 170px; height: 52px;
     align-items: center; justify-content: center;
     border-radius: 14px; background: #d9a93f;

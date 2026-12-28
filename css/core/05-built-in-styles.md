@@ -57,9 +57,14 @@ slider. The first has no CSS for them at all:
 **A pirate game**
 
 ```css
-.scene { background: #3a2615; }
+.scene {
+    display: flex;
+    flex-direction: column;
+    background: #3a2615;
+}
 .f { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 button {
+    box-sizing: border-box;
     width: 150px; height: 46px;
     border: 3px solid #e0b050; border-radius: 6px; background: #7a4a22; color: #ffe9b8;
     font-size: 22px;

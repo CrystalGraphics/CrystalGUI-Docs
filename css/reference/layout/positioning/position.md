@@ -32,6 +32,9 @@ card.append(badge);
 
 ```css
 .badge {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute;                    /* out of the line */
     top: -12px;                            /* 12px past the card's top edge */
     right: -12px;                          /* and past its right edge */
@@ -47,10 +50,18 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
     width: 140px; height: 110px;
     align-items: center; justify-content: center;
 }
-.tag { padding: 4px 10px; align-items: center; }
+.tag {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 10px;
+    align-items: center;
+}
 .s1, .s2, .s3 { position: absolute; }
 .s2 { top: 8px; right: 8px; }
 .s3 { top: -12px; right: -12px; }
@@ -76,6 +87,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .icon {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 140px; height: 140px;
     align-items: center; justify-content: center;
@@ -95,6 +108,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .win {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 222px; height: 164px;
     align-items: center; justify-content: center;
@@ -102,6 +117,9 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .map { font-size: 96px; }
 .x {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; top: -16px; right: -16px;
     width: 48px; height: 48px;
     align-items: center; justify-content: center;
@@ -114,6 +132,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .game {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 256px; height: 196px;
     align-items: center; justify-content: center;
@@ -121,6 +141,9 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .wolf { font-size: 100px; }
 .mini {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; top: 12px; right: 12px;
     width: 66px; height: 66px;
     align-items: center; justify-content: center;
@@ -140,6 +163,9 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .e { font-size: 96px; }
 .toast {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; left: 14px; right: 14px; bottom: 14px;
     align-items: center;
     padding: 12px;
@@ -179,6 +205,10 @@ Leaving out the background and the captions:
 
 ```css
 .hold {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
     width: 146px; height: 150px;
     gap: 4px;
     padding: 4px;
@@ -236,11 +266,13 @@ Leaving out the background and the captions:
 
 ```css
 .screen {
+    box-sizing: border-box;
     width: 260px; height: 230px;
     padding: 14px;
     transform: translate(0px, 0px);
 }
 .list {
+    box-sizing: border-box;
     width: 170px; height: 150px;
     border: 2px solid #7f8da5;
 }
@@ -306,6 +338,8 @@ Leaving out the background and the captions:
 .list { height: 230px; }
 .section { flex-shrink: 0; }
 .head {
+    display: flex;
+    flex-direction: column;
     height: 34px;
     flex-shrink: 0; align-items: center; justify-content: center;
 }
@@ -358,9 +392,17 @@ Leaving out the background and the captions:
 
 ```css
 /* edges */
-.room { width: 520px; height: 240px; }
+.room {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 520px;
+    height: 240px;
+}
 .chip, .rule, .size { position: absolute; }
 .chip {
+    display: flex;
+    flex-direction: column;
     width: 210px; height: 40px;
     align-items: center; justify-content: center;
 }
@@ -415,6 +457,10 @@ Leaving out the background and the captions:
 
 /* nudge */
 .yard {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
     width: 150px; height: 100px;
     padding: 0;
 }
@@ -424,6 +470,9 @@ Leaving out the background and the captions:
     border: 2px dashed #cbd5e1;
 }
 .mover {
+    display: flex;
+    flex-direction: column;
+    position: relative;
     align-items: center; justify-content: center;
     margin-left: 45px; margin-top: 31px;
     opacity: 0.9;
@@ -493,6 +542,9 @@ Leaving out the background and the captions:
 
 ```css
 .loot {
+    display: flex;
+    flex-direction: column;
+    position: relative;
     width: 290px; height: 140px;
     align-items: center; justify-content: center;
 }

@@ -23,11 +23,15 @@ In each card, the brown element is `.who`, and the element that follows it has t
 
 ```css
 .stage {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
 }
 
 .field {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     position: relative;
@@ -41,6 +45,8 @@ text {
 }
 
 .who {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     left: 100px;
     top: 84px;
@@ -54,6 +60,7 @@ text {
 }
 
 .f {
+    box-sizing: border-box;
     position: absolute;
     position-anchor: --it;
     padding: 5px 8px;
@@ -79,6 +86,8 @@ text {
 }
 
 .badge {
+    display: flex;
+    flex-direction: column;
     position-area: top right;
     margin: 0 0 -10px -12px;
     min-width: 28px;
@@ -124,6 +133,8 @@ text {
 }
 
 .menu {
+    display: flex;
+    box-sizing: border-box;
     position-area: bottom;
     margin-top: 5px;
     flex-direction: column;
@@ -240,6 +251,8 @@ Leaving out the background and the captions:
     width: 330px; height: 180px;
 }
 .btn {
+    display: flex;
+    flex-direction: column;
     position: absolute; top: 110px;
     width: 110px; height: 52px;
     align-items: center; justify-content: center;
@@ -637,6 +650,8 @@ Leaving out the background and the captions:
     justify-content: center;
 }
 .list {
+    display: flex;
+    flex-direction: column;
     width: 150px; height: 150px;
     gap: 6px;
 }
@@ -681,6 +696,10 @@ its own card:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
     anchor-scope: --claim;
 }
 ```
@@ -699,6 +718,8 @@ Leaving out the background and the captions:
     padding-bottom: 12px;
 }
 .claim {
+    display: flex;
+    flex-direction: column;
     width: 100px; height: 40px;
     align-items: center; justify-content: center;
     anchor-name: --claim;
@@ -758,7 +779,14 @@ Leaving out the text, the colours of everything but the line, and the round corn
 }
 
 /* from one tool to the next */
-.tool { position: absolute; top: 60px; width: 84px; height: 60px; }
+.tool {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    width: 84px;
+    height: 60px;
+}
 .wood { left: 14px; anchor-name: --wood; }
 .iron { right: 14px; anchor-name: --iron; }
 .link {
@@ -770,7 +798,15 @@ Leaving out the text, the colours of everything but the line, and the round corn
 }
 
 /* round three rows */
-.row { position: absolute; left: 60px; width: 210px; height: 34px; }
+.row {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: absolute;
+    left: 60px;
+    width: 210px;
+    height: 34px;
+}
 .rex { top: 6px; }
 .luna { top: 50px; anchor-name: --first; }
 .fang { top: 92px; }
@@ -791,6 +827,9 @@ Leaving out the text, the colours of everything but the line, and the round corn
 }
 .fill { width: 70%; height: 100%; }
 .goal {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute;
     left: anchor(--bar 70%); bottom: anchor(--bar top);
     width: 120px; margin-left: -60px; margin-bottom: 8px;
@@ -798,6 +837,8 @@ Leaving out the text, the colours of everything but the line, and the round corn
 
 /* from the button to the bottom */
 .sort {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 60px; top: 8px;
     width: 210px; height: 44px;
     anchor-name: --sort;

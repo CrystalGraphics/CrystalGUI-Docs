@@ -14,6 +14,9 @@ does that for selectors.** These three rules are all about a shop's `.card`:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     background: #475569;
 }
 
@@ -149,6 +152,7 @@ a shop holds both cards. It lines them up in a row, and in a window 400 pixels w
 
 ```css
 .shop {
+    display: flex;
     flex-direction: row;
 
     @media (max-width: 400px) {

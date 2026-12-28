@@ -195,6 +195,9 @@ is a `ScrollerView`, a list players can scroll, with a row for each quest and th
 
 ```css
 .quests {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     container-type: scroll-state;
 }
 

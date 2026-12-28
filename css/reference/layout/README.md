@@ -23,15 +23,22 @@ The last one, which has everything the other three have:
 
 ```css
 .bag {
+    box-sizing: border-box;
     width: 236px;
     padding: 10px;
     border-radius: 18px; background: #1d2431;
 }
 .title { font-size: 18px; font-weight: bold; }
-.x { border-radius: 9px; background: #e05252; }
+.x {
+    display: flex;
+    flex-direction: column;
+    border-radius: 9px;
+    background: #e05252;
+}
 .x text { font-size: 13px; }
 .s text { font-size: 17px; }
 .head {
+    display: flex;
     flex-direction: row; align-items: center; justify-content: space-between;
     margin-bottom: 10px;
 }
@@ -44,15 +51,21 @@ The last one, which has everything the other three have:
     display: grid; grid-template-columns: 1fr 1fr 1fr; grid-auto-rows: 66px; gap: 8px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 13px; background: #3b475c;
 }
 .s text { font-size: 37px; }
 .pot {
+    display: flex;
+    flex-direction: column;
     position: relative;
     border: 3px solid #d9a93f; background: #4a3f22;
 }
 .n {
+    display: flex;
+    flex-direction: column;
     position: absolute; right: -9px; top: -10px;
     width: 28px; height: 28px;
     align-items: center; justify-content: center;

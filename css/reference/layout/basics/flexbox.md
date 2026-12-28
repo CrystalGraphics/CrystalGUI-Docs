@@ -97,6 +97,9 @@ Once you have those three lines, you have most of a game's UI. All four of these
     border-radius: 16px; background: #1d2431;
 }
 .slot {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 11px;
@@ -116,6 +119,8 @@ Once you have those three lines, you have most of a game's UI. All four of these
 }
 .title { font-size: 21px; font-weight: bold; }
 .k {
+    display: flex;
+    flex-direction: column;
     width: 44px; height: 44px;
     align-items: center; justify-content: center;
     border-radius: 11px; background: #3b475c;
@@ -127,12 +132,16 @@ Once you have those three lines, you have most of a game's UI. All four of these
 
 ```css
 .row {
+    display: flex;
+    box-sizing: border-box;
     width: 254px;
     flex-direction: row; align-items: center; gap: 12px;
     padding: 11px;
     border-radius: 18px; background: #1d2431;
 }
 .face {
+    display: flex;
+    flex-direction: column;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border-radius: 50%; background: #b4632f;
@@ -163,10 +172,12 @@ Leaving out the background and the captions:
 
 ```css
 .side {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
 }
 .box { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .r {
+    display: flex;
     width: 200px; height: 120px;
     flex-direction: row; gap: 6px; align-items: flex-start;
 }
@@ -285,6 +296,8 @@ Leaving out the background and the captions:
 
 /* justify content column */
 .tall {
+    display: flex;
+    flex-direction: column;
     width: 96px; height: 230px;
     align-items: center;
 }
@@ -350,6 +363,7 @@ Leaving out the background and the captions:
 ```css
 .a0, .a1, .a2, .a3, .a4 { display: flex; }
 /* align items */
+.a0, .a1, .a2, .a3, .a4 { flex-direction: column; }
 .a0 { align-items: stretch; }
 .a1 { align-items: flex-start; }
 .a2 { align-items: center; }
@@ -360,6 +374,8 @@ Leaving out the background and the captions:
     flex-direction: row; gap: 6px; justify-content: center;
 }
 .loose {
+    display: flex;
+    box-sizing: border-box;
     align-items: flex-start;
     padding: 4px;
     border: 2px solid #00000000;
@@ -464,6 +480,7 @@ When the elements [wrap](#flex-wrap) onto several lines, spreads those lines acr
 
 ```css
 .grid {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-content: center;
@@ -482,6 +499,7 @@ Leaving out the background and the captions:
 ```css
 .c0, .c1, .c2, .c3, .c4, .c5, .c6 { display: flex; }
 /* align content */
+.c0, .c1, .c2, .c3, .c4, .c5, .c6 { flex-direction: column; }
 .c0 { align-content: flex-start; }
 .c1 { align-content: center; }
 .c2 { align-content: flex-end; }
@@ -735,6 +753,8 @@ Leaving out the background and the captions:
 /* grow numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }

@@ -433,6 +433,8 @@ box("listen", box("ring"), box("disc"))
 
 ```css
 .listen {
+    display: flex;
+    flex-direction: column;
     width: 52px;
     height: 52px;
 }
@@ -451,6 +453,7 @@ box("listen", box("ring"), box("disc"))
 }
 
 .ring {
+    box-sizing: border-box;
     border: 3px solid #f2f6fc;
     opacity: 0;
 }
@@ -499,6 +502,7 @@ box("map", text("words", "Storm map"))
 
 ```css
 .map {
+    box-sizing: border-box;
     width: 130px;
     height: 72px;
     padding: 12px;
@@ -556,6 +560,9 @@ box("key", text("words", "E"))
 
 ```css
 .key {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 48px;
     height: 48px;
     align-items: center;

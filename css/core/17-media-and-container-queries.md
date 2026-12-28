@@ -74,11 +74,15 @@ rules, once where there's plenty of room and once where there isn't:
 .wide { width: 240px; }
 .thin { width: 120px; }
 .bar {
+    display: flex;
+    box-sizing: border-box;
     flex-direction: row; justify-content: center; gap: 8px;
     padding: 8px;
     border-radius: 16px; background: #1d2431;
 }
 .b {
+    display: flex;
+    box-sizing: border-box;
     height: 44px;
     flex-direction: row; align-items: center; gap: 6px;
     padding: 0 10px;
@@ -101,6 +105,8 @@ rules, once where there's plenty of room and once where there isn't:
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
     height: 54px;
     align-items: center; justify-content: center;
     border-radius: 12px; background: #1d2431;
@@ -119,6 +125,7 @@ rules, once where there's plenty of room and once where there isn't:
 .wide { width: 250px; }
 .thin { width: 110px; }
 .hp {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
     padding: 10px;
     border-radius: 14px; background: #1d2431;

@@ -278,6 +278,7 @@ change the whole rule to this:
 
 ```css
 .glow {
+    display: none;
     position: absolute; left: -6px; top: -6px;
     width: 572px; height: 292px;
     overflow: hidden;

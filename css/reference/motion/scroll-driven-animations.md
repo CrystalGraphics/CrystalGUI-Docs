@@ -158,6 +158,8 @@ Here a banner at the top of a shop darkens as the *Legendary* heading travels up
 }
 
 .banner {
+    display: flex;
+    flex-direction: column;
     animation: darken linear both;
     animation-timeline: --legendary;
 }
@@ -390,6 +392,8 @@ view. The trigger is on the quest, and the animation is on the button:
 }
 
 .claim {
+    display: flex;
+    flex-direction: column;
     animation: glow 0.4s both;
     animation-trigger: --done play-forwards play-backwards;
 }

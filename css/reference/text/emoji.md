@@ -88,6 +88,7 @@ line.addClass("title");
 
 ```css
 .title {
+    flex-shrink: 0;
     color: #f8fafc;
     font-size: 28px;
 }

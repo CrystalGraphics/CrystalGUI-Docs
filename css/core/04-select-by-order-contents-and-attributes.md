@@ -49,6 +49,7 @@ In anything made of several of the same. Nobody in these four has a class that s
 
 ```css
 .menu {
+    box-sizing: border-box;
     width: 190px;
     padding: 4px 18px;
     border-radius: 16px; background: #1d2431;
@@ -65,6 +66,8 @@ In anything made of several of the same. Nobody in these four has a class that s
 .cap { font-size: 22px; font-weight: bold; }
 .steps { display: flex; flex-direction: row; gap: 8px; }
 .step {
+    display: flex;
+    flex-direction: column;
     width: 42px; height: 42px;
     align-items: center; justify-content: center;
     border-radius: 21px; background: #1d2431;
@@ -78,10 +81,13 @@ In anything made of several of the same. Nobody in these four has a class that s
 
 ```css
 .grid {
+    display: flex;
     width: 210px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
 .level {
+    display: flex;
+    flex-direction: column;
     width: 62px; height: 62px;
     align-items: center; justify-content: center;
     border-radius: 14px; background: #3f6f8f;
@@ -95,6 +101,7 @@ In anything made of several of the same. Nobody in these four has a class that s
 ```css
 .col { box-sizing: border-box; display: flex; flex-direction: column; width: 210px; gap: 10px; }
 .spell {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
     padding: 8px 14px;
     border-radius: 14px; background: #1d2431;

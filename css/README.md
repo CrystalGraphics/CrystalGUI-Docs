@@ -34,7 +34,11 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 **A travel app:**
 
 ```css
-.frame { background: #dfe8f2; }
+.frame {
+    display: flex;
+    flex-direction: column;
+    background: #dfe8f2;
+}
 .stay {
     box-sizing: border-box;
     display: grid; grid-template: "photo photo" 112px "name price" auto "where book" auto / 1fr auto;
@@ -169,6 +173,7 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
     background: url(mymod:textures/gui/cottage.png) center 40% / cover;
 }
 .stay > text {
+    box-sizing: border-box;
     grid-column: 1 / -1;
     padding: 5px 8px;
     color: #dfe1e5; font-family: monospace; font-size: 12px;

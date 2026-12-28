@@ -26,6 +26,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -86,6 +88,8 @@ It's the layout for anything where you don't know how tall each thing will be:
     display: grid-lanes; grid-template-columns: 1fr 1fr; gap: 9px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 14px;
 }
@@ -148,6 +152,7 @@ It's the layout for anything where you don't know how tall each thing will be:
 }
 .c text { font-size: 38px; }
 .big {
+    box-sizing: border-box;
     height: 112px;
     grid-column: span 2;
     border: 3px solid #d9a93f; background: #4a3f22;
@@ -232,7 +237,12 @@ Leaving out the background and the captions:
 .wall {
     display: grid-lanes; grid-template-columns: 92px 92px 92px; gap: 10px;
 }
-.tile { align-items: center; justify-content: center; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 ```
 
 </details>

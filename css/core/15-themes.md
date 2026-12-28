@@ -50,7 +50,12 @@ belongs to another team. This is one shop with one stylesheet, in four themes. T
 **The stylesheet, the same for all four**
 
 ```css
-.scene { background: var(--surface-panel); }
+.scene {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background: var(--surface-panel);
+}
 .box { display: flex; flex-direction: column; width: 220px; gap: 10px; }
 .box text { color: var(--fg); font-size: 18px; }
 .box .title {
@@ -58,6 +63,7 @@ belongs to another team. This is one shop with one stylesheet, in four themes. T
     font-size: 28px; font-weight: bold;
 }
 .row {
+    display: flex;
     flex-direction: row; justify-content: space-between;
     padding: 8px 12px;
     border: 1px solid var(--border-base); border-radius: 10px; background: var(--surface-raised);

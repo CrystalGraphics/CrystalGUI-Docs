@@ -79,6 +79,7 @@ Each card has two lines, *Moon 月* and then *Wolf 狼*. Look at where *Wolf* is
 
 ```css
 .card {
+    display: flex;
     width: 240px; height: 190px;
     align-items: center; justify-content: center;
     background: #475569;
