@@ -68,6 +68,7 @@ In anything made of several of the same. Nobody in these four has a class that s
 .step {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     width: 42px; height: 42px;
     align-items: center; justify-content: center;
     border-radius: 21px; background: #1d2431;
