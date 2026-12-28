@@ -780,7 +780,7 @@ Leaving out the background and the captions:
 .b0i0, .b0i1, .b0i2, .b3i0, .b3i2, .b4i0, .b4i2 {
     flex-basis: 100px; flex-grow: 0; flex-shrink: 0;
 }
-.b0, .b1, .b2, .b3, .b4 { width: 612px; }
+.b0, .b1, .b2, .b3, .b4 { box-sizing: border-box; width: 612px; }
 .b1i0, .b1i1, .b1i2, .b2i0, .b3i1 {
     flex-basis: 100px; flex-grow: 1; flex-shrink: 0;
 }

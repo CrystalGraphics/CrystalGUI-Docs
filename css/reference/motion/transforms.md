@@ -28,6 +28,7 @@ Each label is the CSS that's different in that card. Each card has this CSS too:
 .card {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     width: 76px;
     height: 48px;
     align-items: center;

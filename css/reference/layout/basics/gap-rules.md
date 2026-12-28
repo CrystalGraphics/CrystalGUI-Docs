@@ -32,7 +32,7 @@ Leaving out the background and the captions:
 }
 .a { rule: 3px solid #ffd257; rule-break: none; }
 .b { rule: 3px dashed #7cc4ff; }
-.c { row-rule: 3px solid #7be08a; }
+.c { box-sizing: border-box; row-rule: 3px solid #7be08a; }
 .d {
     column-rule: 4px solid #ffd257; rule-break: none; rule-overlap: column-over-row;
     row-rule: 4px solid #e0614f;

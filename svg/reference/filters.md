@@ -25,6 +25,7 @@ They're all in an `svg` with this CSS:
 
 ```css
 .card {
+    box-sizing: border-box;
     width: 280px;
     height: 140px;
     background: #22262d;

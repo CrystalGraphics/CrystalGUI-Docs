@@ -331,6 +331,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 .page {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 24px 26px;
@@ -357,6 +358,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 .road {
     display: flex;
     flex-direction: row;
+    box-sizing: border-box;
     justify-content: space-between;
     width: 408px;
     height: 92px;
@@ -424,6 +426,7 @@ This is the file you changed. The Java is the same as in the mod you started wit
 .row, .line {
     display: flex;
     flex-direction: row;
+    box-sizing: border-box;
     justify-content: space-between;
     align-items: center;
     height: 46px;

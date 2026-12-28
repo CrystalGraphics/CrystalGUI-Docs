@@ -164,7 +164,7 @@ Sets the space between a table's cells.
 Leaving out the background and the captions:
 
 ```css
-.list { display: table; }
+.list { flex-shrink: 0; display: table; }
 .pack-row { display: table-row; }
 .cell {
     display: table-cell;

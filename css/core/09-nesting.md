@@ -47,6 +47,7 @@ UI tucked inside it:
 ```css
 .inv {
     display: flex;
+    box-sizing: border-box;
     width: 200px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }

@@ -60,6 +60,7 @@ too:
 }
 
 .title {
+    box-sizing: border-box;
     flex-shrink: 0;
     color: #f8fafc;
     font-size: 80px;

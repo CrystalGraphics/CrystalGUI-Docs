@@ -345,6 +345,8 @@ By `45deg`, half of a quarter turn:
 .plus {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
+    flex-shrink: 0;
     width: 60px;
     height: 60px;
     align-items: center;
@@ -438,6 +440,7 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .menu {
+    box-sizing: border-box;
     width: 190px;
     padding: 8px;
     border-radius: 16px;
@@ -476,6 +479,8 @@ This is the file you changed. The rest are the same as in the mod you started wi
 }
 
 .dot {
+    box-sizing: border-box;
+    flex-shrink: 0;
     width: 14px;
     height: 14px;
     border-radius: 7px;

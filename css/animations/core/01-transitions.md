@@ -68,6 +68,7 @@ This is the switch's look when it's off, and there's another rule, `.toggle.on`,
 .toggle {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     justify-content: center;
     width: 46px;
     height: 28px;

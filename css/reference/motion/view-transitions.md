@@ -377,6 +377,7 @@ back. Nothing else in the Java knows about the transition:
 .row {
     display: flex;
     flex-direction: row; align-items: center; gap: 12px;
+    box-sizing: border-box;
 }
 
 .row text {

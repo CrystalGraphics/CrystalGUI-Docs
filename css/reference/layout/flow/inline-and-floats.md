@@ -77,6 +77,7 @@ CSS makes them a sentence: give the container `display: block`.** Then style the
 }
 
 .amount {
+    box-sizing: border-box;
     flex-shrink: 0;
     color: #5fbf4a;
     font-weight: bold;
