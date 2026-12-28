@@ -327,9 +327,9 @@ Leaving out the background and the captions:
 | A number of `em` | that many times the element's own [font-size](../../text/fonts.md#font-size) | `height: 3em` |
 
 **A percentage needs a container with a height.** If the container only takes its height from what's inside it, the
-element gets that part of the height its own contents asked for, and they no longer fit:
+percentage does nothing, and the element is as tall as `auto` would make it:
 
-<img src="../../../../images/css/reference/layout/basics/size/percent-height.avif" alt="Two containers with an element at height: 50%. In the 180px container, the element is half as tall. In the container with no height, the element is half as tall as its word, which sticks out" width="520">
+<img src="../../../../images/css/reference/layout/basics/size/percent-height.avif" alt="Two containers with an element at height: 50%. In the 180px container, the element is half as tall. In the container with no height, the element is as tall as its word" width="520">
 
 **How it combines:**
 
