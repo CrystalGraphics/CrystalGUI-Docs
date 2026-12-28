@@ -517,8 +517,8 @@ built-in styles. Their rules are in
 
 | Class | Its built-in CSS | What it does |
 |---|---|---|
-| `row` | `flex-direction: row`, `align-items: center` and `gap: 16px` | puts the elements inside it side by side, lines up their middles, and leaves `16px` between them |
-| `column` | `flex-direction: column` and `gap: 16px` | puts the elements inside it one below another, with `16px` between them |
+| `row` | `display: flex`, `flex-direction: row`, `align-items: center` and `gap: 16px` | puts the elements inside it side by side, lines up their middles, and leaves `16px` between them |
+| `column` | `display: flex`, `flex-direction: column` and `gap: 16px` | puts the elements inside it one below another, with `16px` between them |
 | `spacer` | `flex-grow: 1` | makes the element fill the empty space in its row or column |
 | `label` | a `color` that comes from the theme | gives text the theme's colour for ordinary text |
 
