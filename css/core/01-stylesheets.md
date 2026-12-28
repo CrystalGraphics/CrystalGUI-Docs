@@ -62,6 +62,8 @@ Change the gold in that file, and every button in the game changes:
 
 ```css
 .card {
+    display: flex;
+    box-sizing: border-box;
     width: 240px;
     flex-direction: row; align-items: center; gap: 14px;
     padding: 14px;

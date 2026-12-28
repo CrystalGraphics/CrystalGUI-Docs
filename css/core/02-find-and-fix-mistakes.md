@@ -49,11 +49,16 @@ what it was meant to look like on the right:
 /* Wrong on purpose, in the rule for .old */
 .two { display: flex; flex-direction: row; gap: 16px; }
 .col {
+    display: flex;
+    flex-direction: column;
     width: 116px;
     align-items: center; gap: 10px;
 }
 .cap { color: #94a3b8; font-size: 13px; }
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 108px; height: 120px;
     align-items: center; justify-content: center; gap: 4px;
     border-radius: 16px; background: #1d2431;
@@ -75,6 +80,7 @@ what it was meant to look like on the right:
 }
 .cap { color: #94a3b8; font-size: 13px; }
 .bar {
+    box-sizing: border-box;
     width: 112px; height: 30px;
     padding: 4px;
     border-radius: 15px; background: #141a26;
@@ -124,10 +130,14 @@ what it was meant to look like on the right:
 }
 .cap { color: #94a3b8; font-size: 13px; }
 .row {
+    display: flex;
     width: 112px;
     flex-direction: row; flex-wrap: wrap; gap: 8px;
 }
 .slot {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 52px; height: 52px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 12px; background: #1d2431;

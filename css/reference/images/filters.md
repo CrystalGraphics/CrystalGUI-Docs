@@ -547,6 +547,8 @@ because it began in one browser, and it has no other name.
 
 ```css
 .portrait {
+    display: flex;
+    flex-direction: column;
     -webkit-box-reflect: below 4px linear-gradient(transparent 55%, rgb(255 255 255 / 40%));
 }
 ```

@@ -220,6 +220,9 @@ wherever you put it. `cqi` and `cqb` are the same two, and `cqmin` and `cqmax` t
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     container-type: size;
 }
 
@@ -356,6 +359,8 @@ The bars are five elements in one container, `.list`, as well as the CSS in each
 
 ```css
 .list {
+    display: flex;
+    flex-direction: column;
     width: 300px;
     height: 120px;
     gap: 6px;
@@ -471,6 +476,7 @@ Each card is a `.sky` with its elements in it, as well as the CSS in its label:
 .strip:nth-child(4n + 3) { background: #4d96ff; }
 
 .town {
+    display: flex;
     flex-direction: row;
     align-items: flex-end;
 }

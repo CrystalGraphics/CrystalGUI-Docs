@@ -84,6 +84,9 @@ Four things from a game, and each one is mostly a decision about size:
 
 ```css
 .slot {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 120px; aspect-ratio: 1;
     align-items: center; justify-content: center;
     border: 4px solid #6b7a94; border-radius: 18px; background: #1d2431;
@@ -95,6 +98,9 @@ Four things from a game, and each one is mostly a decision about size:
 
 ```css
 .track {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: relative;
     width: 236px; height: 46px;
     justify-content: center;
@@ -116,6 +122,9 @@ Four things from a game, and each one is mostly a decision about size:
 
 ```css
 .face {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 150px; height: 150px;
     align-items: center; justify-content: center;
     border: 6px solid #d9a93f; border-radius: 50%; background: #b4632f;
@@ -127,6 +136,7 @@ Four things from a game, and each one is mostly a decision about size:
 
 ```css
 .bubble {
+    box-sizing: border-box;
     width: fit-content;
     padding: 16px 22px;
     border-radius: 24px; background: #f1f5f9;
@@ -196,6 +206,9 @@ Leaving out the background and the captions:
 
 /* percent width */
 .holder {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 600px;
     align-items: flex-start;
     padding: 20px;
@@ -281,6 +294,7 @@ Leaving out the background and the captions:
 .b, .c, .d, .half { box-sizing: border-box; }
 /* height values */
 .tall {
+    display: flex;
     width: 110px; height: 180px;
     flex-direction: row; justify-content: center;
 }
@@ -369,10 +383,10 @@ Leaving out the background and the captions:
 
 - **It wins over [width](#width) and over [max-width](#max-width).** In the last row, the smallest width is bigger than
   the largest, and the element is `300px`.
-- **It starts at `0`,** so an element can be made narrower than its contents. On the web, a flex item stops at its
-  contents instead.
+- **It starts at `auto`.** In a flexbox, an element stops shrinking at the size of its contents. Write `min-width: 0` to
+  let it go narrower than them.
 
-**Default:** `0` · **Inherited:** no · **Animates:** yes
+**Default:** `auto` · **Inherited:** no · **Animates:** yes
 
 ---
 
@@ -397,6 +411,7 @@ Leaving out the background and the captions:
 
 ```css
 .room {
+    box-sizing: border-box;
     width: 130px; height: 160px;
     border: 2px dashed #7f8da5;
 }
@@ -418,7 +433,7 @@ Leaving out the background and the captions:
 
 **How it combines:** it wins over [height](#height) and over [max-height](#max-height).
 
-**Default:** `0` · **Inherited:** no · **Animates:** yes
+**Default:** `auto` · **Inherited:** no · **Animates:** yes
 
 ---
 
@@ -428,6 +443,8 @@ Sets the widest an element may be.
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     max-width: 220px;
 }
 ```
@@ -607,7 +624,7 @@ Chooses what [width](#width) and [height](#height) measure.
 
 ```css
 .card {
-    box-sizing: content-box;
+    box-sizing: border-box;
 }
 ```
 
@@ -624,16 +641,21 @@ Leaving out the background and the captions:
 
 ```css
 .ruler {
+    display: flex;
+    flex-direction: column;
     width: 240px; height: 28px;
     align-items: center; justify-content: center;
 }
 .el {
+    box-sizing: border-box;
     width: 240px;
     padding: 28px;
     border: 14px solid #d9a93f;
 }
 .cb { box-sizing: content-box; }
 .inside {
+    display: flex;
+    flex-direction: column;
     height: 34px;
     align-items: center; justify-content: center;
 }
@@ -650,7 +672,7 @@ Leaving out the background and the captions:
 
 **How it combines:** [min-width](#min-width), [max-width](#max-width) and the height properties measure the same way.
 
-**Default:** `border-box`. The web starts at `content-box` · **Inherited:** no · **Animates:** no
+**Default:** `content-box` · **Inherited:** no · **Animates:** no
 
 ---
 
@@ -677,6 +699,8 @@ Leaving out the background and the captions:
 ```css
 /* zoom */
 .card {
+    display: flex;
+    flex-direction: column;
     width: 80px; height: 40px;
     align-items: center; justify-content: center;
 }
@@ -686,6 +710,7 @@ Leaving out the background and the captions:
 
 /* zoom or scale */
 .bar {
+    display: flex;
     height: 70px;
     flex-direction: row; gap: 8px; align-items: center;
 }

@@ -46,13 +46,14 @@ UI tucked inside it:
 
 ```css
 .inv {
+    display: flex;
     width: 200px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
 .slot {
     position: relative;
     display: flex; flex-direction: column;
-    width: 58px; height: 58px;
+    box-sizing: border-box; width: 58px; height: 58px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 12px; background: #1d2431;
 
@@ -66,6 +67,8 @@ UI tucked inside it:
 
 ```css
 .chat {
+    display: flex;
+    flex-direction: column;
     width: 230px;
     gap: 10px; align-items: flex-start;
 }

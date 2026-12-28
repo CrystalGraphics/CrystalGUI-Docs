@@ -42,6 +42,8 @@ Leaving out the background and the captions:
 
 /* story */
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -94,6 +96,9 @@ One property, `column-count`, is doing the work in all four:
 
 ```css
 .b {
+    flex-direction: column;
+    box-sizing: border-box;
+    flex-shrink: 0;
     width: 262px;
     display: block; column-count: 2; column-gap: 20px; column-rule: 2px solid #c8ad75;
     padding: 16px;
@@ -126,6 +131,8 @@ One property, `column-count`, is doing the work in all four:
     column-count: 4; column-gap: 8px;
 }
 .m {
+    display: flex;
+    flex-direction: column;
     height: 58px;
     align-items: center; justify-content: center;
     margin-bottom: 8px;
@@ -142,6 +149,9 @@ One property, `column-count`, is doing the work in all four:
     column-count: 2; column-gap: 9px;
 }
 .h {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     column-span: all; align-items: center;
     margin-bottom: 9px; padding: 12px;
     border-radius: 12px; background: #4a3f22;

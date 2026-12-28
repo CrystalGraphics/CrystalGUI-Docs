@@ -146,6 +146,7 @@ The window's own CSS is the same in all six:
 }
 
 .line {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 10px;

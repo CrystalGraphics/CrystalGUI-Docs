@@ -24,10 +24,14 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
 .list {
+    display: flex;
+    flex-direction: column;
     width: 270px;
     gap: 12px;
     padding-left: 52px;
@@ -60,6 +64,9 @@ padding on the left for the markers to go in:
 
 ```css
 .steps {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     padding-left: 28px;
 }
 
@@ -97,6 +104,9 @@ The marker can be a number, a numeral or any text you like, emoji included, whic
 
 ```css
 .l {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 250px;
     gap: 12px;
     padding: 20px 18px 20px 52px;
@@ -110,6 +120,8 @@ The marker can be a number, a numeral or any text you like, emoji included, whic
 
 ```css
 .l {
+    display: flex;
+    flex-direction: column;
     width: 254px;
     gap: 12px;
     padding: 20px 14px 20px 44px;
@@ -124,6 +136,8 @@ The marker can be a number, a numeral or any text you like, emoji included, whic
 
 ```css
 .l {
+    display: flex;
+    flex-direction: column;
     width: 252px;
     gap: 12px;
     padding: 20px 14px 20px 58px;
@@ -138,6 +152,8 @@ The marker can be a number, a numeral or any text you like, emoji included, whic
 
 ```css
 .l {
+    display: flex;
+    flex-direction: column;
     width: 232px;
     gap: 14px;
     padding: 20px 14px 20px 58px;
@@ -194,10 +210,14 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 190px;
     align-items: center; justify-content: center;
 }
 .steps {
+    display: flex;
+    flex-direction: column;
     width: 270px;
     gap: 8px;
     padding-left: 60px;
@@ -241,10 +261,14 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 190px;
     align-items: center; justify-content: center;
 }
 .steps {
+    display: flex;
+    flex-direction: column;
     width: 270px;
     gap: 8px;
     padding-left: 70px;
@@ -313,6 +337,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -354,10 +380,14 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 190px;
     align-items: center; justify-content: center;
 }
 .steps {
+    display: flex;
+    flex-direction: column;
     width: 270px;
     gap: 8px;
     padding-left: 50px;
@@ -410,10 +440,14 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 190px;
     align-items: center; justify-content: center;
 }
 .steps {
+    display: flex;
+    flex-direction: column;
     width: 270px;
     gap: 8px; list-style-type: decimal;
     padding-left: 60px;

@@ -40,6 +40,9 @@ for (String name : List.of("Alex", "Steve", "Efe")) {
 }
 
 .ranks {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     padding-left: 90px;
 }
 

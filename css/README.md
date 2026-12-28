@@ -34,7 +34,11 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
 **A travel app:**
 
 ```css
-.frame { background: #dfe8f2; }
+.frame {
+    display: flex;
+    flex-direction: column;
+    background: #dfe8f2;
+}
 .stay {
     box-sizing: border-box;
     display: grid; grid-template: "photo photo" 112px "name price" auto "where book" auto / 1fr auto;
@@ -169,6 +173,7 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
     background: url(mymod:textures/gui/cottage.png) center 40% / cover;
 }
 .stay > text {
+    box-sizing: border-box;
     grid-column: 1 / -1;
     padding: 5px 8px;
     color: #dfe1e5; font-family: monospace; font-size: 12px;
@@ -271,13 +276,11 @@ CrystalGUI yet, [the setup guide](https://github.com/CrystalGraphics/CrystalGUI/
 
 ## You know CSS already?
 
-Then you can start writing. These are the four differences that catch people out:
+Then you can start writing. These are the two differences that catch people out:
 
 | On the web | Here |
 |---|---|
 | you write the elements in HTML | you make them in Java, with `append(...)`. Each kind of element has [a name for CSS](reference/element-types.md), such as `button` |
-| a flexbox starts as a row | it starts as a [column](reference/layout/basics/flexbox.md#flex-direction), and every element is a flexbox unless you say otherwise |
-| `width` leaves out the padding and border | it [includes them](reference/layout/basics/size.md#box-sizing), as if you'd written `box-sizing: border-box` |
 | a browser has printing, touch screens and videos | CrystalGUI doesn't. [One page](reference/web-compatibility.md) says what happens to a stylesheet you've copied from a website |
 
 For everything else, keep [the map of CSS](MAP.md) open: it has every property, selector, function and unit that works here.

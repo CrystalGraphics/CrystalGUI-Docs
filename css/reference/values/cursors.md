@@ -115,6 +115,8 @@ Any small picture can be the cursor. Here a paw takes over while the mouse is in
 
 ```css
 .den {
+    display: flex;
+    flex-direction: column;
     cursor: url("wolfpack:textures/cursors/paw.png") 14 4, pointer;
 }
 ```
@@ -165,10 +167,26 @@ Give each part of your UI its own picture, and the cursor says what a click will
 <img src="../../../images/css/reference/values/cursors/set.avif" alt="A clip of the mouse crossing four panels. It becomes a paw over Pet, a bone over Treat, three claw marks over Scratch, and a wagging tail over Play" width="560">
 
 ```css
-.pet     { cursor: url("wolfpack:textures/cursors/paw.png") 14 4, pointer; }
-.treat   { cursor: url("wolfpack:textures/cursors/bone.png") 7 6, pointer; }
-.scratch { cursor: url("wolfpack:textures/cursors/claw.png") 5 5, pointer; }
-.play    { cursor: url("wolfpack:textures/cursors/wag.gif") 18 5, pointer; }
+.pet     {
+    display: flex;
+    flex-direction: column;
+    cursor: url("wolfpack:textures/cursors/paw.png") 14 4, pointer;
+}
+.treat   {
+    display: flex;
+    flex-direction: column;
+    cursor: url("wolfpack:textures/cursors/bone.png") 7 6, pointer;
+}
+.scratch {
+    display: flex;
+    flex-direction: column;
+    cursor: url("wolfpack:textures/cursors/claw.png") 5 5, pointer;
+}
+.play    {
+    display: flex;
+    flex-direction: column;
+    cursor: url("wolfpack:textures/cursors/wag.gif") 18 5, pointer;
+}
 ```
 
 To give your whole app one cursor, set it on `:root`, and again on the elements that have their own:

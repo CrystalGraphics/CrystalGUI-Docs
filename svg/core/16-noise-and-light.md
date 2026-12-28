@@ -289,6 +289,7 @@ And in the stylesheet, a grey background, and darker words, since stone is busie
 }
 
 .note {
+    box-sizing: border-box;
     color: #15161a;
 }
 ```

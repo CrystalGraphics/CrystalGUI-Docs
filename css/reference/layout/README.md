@@ -23,15 +23,22 @@ The last one, which has everything the other three have:
 
 ```css
 .bag {
+    box-sizing: border-box;
     width: 236px;
     padding: 10px;
     border-radius: 18px; background: #1d2431;
 }
 .title { font-size: 18px; font-weight: bold; }
-.x { border-radius: 9px; background: #e05252; }
+.x {
+    display: flex;
+    flex-direction: column;
+    border-radius: 9px;
+    background: #e05252;
+}
 .x text { font-size: 13px; }
 .s text { font-size: 17px; }
 .head {
+    display: flex;
     flex-direction: row; align-items: center; justify-content: space-between;
     margin-bottom: 10px;
 }
@@ -44,15 +51,21 @@ The last one, which has everything the other three have:
     display: grid; grid-template-columns: 1fr 1fr 1fr; grid-auto-rows: 66px; gap: 8px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 13px; background: #3b475c;
 }
 .s text { font-size: 37px; }
 .pot {
+    display: flex;
+    flex-direction: column;
     position: relative;
     border: 3px solid #d9a93f; background: #4a3f22;
 }
 .n {
+    display: flex;
+    flex-direction: column;
     position: absolute; right: -9px; top: -10px;
     width: 28px; height: 28px;
     align-items: center; justify-content: center;
@@ -180,8 +193,8 @@ The things that catch nearly everyone, especially if you know CSS from a website
 
 | What you see | Why | Try |
 |---|---|---|
-| everything is stacked in a column | a container lays its elements out from top to bottom until you say otherwise | [flex-direction: row](basics/flexbox.md#flex-direction) |
-| a row is running off the side | elements don't shrink to fit here, unlike on the web | [flex-shrink: 1](basics/flexbox.md#flex-shrink), or [flex-wrap: wrap](basics/flexbox.md#flex-wrap) |
+| everything is stacked in a column | a container is a block until you say otherwise, so its elements go one under the other | [display: flex](basics/flexbox.md) |
+| a row is running off the side | an element stops shrinking at the width of its contents | [min-width: 0](basics/size.md#min-width), or [flex-wrap: wrap](basics/flexbox.md#flex-wrap) |
 | an element won't fill the space it's in | being allowed to grow is something you turn on | [flex-grow: 1](basics/flexbox.md#flex-grow) |
 | `height: 50%` does nothing | it's half of the container's height, and the container doesn't have one yet | give the container a [height](basics/size.md#height) |
 | `z-index: 999` and it's *still* behind | it's inside something that's behind, and it can't get out | [stacking contexts](positioning/stacking.md#stacking-contexts) |

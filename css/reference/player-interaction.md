@@ -35,11 +35,15 @@ Here's the pointer going to the same button four times. A button that hears it t
 
 ```css
 .wrap {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 232px; height: 74px;
     justify-content: center;
 }
 .hit {
+    display: flex;
+    flex-direction: column;
     height: 74px;
     align-items: center; justify-content: center;
     border-radius: 20px; background: #3b475c;
@@ -53,11 +57,15 @@ Here's the pointer going to the same button four times. A button that hears it t
 
 ```css
 .wrap {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 232px; height: 74px;
     justify-content: center;
 }
 .hit {
+    display: flex;
+    flex-direction: column;
     height: 74px;
     align-items: center; justify-content: center;
     border-radius: 20px; background: #3b475c;
@@ -66,6 +74,8 @@ Here's the pointer going to the same button four times. A button that hears it t
 .hit:hover { background: #3f8f5f; }
 .hit text { font-size: 22px; font-weight: bold; }
 .over {
+    display: flex;
+    flex-direction: column;
     position: absolute; inset: 0; z-index: 1;
     align-items: flex-end; justify-content: center;
     padding-right: 22px;
@@ -78,11 +88,15 @@ Here's the pointer going to the same button four times. A button that hears it t
 
 ```css
 .wrap {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 232px; height: 74px;
     justify-content: center;
 }
 .hit {
+    display: flex;
+    flex-direction: column;
     height: 74px;
     align-items: center; justify-content: center;
     border-radius: 20px; background: #3b475c;
@@ -91,6 +105,8 @@ Here's the pointer going to the same button four times. A button that hears it t
 .hit:hover { background: #3f8f5f; }
 .hit text { font-size: 22px; font-weight: bold; }
 .over {
+    display: flex;
+    flex-direction: column;
     position: absolute; inset: 0; z-index: 1;
     align-items: flex-end; justify-content: center;
     padding-right: 22px;
@@ -104,11 +120,15 @@ Here's the pointer going to the same button four times. A button that hears it t
 
 ```css
 .wrap {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 232px; height: 74px;
     justify-content: center;
 }
 .hit {
+    display: flex;
+    flex-direction: column;
     height: 74px;
     align-items: center; justify-content: center;
     border-radius: 20px; background: #3b475c;
@@ -139,10 +159,14 @@ Leaving out the background and the captions:
 
 ```css
 .spot {
+    display: flex;
+    flex-direction: column;
     width: 220px; height: 90px;
     align-items: center; justify-content: center;
 }
 .btn {
+    display: flex;
+    flex-direction: column;
     width: 140px; height: 48px;
     align-items: center; justify-content: center;
 }
@@ -228,6 +252,9 @@ Leaving out the background and the captions:
 
 ```css
 .pad {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 130px; height: 90px; min-width: 90px; min-height: 60px;
     align-items: center; justify-content: center;
     border: 2px solid #7f8da5;
@@ -265,6 +292,7 @@ them, even when CSS draws them in another order.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row-reverse;
     reading-flow: flex-visual;
 }

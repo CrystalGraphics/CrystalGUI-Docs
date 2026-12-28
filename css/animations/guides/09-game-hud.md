@@ -1172,6 +1172,7 @@ box("quest", box("tick-box", box("fill")), box("aim", text("aim-words", "Light t
 
 ```css
 .quest {
+    display: flex;
     flex-direction: row;
     align-items: center;
     gap: 9px;

@@ -43,6 +43,8 @@ for (String name : List.of("Feed the wolves", "Clear the den", "Find the amulet"
 
 ```css
 .list {
+    display: flex;
+    flex-direction: column;
     counter-reset: quest;
 }
 

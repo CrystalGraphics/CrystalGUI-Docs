@@ -86,10 +86,14 @@ label, and everything that stands out in it was chosen by that selector:
 
 ```css
 .inv {
+    display: flex;
     width: 190px;
     flex-direction: row; flex-wrap: wrap; gap: 10px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 12px; background: #1d2431;
@@ -115,6 +119,7 @@ label, and everything that stands out in it was chosen by that selector:
 ```css
 .party { display: flex; flex-direction: column; width: 200px; gap: 8px; }
 .p {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
     padding: 8px 14px;
     border-radius: 12px; background: #1d2431;
@@ -127,6 +132,8 @@ label, and everything that stands out in it was chosen by that selector:
 
 ```css
 .chat {
+    display: flex;
+    flex-direction: column;
     width: 220px;
     gap: 8px; align-items: flex-start;
 }

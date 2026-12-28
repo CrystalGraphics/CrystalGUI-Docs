@@ -60,6 +60,8 @@ Blends a whole element with what's behind it.
 
 ```css
 .badge {
+    display: flex;
+    flex-direction: column;
     mix-blend-mode: multiply;
 }
 ```

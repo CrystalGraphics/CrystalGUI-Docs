@@ -23,11 +23,14 @@ Leaving out the background and the captions:
 ```css
 .hold { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .track {
+    display: flex;
     width: 270px; height: 140px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth;
     scroll-duration: 0.3s;
 }
 .slide {
+    display: flex;
+    flex-direction: column;
     width: 270px; height: 140px;
     flex-shrink: 0; scroll-snap-align: start; align-items: center; justify-content: center;
 }
@@ -73,14 +76,21 @@ Same carousel, different dots:
 **A skin picker**
 
 ```css
-.scene { display: flex; flex-direction: column; gap: 12px; }
+.scene {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
 .t {
+    display: flex;
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #1d2431;
 }
 .t::scroll-marker-group { gap: 9px; justify-content: center; }
 .s {
+    display: flex;
+    flex-direction: column;
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
 }
@@ -99,12 +109,19 @@ Same carousel, different dots:
 ```css
 .scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
+    display: flex;
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #4a3f22;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group {
+    display: flex;
+    gap: 9px;
+    justify-content: center;
+}
 .s {
+    display: flex;
+    flex-direction: column;
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
 }
@@ -124,12 +141,19 @@ Same carousel, different dots:
 ```css
 .scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
+    display: flex;
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #2f4a3a;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group {
+    display: flex;
+    gap: 9px;
+    justify-content: center;
+}
 .s {
+    display: flex;
+    flex-direction: column;
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
 }
@@ -148,12 +172,19 @@ Same carousel, different dots:
 ```css
 .scene { display: flex; flex-direction: column; gap: 12px; }
 .t {
+    display: flex;
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #4a2b45;
 }
-.t::scroll-marker-group { gap: 9px; justify-content: center; }
+.t::scroll-marker-group {
+    display: flex;
+    gap: 9px;
+    justify-content: center;
+}
 .s {
+    display: flex;
+    flex-direction: column;
     width: 226px; height: 160px;
     flex-shrink: 0; align-items: center; justify-content: center; scroll-snap-align: start;
 }
@@ -188,6 +219,7 @@ for (String name : List.of("Rex", "Luna", "Fang", "Moss")) {
 
 ```css
 .track {
+    display: flex;
     flex-direction: row;
     width: 270px;
     height: 140px;
@@ -239,6 +271,7 @@ Makes one element to hold the markers of everything inside a scrolling element, 
 }
 
 .track::scroll-marker-group {
+    display: flex;
     gap: 8px;
     justify-content: center;
 }
@@ -262,6 +295,8 @@ Leaving out the background and the captions:
     scroll-duration: 0.3s;
 }
 .slide {
+    display: flex;
+    flex-direction: column;
     width: 270px; height: 140px;
     flex-shrink: 0; scroll-snap-align: start; align-items: center; justify-content: center;
 }
@@ -339,15 +374,19 @@ Leaving out the background and the captions:
 ```css
 .hold { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .track {
+    display: flex;
     width: 270px; height: 140px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth;
     scroll-duration: 0.3s;
 }
 .slide {
+    display: flex;
+    flex-direction: column;
     width: 270px; height: 140px;
     flex-shrink: 0; scroll-snap-align: start; align-items: center; justify-content: center;
 }
 .track::scroll-marker-group {
+    display: flex;
     height: 22px;
     gap: 8px; align-items: center; justify-content: center;
 }
@@ -506,6 +545,7 @@ part on screen is `:target-current`.
 Leaving out the background and the captions:
 
 ```css
+.list, .link { box-sizing: border-box; }
 .list {
     width: 200px; height: 190px;
     border: 2px solid #7f8da5;
@@ -513,6 +553,8 @@ Leaving out the background and the captions:
 .list { height: 230px; }
 .section { flex-shrink: 0; }
 .head {
+    display: flex;
+    flex-direction: column;
     height: 34px;
     flex-shrink: 0; align-items: center; justify-content: center;
 }

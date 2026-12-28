@@ -40,6 +40,9 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/good-morning.css`:
 
 ```css
 .sky {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 24px;

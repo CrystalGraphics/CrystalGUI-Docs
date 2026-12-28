@@ -41,6 +41,9 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/jukebox.css`:
 
 ```css
 .jukebox {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 24px;
@@ -62,11 +65,13 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/jukebox.css`:
 }
 
 .controls {
+    display: flex;
     flex-direction: row;
     gap: 12px;
 }
 
 .control {
+    box-sizing: border-box;
     width: 56px;
     height: 56px;
     padding: 14px;

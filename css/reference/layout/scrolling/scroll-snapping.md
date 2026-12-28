@@ -42,6 +42,8 @@ The same eight lines of CSS, four times. Each turn of the wheel lands on the nex
     border-radius: 22px; background: #1d2431;
 }
 .i {
+    display: flex;
+    flex-direction: column;
     height: 190px;
     flex-shrink: 0; align-items: center; justify-content: center; gap: 6px; scroll-snap-align: start;
 }
@@ -59,6 +61,8 @@ The same eight lines of CSS, four times. Each turn of the wheel lands on the nex
     border-radius: 22px; background: #1d2431;
 }
 .i {
+    display: flex;
+    flex-direction: column;
     height: 190px;
     flex-shrink: 0; align-items: center; justify-content: center; gap: 6px; scroll-snap-align: start;
 }
@@ -76,6 +80,8 @@ The same eight lines of CSS, four times. Each turn of the wheel lands on the nex
     border-radius: 22px; background: #1d2431;
 }
 .i {
+    display: flex;
+    flex-direction: column;
     height: 190px;
     flex-shrink: 0; align-items: center; justify-content: center; gap: 6px; scroll-snap-align: start;
 }
@@ -93,6 +99,8 @@ The same eight lines of CSS, four times. Each turn of the wheel lands on the nex
     border-radius: 22px; background: #1d2431;
 }
 .i {
+    display: flex;
+    flex-direction: column;
     height: 190px;
     flex-shrink: 0; align-items: center; justify-content: center; gap: 6px; scroll-snap-align: start;
 }
@@ -143,6 +151,9 @@ Leaving out the background and the captions:
 
 ```css
 .list {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 220px; height: 120px;
     border: 2px solid #7f8da5;
 }

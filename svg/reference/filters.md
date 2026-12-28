@@ -385,6 +385,9 @@ some text:
 
 ```css
 .sign {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     filter: url(#wobble);
 }
 ```

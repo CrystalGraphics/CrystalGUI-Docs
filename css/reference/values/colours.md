@@ -65,6 +65,9 @@ To give a colour a name of your own and use it in several places, see
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     color: gold;
     background: #2b2118;
     border: 2px solid rgb(201 161 90);
@@ -121,6 +124,8 @@ It takes `light`, `dark`, or `normal`, which gives the choice back to the theme.
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 300px;
     height: 150px;
     padding: 18px;

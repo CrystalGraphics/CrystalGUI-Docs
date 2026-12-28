@@ -29,12 +29,14 @@ close.addClass("close");
 menu.append(close);
 ```
 
-**Every container in CrystalGUI is already a flexbox,** so there's nothing to switch on. Until you say otherwise, it puts its
-elements in a **column**, one under the other, each as wide as the container. Then you change that in CSS:
+**`display: flex` makes a container a flexbox.** Without it, the menu is a plain block, which puts its elements one under
+the other, each as wide as the container, and the other lines below would do nothing. As a flexbox, it lines them up in
+a **row** or in a **column**:
 
 ```css
 .menu {
-    flex-direction: row;       /* side by side */
+    display: flex;             /* a flexbox */
+    flex-direction: row;       /* side by side, which is also where a flexbox starts */
     gap: 10px;                 /* with room between them */
 }
 
@@ -63,12 +65,12 @@ Leaving out the background and the captions:
 
 ### Things you can make
 
-Once you have those three lines, you have most of a game's UI. All four of these are flexbox, and none needs more than a few properties:
+Once you have those lines, you have most of a game's UI. All four of these are flexbox, and none needs more than a few properties:
 
 <p><img src="../../../../images/css/reference/layout/basics/flexbox/make.avif" alt="Four UIs made with flexbox. A pause menu with three buttons stacked. A hotbar of four item slots in a row. A title bar with a back arrow at the left, the word Settings in the middle and a close button at the right. A player row with a fox avatar, the name Efe taking the room, and a green ping at the end" width="880"></p>
 
-- **A pause menu:** a column, which is what you get by default. The buttons stretch to the menu's width by themselves.
-- **A hotbar:** `flex-direction: row` and a `gap`. That's the whole thing.
+- **A pause menu:** `display: flex` and `flex-direction: column`. The buttons stretch to the menu's width by themselves.
+- **A hotbar:** `display: flex` and a `gap`. That's the whole thing.
 - **A title bar:** `justify-content: space-between` puts the first at one end, the last at the other, and the title between them.
 - **A player row:** the name has `flex-grow: 1`, so it takes all the room that's left and pushes the ping to the far end.
 
@@ -80,6 +82,8 @@ Once you have those three lines, you have most of a game's UI. All four of these
 ```css
 .menu { display: flex; flex-direction: column; box-sizing: border-box; width: 230px; gap: 12px; }
 .b {
+    display: flex;
+    flex-direction: column;
     height: 48px;
     align-items: center; justify-content: center;
     border-radius: 12px; background: #3b475c;
@@ -92,11 +96,15 @@ Once you have those three lines, you have most of a game's UI. All four of these
 
 ```css
 .bar {
+    display: flex;
     flex-direction: row; gap: 7px;
     padding: 8px;
     border-radius: 16px; background: #1d2431;
 }
 .slot {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border: 3px solid #3b475c; border-radius: 11px;
@@ -109,6 +117,7 @@ Once you have those three lines, you have most of a game's UI. All four of these
 
 ```css
 .bar {
+    display: flex;
     width: 254px;
     flex-direction: row; align-items: center; justify-content: space-between;
     padding: 9px;
@@ -116,6 +125,8 @@ Once you have those three lines, you have most of a game's UI. All four of these
 }
 .title { font-size: 21px; font-weight: bold; }
 .k {
+    display: flex;
+    flex-direction: column;
     width: 44px; height: 44px;
     align-items: center; justify-content: center;
     border-radius: 11px; background: #3b475c;
@@ -127,12 +138,16 @@ Once you have those three lines, you have most of a game's UI. All four of these
 
 ```css
 .row {
+    display: flex;
+    box-sizing: border-box;
     width: 254px;
     flex-direction: row; align-items: center; gap: 12px;
     padding: 11px;
     border-radius: 18px; background: #1d2431;
 }
 .face {
+    display: flex;
+    flex-direction: column;
     width: 54px; height: 54px;
     align-items: center; justify-content: center;
     border-radius: 50%; background: #b4632f;
@@ -163,14 +178,18 @@ Leaving out the background and the captions:
 
 ```css
 .side {
+    display: flex;
     flex-direction: row; align-items: center; gap: 12px;
 }
 .box { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .r {
+    display: flex;
     width: 200px; height: 120px;
     flex-direction: row; gap: 6px; align-items: flex-start;
 }
 .k {
+    display: flex;
+    flex-direction: column;
     width: 120px; height: 150px;
     gap: 6px; align-items: flex-start;
 }
@@ -198,9 +217,6 @@ settings. If they need to line up in columns **and** rows at the same time, as i
 | an element inside | [flex-grow](#flex-grow), [flex-shrink](#flex-shrink), [flex-basis](#flex-basis), [flex](#flex) | how much of the room it takes |
 | an element inside | [order](#order) | moves it earlier or later in the line |
 
-**If you know CSS from the web:** here a container is already `display: flex`, the line starts as a `column`, and
-elements don't shrink.
-
 ---
 
 ## flex-direction
@@ -209,6 +225,7 @@ Chooses which way the elements inside run.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row;
 }
 ```
@@ -225,6 +242,8 @@ Leaving out the background and the captions:
 ```css
 .a, .b, .c, .d { display: flex; }
 .hold {
+    display: flex;
+    flex-direction: column;
     width: 150px; height: 150px;
     gap: 4px; align-items: flex-start;
 }
@@ -247,7 +266,7 @@ Leaving out the background and the captions:
 
 **How it combines:** it decides what "along" and "across" mean for every other property on this page.
 
-**Default:** `column`. The web starts at `row` · **Inherited:** no · **Animates:** no
+**Default:** `row` · **Inherited:** no · **Animates:** no
 
 **Used in:** [Arrange elements in rows and columns](../../../introduction/06-arrange-elements-in-rows-and-columns.md)
 
@@ -259,6 +278,7 @@ Spreads the elements along the line, using the room that's left over.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
 }
@@ -285,6 +305,8 @@ Leaving out the background and the captions:
 
 /* justify content column */
 .tall {
+    display: flex;
+    flex-direction: column;
     width: 96px; height: 230px;
     align-items: center;
 }
@@ -328,6 +350,7 @@ Lines the elements up across the line.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }
@@ -350,16 +373,20 @@ Leaving out the background and the captions:
 ```css
 .a0, .a1, .a2, .a3, .a4 { display: flex; }
 /* align items */
+.a0, .a1, .a2, .a3, .a4 { flex-direction: column; }
 .a0 { align-items: stretch; }
 .a1 { align-items: flex-start; }
 .a2 { align-items: center; }
 .a3 { align-items: flex-end; }
 .a4 { align-items: baseline; }
 .hold, .loose {
+    display: flex;
     width: 190px; height: 120px;
     flex-direction: row; gap: 6px; justify-content: center;
 }
 .loose {
+    display: flex;
+    box-sizing: border-box;
     align-items: flex-start;
     padding: 4px;
     border: 2px solid #00000000;
@@ -367,6 +394,7 @@ Leaving out the background and the captions:
 
 /* align items column */
 .hold, .loose {
+    display: flex;
     width: 190px; height: 140px;
     flex-direction: column;
     gap: 6px;
@@ -464,6 +492,7 @@ When the elements [wrap](#flex-wrap) onto several lines, spreads those lines acr
 
 ```css
 .grid {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-content: center;
@@ -482,6 +511,7 @@ Leaving out the background and the captions:
 ```css
 .c0, .c1, .c2, .c3, .c4, .c5, .c6 { display: flex; }
 /* align content */
+.c0, .c1, .c2, .c3, .c4, .c5, .c6 { flex-direction: column; }
 .c0 { align-content: flex-start; }
 .c1 { align-content: center; }
 .c2 { align-content: flex-end; }
@@ -490,6 +520,7 @@ Leaving out the background and the captions:
 .c5 { align-content: space-around; }
 .c6 { align-content: space-evenly; }
 .hold {
+    display: flex;
     width: 150px; height: 140px;
     flex-direction: row; flex-wrap: wrap; gap: 4px;
 }
@@ -521,7 +552,7 @@ Leaving out the background and the captions:
 
 **How it combines:** it does nothing with `flex-wrap: nowrap`, which has one line.
 
-**Default:** `flex-start`. The web starts at `stretch` · **Inherited:** no · **Animates:** no
+**Default:** `normal`, which stretches the lines · **Inherited:** no · **Animates:** no
 
 ---
 
@@ -532,6 +563,7 @@ Leaves room between the elements, and none before the first or after the last.
 
 ```css
 .inventory {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 8px;
@@ -555,6 +587,7 @@ Leaving out the background and the captions:
 /* gap axes */
 .pad { border: 2px dashed #7f8da5; padding: 6px; }
 .grid {
+    display: flex;
     width: 260px; height: 104px;
     flex-wrap: wrap; align-content: flex-start; gap: 16px 40px;
 }
@@ -571,6 +604,7 @@ Leaving out the background and the captions:
 
 /* gap */
 .hold {
+    display: flex;
     width: 146px;
     flex-direction: row; flex-wrap: wrap;
 }
@@ -626,6 +660,7 @@ Chooses whether elements that don't fit go onto another line.
 
 ```css
 .inventory {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
 }
@@ -643,6 +678,7 @@ Leaving out the background and the captions:
 ```css
 /* wrap */
 .hold {
+    display: flex;
     width: 196px;
     flex-direction: row; gap: 4px;
 }
@@ -684,6 +720,7 @@ Sets the fewest lines that a container with [flex-wrap](#flex-wrap): `balance` m
 
 ```css
 .inventory {
+    display: flex;
     flex-direction: row;
     flex-wrap: balance;
     flex-line-count: 2;
@@ -735,6 +772,8 @@ Leaving out the background and the captions:
 /* grow numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
@@ -808,7 +847,7 @@ Lets an element get smaller when the line is too short for everything in it.
 
 ```css
 .label {
-    flex-shrink: 1;
+    flex-shrink: 0;
 }
 ```
 
@@ -829,6 +868,8 @@ Leaving out the background and the captions:
 /* shrink numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
@@ -885,10 +926,10 @@ that's `1 × 300` against `1 × 100`, so the first gives up three quarters of th
 | `0` | the element keeps its size, and the line overflows | `flex-shrink: 0` |
 | A number | that many parts of the extra. `2` gives up twice as much as a `1` of the same size | `flex-shrink: 1` |
 
-**How it combines:** an element can shrink narrower than its words, because [min-width](size.md#min-width) starts at
-`0`. Set a `min-width` to give it a floor.
+**How it combines:** an element in a row stops shrinking at the width of its contents, because
+[min-width](size.md#min-width) starts at `auto`. Write `min-width: 0` to let it go narrower than them.
 
-**Default:** `0`. The web starts at `1` · **Inherited:** no · **Animates:** yes
+**Default:** `1` · **Inherited:** no · **Animates:** yes
 
 ---
 
@@ -921,6 +962,8 @@ Leaving out the background and the captions:
 /* basis numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
@@ -1008,6 +1051,8 @@ Leaving out the background and the captions:
 /* flex numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
@@ -1071,14 +1116,14 @@ are equal. With `flex: auto`, *Quest log* stays bigger, because it started bigge
 | two numbers and a size | all three | `flex: 1 0 200px` |
 | `none` | `0`, `0`, `auto` | `flex: none` |
 | `auto` | `1`, `1`, `auto` | `flex: auto` |
-| `initial` | `0`, `0`, `auto`: each of the three goes back to its default value. On the web, the middle one is `1` | `flex: initial` |
+| `initial` | `0`, `1`, `auto`: each of the three goes back to its default value | `flex: initial` |
 
 **The size can go before or after the numbers,** so `flex: 200px 1` is the same as `flex: 1 200px`. After two numbers,
 a size needs a unit, unless it's `0`.
 
 **How it combines:** it sets all three, so `flex: 1` also lets the element shrink.
 
-**Default:** `0 0 auto`. The web starts at `0 1 auto` · **Inherited:** no · **Animates:** yes, as its three properties do
+**Default:** `0 1 auto` · **Inherited:** no · **Animates:** yes, as its three properties do
 
 ---
 

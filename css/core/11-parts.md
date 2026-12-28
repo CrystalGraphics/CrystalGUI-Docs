@@ -111,6 +111,7 @@ checkbox:checked::part(label) { color: #54d98c; }
 }
 .col text { font-size: 22px; font-weight: bold; }
 .hp {
+    box-sizing: border-box;
     width: 230px; height: 26px;
     border: 3px solid #141a26; border-radius: 13px; background: #141a26;
 }
@@ -122,6 +123,7 @@ checkbox:checked::part(label) { color: #54d98c; }
 ```css
 .col { height: 170px; }
 .d {
+    box-sizing: border-box;
     height: 40px;
     padding-left: 14px;
     border-radius: 12px; background: #4b3a73; color: white;

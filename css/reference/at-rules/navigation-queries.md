@@ -92,6 +92,8 @@ Uses the rules inside it only while the app's pages are as its condition says.
 ```css
 @navigation (at: url("/rules")) {
     .board {
+        display: flex;
+        flex-direction: column;
         background: #142012;
     }
 

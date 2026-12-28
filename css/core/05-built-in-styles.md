@@ -57,9 +57,14 @@ slider. The first has no CSS for them at all:
 **A pirate game**
 
 ```css
-.scene { background: #3a2615; }
+.scene {
+    display: flex;
+    flex-direction: column;
+    background: #3a2615;
+}
 .f { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 button {
+    box-sizing: border-box;
     width: 150px; height: 46px;
     border: 3px solid #e0b050; border-radius: 6px; background: #7a4a22; color: #ffe9b8;
     font-size: 22px;
@@ -512,8 +517,8 @@ built-in styles. Their rules are in
 
 | Class | Its built-in CSS | What it does |
 |---|---|---|
-| `row` | `flex-direction: row`, `align-items: center` and `gap: 16px` | puts the elements inside it side by side, lines up their middles, and leaves `16px` between them |
-| `column` | `flex-direction: column` and `gap: 16px` | puts the elements inside it one below another, with `16px` between them |
+| `row` | `display: flex`, `flex-direction: row`, `align-items: center` and `gap: 16px` | puts the elements inside it side by side, lines up their middles, and leaves `16px` between them |
+| `column` | `display: flex`, `flex-direction: column` and `gap: 16px` | puts the elements inside it one below another, with `16px` between them |
 | `spacer` | `flex-grow: 1` | makes the element fill the empty space in its row or column |
 | `label` | a `color` that comes from the theme | gives text the theme's colour for ordinary text |
 

@@ -22,6 +22,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -60,6 +62,8 @@ Any time you've wanted a thin line between two things and ended up adding an emp
 
 ```css
 .c {
+    display: flex;
+    flex-direction: column;
     width: 236px;
     gap: 28px;
     padding: 26px 20px;
@@ -73,11 +77,14 @@ Any time you've wanted a thin line between two things and ended up adding an emp
 
 ```css
 .c {
+    display: flex;
     flex-direction: row; gap: 26px; column-rule: 2px solid #5b6b85; rule-inset: 14px;
     padding: 10px 14px;
     border-radius: 22px; background: #1d2431;
 }
 .t {
+    display: flex;
+    flex-direction: column;
     width: 56px; height: 72px;
     align-items: center; justify-content: center;
 }
@@ -88,6 +95,8 @@ Any time you've wanted a thin line between two things and ended up adding an emp
 
 ```css
 .c {
+    display: flex;
+    flex-direction: column;
     width: 242px;
     gap: 28px;
     padding: 26px 18px;
@@ -198,6 +207,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -253,6 +264,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -301,6 +314,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -359,6 +374,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -414,6 +431,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -465,6 +484,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -528,10 +549,13 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
 .tabs {
+    display: flex;
     flex-direction: row; gap: 24px; rule: 3px solid #ffd257;
 }
 .tab { display: flex; flex-direction: column; height: 120px; justify-content: center; }
@@ -600,6 +624,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }

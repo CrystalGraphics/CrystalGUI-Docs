@@ -27,6 +27,8 @@ All six cards share this:
 
 ```css
 .card {
+    display: flex;
+    box-sizing: border-box;
     width: 280px;
     height: 140px;
     align-items: center;
@@ -61,6 +63,7 @@ All six cards share this:
 
 ```css
 .card {
+    display: flex;
     flex-direction: row;
     gap: 10px;
     background: #22262d;
@@ -77,6 +80,8 @@ All six cards share this:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     align-items: flex-start;
     padding-left: 20px;
     background: url("mymod:textures/gui/lantern.svg") 170px 50% / 220px no-repeat #1b1a38;
@@ -105,6 +110,7 @@ All six cards share this:
 
 ```css
 .row {
+    display: flex;
     flex-direction: row;
     align-items: flex-end;
     gap: 26px;

@@ -26,11 +26,17 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
 .card { height: 330px; }
-.wall { grid-template-columns: 92px 92px 92px; gap: 10px; }
+.wall {
+    display: grid-lanes;
+    grid-template-columns: 92px 92px 92px;
+    gap: 10px;
+}
 ```
 
 </details>
@@ -86,6 +92,8 @@ It's the layout for anything where you don't know how tall each thing will be:
     display: grid-lanes; grid-template-columns: 1fr 1fr; gap: 9px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 14px;
 }
@@ -104,6 +112,8 @@ It's the layout for anything where you don't know how tall each thing will be:
     display: grid-lanes; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 10px;
 }
@@ -124,6 +134,8 @@ It's the layout for anything where you don't know how tall each thing will be:
     display: grid-lanes; grid-template-columns: 1fr 1fr; gap: 9px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     gap: 4px;
     padding: 10px 12px;
     border-radius: 14px; background: #1d2431;
@@ -142,12 +154,15 @@ It's the layout for anything where you don't know how tall each thing will be:
     display: grid-lanes; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     height: 76px;
     align-items: center; justify-content: center;
     border-radius: 14px; background: #1d2431;
 }
 .c text { font-size: 38px; }
 .big {
+    box-sizing: border-box;
     height: 112px;
     grid-column: span 2;
     border: 3px solid #d9a93f; background: #4a3f22;
@@ -226,13 +241,20 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 400px;
     align-items: center; justify-content: center;
 }
 .wall {
     display: grid-lanes; grid-template-columns: 92px 92px 92px; gap: 10px;
 }
-.tile { align-items: center; justify-content: center; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 ```
 
 </details>
@@ -265,13 +287,20 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 400px;
     align-items: center; justify-content: center;
 }
 .wall {
     display: grid-lanes; grid-template-columns: 92px 92px 92px; gap: 10px;
 }
-.tile { align-items: center; justify-content: center; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 ```
 
 </details>
@@ -326,13 +355,20 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 400px;
     align-items: center; justify-content: center;
 }
 .wall {
     display: grid-lanes; grid-template-columns: 92px 92px 92px; gap: 10px;
 }
-.tile { align-items: center; justify-content: center; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 ```
 
 </details>
@@ -380,13 +416,20 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 400px;
     align-items: center; justify-content: center;
 }
 .wall {
     display: grid-lanes; grid-template-columns: 92px 92px 92px; gap: 10px;
 }
-.tile { align-items: center; justify-content: center; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 .card { height: 780px; }
 ```
 
@@ -432,13 +475,20 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 400px;
     align-items: center; justify-content: center;
 }
 .wall {
     display: grid-lanes; grid-template-columns: 92px 92px 92px; gap: 10px;
 }
-.tile { align-items: center; justify-content: center; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 .wall { width: 296px; }
 ```
 

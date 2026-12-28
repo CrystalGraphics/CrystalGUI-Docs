@@ -24,6 +24,7 @@ Leaving out the background and the captions:
 
 ```css
 .list {
+    box-sizing: border-box;
     width: 200px; height: 180px;
     border: 2px solid #7f8da5;
 }
@@ -51,6 +52,7 @@ In each one, `.list` is the `ScrollerView` and `.box` is an ordinary element aro
 
 ```css
 .box {
+    box-sizing: border-box;
     width: 258px;
     padding: 12px;
     border-radius: 18px; background: #1d2431;
@@ -106,6 +108,8 @@ In each one, `.list` is the `ScrollerView` and `.box` is an ordinary element aro
 }
 .list { display: flex; height: 80px; flex-direction: row; }
 .s {
+    display: flex;
+    flex-direction: column;
     width: 66px; height: 66px;
     flex-shrink: 0; align-items: center; justify-content: center;
     margin-right: 8px;
@@ -153,6 +157,7 @@ sideways:
 
 ```css
 .pack {
+    display: flex;
     flex-direction: row;
 }
 ```
@@ -170,6 +175,7 @@ Leaving out the background and the captions:
     border: 2px solid #7f8da5;
 }
 .list {
+    display: flex;
     width: 280px; height: 74px;
     flex-direction: row; align-items: flex-start;
 }
@@ -488,6 +494,7 @@ Leaving out the background and the captions:
 }
 .list { height: 190px; }
 .inner {
+    box-sizing: border-box;
     height: 100px;
     flex-shrink: 0;
     border: 2px solid #d9728f;

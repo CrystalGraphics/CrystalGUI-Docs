@@ -644,6 +644,8 @@ box("board", box("flap", text("old", "L"), text("new", "B")), box("flap", text("
 
 ```css
 .board {
+    display: flex;
+    box-sizing: border-box;
     flex-direction: row;
     gap: 3px;
 }

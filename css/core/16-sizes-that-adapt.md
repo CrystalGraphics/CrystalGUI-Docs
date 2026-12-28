@@ -68,6 +68,8 @@ drag. Each of these is one rule, and it's right at every size:
 .s3 .h { font-size: 50px; }
 .hp { display: flex; flex-direction: row; gap: 6px; }
 .h {
+    display: flex;
+    flex-direction: column;
     width: 1.1em; height: 1.1em;
     align-items: center; justify-content: center;
 }
@@ -79,17 +81,23 @@ drag. Each of these is one rule, and it's right at every size:
 ```css
 .col { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 .bar {
+    display: flex;
     width: 250px;
     flex-direction: row; gap: 10px;
 }
 .small { width: 170px; }
 .find {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: calc(100% - 70px); height: 46px;
     justify-content: center;
     padding: 0 14px;
     border-radius: 12px; background: #141a26;
 }
 .go {
+    display: flex;
+    flex-direction: column;
     width: 60px; height: 46px;
     align-items: center; justify-content: center;
     border-radius: 12px; background: #3f6f8f;
@@ -102,6 +110,9 @@ drag. Each of these is one rule, and it's right at every size:
 ```css
 .col { display: flex; flex-direction: column; gap: 16px; align-items: center; }
 .panel {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 250px;
     align-items: center;
     padding: 12px;
@@ -109,6 +120,8 @@ drag. Each of these is one rule, and it's right at every size:
 }
 .small { width: 120px; }
 .tip {
+    display: flex;
+    flex-direction: column;
     width: min(100%, 170px); height: 46px;
     align-items: center; justify-content: center;
     border-radius: 10px; background: #4b3a73;
@@ -487,6 +500,7 @@ This lesson's mod with every step in it. Only `title.css` changed.
 .night {
     display: flex;
     flex-direction: column;
+    position: relative;
     width: 100%; height: 100%;
     align-items: center; justify-content: center;
     overflow: hidden;

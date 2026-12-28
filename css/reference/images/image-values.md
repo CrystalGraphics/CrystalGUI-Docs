@@ -50,6 +50,7 @@ The two pictures at the top have big cards, on a dark background. Each label is 
 
 ```css
 .card {
+    flex-shrink: 0;
     box-sizing: border-box;
     width: 250px;
     height: 150px;
@@ -350,6 +351,8 @@ is shrunk.
 
 ```css
 .window {
+    display: flex;
+    flex-direction: column;
     width: 220px; height: 154px;
     align-items: center; justify-content: center;
     overflow: hidden;

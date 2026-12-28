@@ -472,6 +472,8 @@ public class GatePage extends UIElement {
 }
 
 .photo {
+    display: flex;
+    flex-direction: column;
     width: 280px;
     height: 160px;
     align-items: center;

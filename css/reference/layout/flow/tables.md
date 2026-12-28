@@ -59,10 +59,11 @@ Three lines of CSS give you the columns. The rest of each of these is colours:
 
 ```css
 .t {
+    flex-shrink: 0;
     display: table;
     border-radius: 14px; background: #1d2431;
 }
-.r { display: table-row; }
+.r { flex-shrink: 0; display: table-row; }
 .c { display: table-cell; padding: 13px 12px; }
 .c text { font-size: 17px; }
 .h .c text { color: #94a3b8; font-size: 14px; }
@@ -137,7 +138,7 @@ caption goes above:
 Leaving out the background and the captions:
 
 ```css
-.pack-row { flex-direction: row; }
+.pack-row { flex-shrink: 0; flex-direction: row; }
 .cell { border: 1px solid #8a6a3a; padding: 3px 6px; }
 ```
 

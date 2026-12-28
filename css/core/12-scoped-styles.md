@@ -75,6 +75,9 @@ own rules for them. All four could be on the screen at once, and none of their r
 
 ```css
 .box {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 210px;
     gap: 8px;
     padding: 14px;
@@ -385,6 +388,7 @@ These three rules are only for the tip, so the tip should be their scope. In `qu
 ```css
 @scope (.tip) {
     :scope {
+        display: flex;
         flex-direction: row;
         align-items: center;
         gap: 8px;

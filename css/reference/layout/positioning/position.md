@@ -17,7 +17,8 @@ queue, and `top`, `right`, `bottom` and `left` put it wherever you like.
 
 ### How it works
 
-Put the badge **inside** the card in Java, then place it against the card's edges in CSS:
+Put the badge **inside** the card in Java. In CSS, give the card `position: relative`, then place the badge against the
+card's edges. Without the card's rule, the badge would be placed against the edges of something further out:
 
 ```java
 UIElement card = new UIElement();          // the container
@@ -31,7 +32,13 @@ card.append(badge);
 ```
 
 ```css
+.card {
+    position: relative;                    /* the badge measures from the card */
+}
 .badge {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute;                    /* out of the line */
     top: -12px;                            /* 12px past the card's top edge */
     right: -12px;                          /* and past its right edge */
@@ -47,10 +54,18 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
     width: 140px; height: 110px;
     align-items: center; justify-content: center;
 }
-.tag { padding: 4px 10px; align-items: center; }
+.tag {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 10px;
+    align-items: center;
+}
 .s1, .s2, .s3 { position: absolute; }
 .s2 { top: 8px; right: 8px; }
 .s3 { top: -12px; right: -12px; }
@@ -60,7 +75,8 @@ Leaving out the background and the captions:
 
 ### Things you can make
 
-Same two ideas every time: it's inside the thing it belongs to, and it's placed against that thing's edges.
+Same two ideas every time: it's inside the thing it belongs to, which has `position: relative`, and it's placed against
+that thing's edges.
 
 <p><img src="../../../../images/css/reference/layout/positioning/position/make.avif" alt="Four UIs made with position. A mail icon with a red 3 hanging off its top right corner. A map window with a round red close button on its corner. A game view with a small minimap in the top right. A game view with a green Saved message pinned to the bottom" width="880"></p>
 
@@ -76,6 +92,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .icon {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 140px; height: 140px;
     align-items: center; justify-content: center;
@@ -83,6 +101,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .e { font-size: 72px; }
 .badge {
+    display: flex;
+    flex-direction: column;
     position: absolute; top: -14px; right: -14px;
     width: 52px; height: 52px;
     align-items: center; justify-content: center;
@@ -95,6 +115,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .win {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 222px; height: 164px;
     align-items: center; justify-content: center;
@@ -102,6 +124,9 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .map { font-size: 96px; }
 .x {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; top: -16px; right: -16px;
     width: 48px; height: 48px;
     align-items: center; justify-content: center;
@@ -114,6 +139,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .game {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 256px; height: 196px;
     align-items: center; justify-content: center;
@@ -121,6 +148,9 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .wolf { font-size: 100px; }
 .mini {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; top: 12px; right: 12px;
     width: 66px; height: 66px;
     align-items: center; justify-content: center;
@@ -133,6 +163,8 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 
 ```css
 .game {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 256px; height: 196px;
     align-items: center; justify-content: center;
@@ -140,6 +172,9 @@ Same two ideas every time: it's inside the thing it belongs to, and it's placed 
 }
 .e { font-size: 96px; }
 .toast {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     position: absolute; left: 14px; right: 14px; bottom: 14px;
     align-items: center;
     padding: 12px;
@@ -179,6 +214,10 @@ Leaving out the background and the captions:
 
 ```css
 .hold {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
     width: 146px; height: 150px;
     gap: 4px;
     padding: 4px;
@@ -204,14 +243,14 @@ Leaving out the background and the captions:
 
 **How it combines:**
 
-- **An absolute element is placed against its own container,** the element it's directly inside. If that container is
-  `static`, it's placed against the nearest one further up that isn't. On the web that happens more often, because
-  every element there starts out `static`.
+- **An absolute element is placed against the nearest container that isn't `static`.** Every element starts out
+  `static`, so give the one you mean `position: relative`. It doesn't move, and its absolute elements now measure from
+  its edges.
 - An absolute element is only as big as its contents, unless you set its size or two opposite edges.
 - <a id="position-scheme"></a>**`position` sets two properties:** this one, and `position-scheme`, which remembers
   whether you wrote `static`, `sticky` or `fixed`, and is `none` for the others. Write `position`, never `position-scheme`.
 
-**Default:** `relative`. The web starts at `static` · **Inherited:** no · **Animates:** no
+**Default:** `static` · **Inherited:** no · **Animates:** no
 
 ### fixed
 
@@ -236,11 +275,13 @@ Leaving out the background and the captions:
 
 ```css
 .screen {
+    box-sizing: border-box;
     width: 260px; height: 230px;
     padding: 14px;
     transform: translate(0px, 0px);
 }
 .list {
+    box-sizing: border-box;
     width: 170px; height: 150px;
     border: 2px solid #7f8da5;
 }
@@ -262,7 +303,7 @@ Leaving out the background and the captions:
   [transform](../../motion/transforms.md), [filter](../../images/filters.md) or [backdrop-filter](../../images/filters.md) is
   what the edges are measured from, as on the web. That's how each panel above stands in for a screen.
 - **An element that both clips and has a [z-index](stacking.md#z-index)** still cuts it. That's different from the web.
-- **With no edge named,** it goes to the top left. On the web it stays where it would have been.
+- **With no edge named,** it stays where it would have been.
 
 ### sticky
 
@@ -306,6 +347,8 @@ Leaving out the background and the captions:
 .list { height: 230px; }
 .section { flex-shrink: 0; }
 .head {
+    display: flex;
+    flex-direction: column;
     height: 34px;
     flex-shrink: 0; align-items: center; justify-content: center;
 }
@@ -358,9 +401,17 @@ Leaving out the background and the captions:
 
 ```css
 /* edges */
-.room { width: 520px; height: 240px; }
+.room {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 520px;
+    height: 240px;
+}
 .chip, .rule, .size { position: absolute; }
 .chip {
+    display: flex;
+    flex-direction: column;
     width: 210px; height: 40px;
     align-items: center; justify-content: center;
 }
@@ -389,10 +440,14 @@ Leaving out the background and the captions:
 
 /* offsets */
 .card {
+    display: flex;
+    flex-direction: column;
     width: 150px; height: 110px;
     align-items: center; justify-content: center;
 }
 .badge {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     align-items: center; justify-content: center;
     padding: 4px 10px;
@@ -415,6 +470,10 @@ Leaving out the background and the captions:
 
 /* nudge */
 .yard {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
     width: 150px; height: 100px;
     padding: 0;
 }
@@ -424,6 +483,9 @@ Leaving out the background and the captions:
     border: 2px dashed #cbd5e1;
 }
 .mover {
+    display: flex;
+    flex-direction: column;
+    position: relative;
     align-items: center; justify-content: center;
     margin-left: 45px; margin-top: 31px;
     opacity: 0.9;
@@ -493,6 +555,9 @@ Leaving out the background and the captions:
 
 ```css
 .loot {
+    display: flex;
+    flex-direction: column;
+    position: relative;
     width: 290px; height: 140px;
     align-items: center; justify-content: center;
 }
