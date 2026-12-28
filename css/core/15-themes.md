@@ -53,7 +53,6 @@ belongs to another team. This is one shop with one stylesheet, in four themes. T
 .scene {
     display: flex;
     flex-direction: column;
-    box-sizing: border-box;
     background: var(--surface-panel);
 }
 .box { display: flex; flex-direction: column; width: 220px; gap: 10px; }

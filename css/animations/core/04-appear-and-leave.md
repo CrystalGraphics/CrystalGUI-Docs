@@ -105,7 +105,6 @@ Save it, and send one. **Nothing's different, and that's right.** It had no look
 ```css
 @starting-style {
     .note {
-        box-sizing: border-box;
         translate: 340px 0;
         opacity: 0;
     }

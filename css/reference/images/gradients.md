@@ -376,8 +376,6 @@ Nyan Cat:
 
 ```css
 .card {
-    display: flex;
-    flex-direction: column;
     width: 150px;
     height: 90px;
     overlay: url("mymod:textures/gui/nyan-cat.webp");

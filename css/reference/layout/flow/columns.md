@@ -38,7 +38,7 @@ Leaving out the background and the captions:
 ```css
 /* column count */
 .list { display: flex; flex-direction: column; width: 212px; }
-.head { box-sizing: border-box; padding: 3px 2px; }
+.head { padding: 3px 2px; }
 
 /* story */
 .card {

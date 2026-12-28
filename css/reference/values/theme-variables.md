@@ -272,9 +272,6 @@ where those two would go:
 
 ```css
 .drawer {
-    display: flex;
-    flex-direction: column;
-    box-sizing: border-box;
     transform: translateX(10px);
     transition: transform var(--motion-move);
 }

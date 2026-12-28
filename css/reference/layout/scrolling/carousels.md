@@ -77,7 +77,6 @@ Same carousel, different dots:
 
 ```css
 .scene {
-    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     gap: 12px;

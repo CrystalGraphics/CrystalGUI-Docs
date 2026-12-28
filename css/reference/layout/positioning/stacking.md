@@ -52,9 +52,6 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
 }
 .c text { font-size: 54px; }
 .a {
-    display: flex;
-    flex-direction: column;
-    box-sizing: border-box;
     left: 6px;
     background: #4a6a8a;
 }
@@ -187,8 +184,6 @@ Leaving out the background and the captions:
 .deck {
     display: flex;
     flex-direction: column;
-    box-sizing: border-box;
-    position: relative;
     width: 150px; height: 130px;
     isolation: isolate;
 }

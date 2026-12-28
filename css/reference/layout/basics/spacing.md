@@ -181,8 +181,6 @@ Leaving out the background and the captions:
 .b { padding: 12px; }
 .c { padding: 36px; }
 .d {
-    display: flex;
-    flex-direction: column;
     padding: 8px 40px;
 }
 .e { padding: 4px 16px 40px 48px; }

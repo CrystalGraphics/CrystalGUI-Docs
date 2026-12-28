@@ -26,7 +26,6 @@ Each label is the CSS that's different in that card. Each card has this CSS too:
 
 ```css
 .card {
-    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     width: 76px;
