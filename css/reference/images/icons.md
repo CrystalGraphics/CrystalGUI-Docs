@@ -324,7 +324,7 @@ and `config`, which use the element's `color`.
 | <img src="../../../images/css/reference/images/icons/files-python.avif" alt="Two snakes, one blue and one yellow" width="96"> | `crystalgui:files/python` | two snakes, one blue and one yellow | `.py` |
 | <img src="../../../images/css/reference/images/icons/files-c.avif" alt="A C in a purple hexagon" width="96"> | `crystalgui:files/c` | a *C* in a purple hexagon | `.c`, `.cpp`, `.h` and `.cs` |
 | <img src="../../../images/css/reference/images/icons/files-shader.avif" alt="A wheel of every colour" width="48"> | `crystalgui:files/shader` | a wheel of every colour | `.shader` and `.glsl` |
-| <img src="../../../images/css/reference/images/icons/files-shadergraph.avif" alt="A page with every colour of the rainbow, and a white C and gem on it" width="48"> | `crystalgui:files/shadergraph` | a page with every colour of the rainbow, and a white C and gem on it | `.shadergraph`, which CrystalGUI's shader graph editor makes |
+| <img src="../../../images/css/reference/images/icons/files-shadergraph.avif" alt="A page that blends from green and yellow to blue and pink, with a white C and gem on it" width="48"> | `crystalgui:files/shadergraph` | a page that blends from green and yellow to blue and pink, with a white C and gem on it | `.shadergraph`, which CrystalGUI's shader graph editor makes |
 | <img src="../../../images/css/reference/images/icons/files-cgui.avif" alt="A green and purple page with a C and a pink gem on it" width="48"> | `crystalgui:files/cgui` | a green and purple page with a C and a pink gem on it | `.cgui`, which CrystalGUI's UI Builder makes |
 
 ---
