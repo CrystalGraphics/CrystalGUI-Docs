@@ -23,6 +23,8 @@ In each card, the brown element is `.who`, and the element that follows it has t
 
 ```css
 .stage {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
 }
@@ -86,6 +88,7 @@ text {
 .badge {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     position-area: top right;
     margin: 0 0 -10px -12px;
     min-width: 28px;
@@ -252,6 +255,7 @@ Leaving out the background and the captions:
     display: flex;
     flex-direction: column;
     position: absolute; top: 110px;
+    box-sizing: border-box;
     width: 110px; height: 52px;
     align-items: center; justify-content: center;
 }
@@ -810,6 +814,7 @@ Leaving out the text, the colours of everything but the line, and the round corn
     display: flex;
     flex-direction: column;
     position: absolute;
+    box-sizing: border-box;
     left: 60px;
     width: 210px;
     height: 34px;

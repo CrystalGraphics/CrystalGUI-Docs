@@ -367,6 +367,7 @@ These are the files you changed. The rest are the same as in the mod you started
 
 .large {
     position: relative;
+    box-sizing: border-box;
     width: 340px;
     height: 290px;
 }

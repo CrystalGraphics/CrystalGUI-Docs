@@ -164,6 +164,7 @@ inventory.append(items);
 
 ```css
 .inventory {
+    box-sizing: border-box;
     container-type: inline-size;
 }
 

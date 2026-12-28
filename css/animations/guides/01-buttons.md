@@ -441,6 +441,7 @@ box("listen", box("ring"), box("disc"))
 
 .ring, .disc {
     position: absolute;
+    box-sizing: border-box;
     left: 0;
     top: 0;
     width: 52px;

@@ -101,10 +101,11 @@ is one `@apply` line:
     border: 4px solid color-mix(in srgb, var(--c) 45%, white);
     background: radial-gradient(circle at 35% 30%, white, var(--c) 45%, color-mix(in srgb, var(--c) 40%, black));
 }
-.row { display: flex; flex-direction: row; gap: 10px; }
+.row { box-sizing: border-box; display: flex; flex-direction: row; gap: 10px; }
 .o {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     width: 80px; height: 80px;
     align-items: center; justify-content: center;
     border-radius: 40px;

@@ -41,10 +41,13 @@ guide, and change its classes and id to match your own elements.
 Put the styles in `src/main/resources/assets/mymod/ui/styles/daily-reward.css`:
 
 ```css
+* {
+    box-sizing: border-box;             /* a width or height includes the padding and the border */
+}
+
 .card {
     display: flex;
     flex-direction: column;
-    box-sizing: border-box;
     width: 300px;
     margin: auto;
     padding: 20px;
@@ -62,7 +65,6 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/daily-reward.css`:
 }
 
 .item {
-    box-sizing: border-box;
     width: 64px;
     height: 64px;
     padding: 14px;
@@ -72,7 +74,6 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/daily-reward.css`:
 }
 
 .tip {
-    box-sizing: border-box;
     width: 100%;
     padding: 8px 12px;
     border-left: 4px solid #c9a15a;     /* a line on the left side only */

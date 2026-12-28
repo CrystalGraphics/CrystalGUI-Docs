@@ -577,6 +577,7 @@ The rules in each card, in order:
 .s {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     background: #4a7fc0;
 }
 

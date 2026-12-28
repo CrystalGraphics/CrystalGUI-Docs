@@ -35,7 +35,7 @@ The last one, which has everything the other three have:
     padding: 4px 26px;
     border-radius: 14px; background: var(--shop);
 }
-.offer { display: flex; flex-direction: column; box-sizing: border-box;
+.offer { position: relative; display: flex; flex-direction: column; box-sizing: border-box;
     --shop: #6fdc8c; border: 3px solid var(--shop); }
 .cost { color: var(--shop); }
 .buy text { color: #1d2431; font-weight: bold; }

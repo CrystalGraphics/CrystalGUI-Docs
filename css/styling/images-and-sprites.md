@@ -46,10 +46,13 @@ guide, and change its classes and id to match your own elements.
 Put the styles in `src/main/resources/assets/mymod/ui/styles/treasure-map.css`:
 
 ```css
+* {
+    box-sizing: border-box;          /* a width or height includes the padding and the border */
+}
+
 .map {
     display: flex;
     flex-direction: column;
-    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 36px;
@@ -65,7 +68,6 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/treasure-map.css`:
 }
 
 .treasure {
-    box-sizing: border-box;
     width: 72px;
     height: 72px;
     padding: 4px;
@@ -74,7 +76,6 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/treasure-map.css`:
 }
 
 #dig {
-    box-sizing: border-box;
     width: 160px;
     height: 40px;
     padding: 4px 4px 8px;

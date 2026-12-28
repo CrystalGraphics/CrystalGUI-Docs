@@ -52,6 +52,7 @@ the button itself, so [::part(label)](core/11-parts.md) chooses them.
     background: url(mymod:textures/gui/cottage.png) center / cover;
 }
 .name {
+    box-sizing: border-box;
     grid-area: name;
     margin-left: 14px;
     color: #14213d; font-size: 17px; font-weight: bold;

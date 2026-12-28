@@ -68,23 +68,24 @@ quest.append(amount);
 quest.append(new UIText(" before nightfall."));
 ```
 
-With no CSS, the three pieces are in a column, one under the other, as the elements in any container are. **One line of
-CSS makes them a sentence: give the container `display: block`.** Then style the piece that should stand out:
+With no CSS, the three pieces are on three lines, because a `UIText` is a block, as a paragraph is on a web page.
+**One line of CSS makes them a sentence: `display: inline` on the pieces.** Then style the piece that should stand out:
 
 ```css
-.quest {
-    display: block;
+.quest text {
+    display: inline;
 }
 
 .amount {
+    box-sizing: border-box;
     flex-shrink: 0;
     color: #5fbf4a;
     font-weight: bold;
 }
 ```
 
-You never have to tell a `UIText` that it's inline. Text next to other text in a `display: block` container joins it by
-itself.
+Every `UIText` that should join a sentence needs `display: inline`. A rule such as `.quest text` gives it to all of them
+at once.
 
 ### Things you can make
 
@@ -92,7 +93,7 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
 
 <p><img src="../../../../images/css/reference/layout/flow/inline-and-floats/make.avif" alt="Four UIs made with inline text and floats. A chat line with Steve in blue saying he found 12 diamonds in green. A villager's speech with their portrait floated to the left and the text wrapping round it. A hint saying press E to open your bag, with E drawn as a key. A parchment lore page with a dragon floated to the right of its story" width="880"></p>
 
-- **A chat line:** the name, the message and the item are three `UIText`s in one `display: block` container.
+- **A chat line:** the name, the message and the item are three inline `UIText`s in one container.
 - **NPC dialogue:** the portrait has `float: left`, so the lines start beside it and come back to full width under it.
 - **A key hint:** the key is `inline-block`: it sits in the sentence like a word, but has its own size and border.
 - **A lore page:** `float: right` on the picture, and the story does the rest.
@@ -129,7 +130,7 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
     padding: 14px;
     border-radius: 16px; background: #1d2431;
 }
-.p text { font-size: 17px; white-space: normal; }
+.p text { display: inline; font-size: 17px; white-space: normal; }
 .face {
     display: flex;
     flex-direction: column;
@@ -150,7 +151,7 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
     padding: 18px;
     border-radius: 16px; background: #1d2431;
 }
-.p text { font-size: 21px; white-space: normal; }
+.p text { display: inline; font-size: 21px; white-space: normal; }
 .key {
     display: inline-block;
     padding: 6px 12px;
@@ -168,6 +169,7 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
     border-radius: 10px; background: #f0e2bf;
 }
 .p text {
+    display: inline;
     color: #4a3a1c;
     font-size: 16px; white-space: normal;
 }
@@ -192,7 +194,7 @@ toolbar, use [flexbox](../basics/flexbox.md), which can space them and line them
 
 | Set it on | Property | What it does |
 |---|---|---|
-| the container | [display](#display-block-on-the-container): `block` | makes the text inside it one paragraph |
+| the container | [display](#display-block-on-the-container): `block` | makes the inline pieces inside it one paragraph |
 | a piece | [display](#display-inline): `inline` | an element of yours joins the paragraph, words and all |
 | a piece | [display](#display-inline-block): `inline-block` | an element of yours sits in the paragraph as one piece |
 | a piece | [float](#float) | takes the element to one side, with the text going round it |
@@ -202,18 +204,17 @@ toolbar, use [flexbox](../basics/flexbox.md), which can space them and line them
 
 ## display: block on the container
 
-A container becomes a paragraph when its own `display` is `block`. [display](../basics/display-and-visibility.md#display) starts as
-`flex`, so this is always a line you write.
+A container lays its inline pieces out as a paragraph when its own `display` is `block`.
+[display](../basics/display-and-visibility.md#display) starts as `block`, so you only write it over another value.
 
 What's inside then sorts itself:
 
 | Directly inside the container | What it does |
 |---|---|
-| a `UIText` with no `display` set | joins the paragraph |
-| an element with `display: inline` | joins the paragraph, with the text inside it |
+| a `UIText` or an element with `display: inline` | joins the paragraph, with the text inside it |
 | an element with `display: inline-block` | sits in the paragraph as one piece |
 | an element with a [float](#float) | goes to one side of the paragraph |
-| any other element, such as a panel | takes a line of its own. Text before it is one paragraph, and text after it is another |
+| anything else, such as a panel or a `UIText` with no `display` set | takes a line of its own. Text before it is one paragraph, and text after it is another |
 
 **Each piece keeps its own** [color](../../text/effects.md#color), [font-family](../../text/fonts.md#font-family),
 [font-weight](../../text/fonts.md#font-weight), [font-style](../../text/fonts.md#font-style) and
@@ -239,7 +240,7 @@ Leaving out the background and the captions:
     width: 352px; height: 220px;
     align-items: center; justify-content: center;
 }
-.quest { display: block; }
+.quest text { display: inline; }
 ```
 
 </details>
@@ -271,6 +272,10 @@ hint.append(new UIText(" until your helmet is on."));
     width: 260px;
 }
 
+.hint text {
+    display: inline;
+}
+
 .warning {
     box-sizing: border-box;
     flex-shrink: 0;
@@ -300,7 +305,8 @@ Leaving out the background and the captions:
     width: 352px; height: 240px;
     align-items: center; justify-content: center;
 }
-.hint { display: block; width: 260px; }
+.hint { width: 260px; }
+.hint text { display: inline; }
 .warning { padding: 0px 4px; }
 ```
 
@@ -317,7 +323,7 @@ Leaving out the background and the captions:
 - **Its [width](../basics/size.md#width) and [height](../basics/size.md#height) do nothing,** because it's as big as its words. To give it a
   size, use [inline-block](#display-inline-block).
 
-**Default:** a `UIText` is inline by itself. Any other element isn't, until you write this · **Inherited:** no ·
+**Default:** no element is inline until you write it · **Inherited:** no ·
 **Animates:** no
 
 ---
@@ -339,8 +345,8 @@ hint.append(new UIText(" to open your inventory."));
 ```
 
 ```css
-.hint {
-    display: block;
+.hint text {
+    display: inline;
 }
 
 .key {
@@ -371,7 +377,8 @@ Leaving out the background and the captions:
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
-.hint { display: block; width: 290px; }
+.hint { width: 290px; }
+.hint text { display: inline; }
 ```
 
 </details>
@@ -404,8 +411,11 @@ entry.append(new UIText(story));
 
 ```css
 .entry {
-    display: block;
     width: 260px;
+}
+
+.entry text {
+    display: inline;
 }
 
 .portrait {
@@ -478,7 +488,8 @@ Leaving out the background and the captions:
     width: 352px; height: 240px;
     align-items: center; justify-content: center;
 }
-.note { box-sizing: border-box; display: block; width: 300px; }
+.note { box-sizing: border-box; width: 300px; }
+.note text { display: inline; }
 .portrait {
     width: 48px; height: 48px;
     float: left;

@@ -79,10 +79,12 @@ Same carousel, different dots:
 .scene {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     gap: 12px;
 }
 .t {
     display: flex;
+    box-sizing: border-box;
     width: 226px; height: 160px;
     flex-direction: row; overflow: hidden; scroll-snap-type: x mandatory; scroll-marker-group: after;
     border-radius: 20px; background: #1d2431;

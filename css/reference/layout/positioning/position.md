@@ -412,6 +412,7 @@ Leaving out the background and the captions:
 .chip {
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
     width: 210px; height: 40px;
     align-items: center; justify-content: center;
 }
@@ -426,10 +427,12 @@ Leaving out the background and the captions:
     width: 80px; height: 2px;
 }
 .v2 {
+    box-sizing: border-box;
     left: 430px; bottom: 0;
     width: 2px; height: 30px;
 }
 .h2 {
+    box-sizing: border-box;
     right: 0; bottom: 50px;
     width: 60px; height: 2px;
 }
