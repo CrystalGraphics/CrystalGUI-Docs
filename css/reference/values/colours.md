@@ -124,6 +124,8 @@ It takes `light`, `dark`, or `normal`, which gives the choice back to the theme.
 
 ```css
 .panel {
+    display: flex;
+    flex-direction: column;
     width: 300px;
     height: 150px;
     padding: 18px;

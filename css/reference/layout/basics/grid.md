@@ -24,7 +24,10 @@ to the next. A grid lines them up:
 Leaving out the background and the captions:
 
 ```css
-.hold { width: 330px; gap: 6px; }
+.hold {
+    width: 330px;
+    gap: 6px;
+}
 .fx { display: flex; flex-direction: row; flex-wrap: wrap; }
 .gd { display: grid; grid-template-columns: repeat(3, 1fr); }
 ```
@@ -85,6 +88,8 @@ Here's that inventory, and three more:
     gap: 7px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 10px; background: #1d2431;
 }
@@ -298,7 +303,10 @@ Leaving out the background and the captions:
 /* auto widths */
 .w0 { grid-template-columns: auto auto; }
 .w1 { grid-template-columns: auto 1fr; }
-.w2 { justify-content: start; grid-template-columns: auto auto; }
+.w2 {
+    justify-content: start;
+    grid-template-columns: auto auto;
+}
 .w3 { grid-template-columns: min-content min-content; }
 .w4 { grid-template-columns: max-content max-content; }
 ```
@@ -853,6 +861,8 @@ shares both, so the four slots inside it line up with the rest of the bag:
     border: 3px solid #d9a93f; border-radius: 14px;
 }
 .s {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 11px; background: #1d2431;
 }
@@ -887,7 +897,7 @@ These go on top of the shop's CSS at the start of this section:
 
 ```css
 /* row-gap: 24px on the offers */
-.offer { row-gap: 24px; }
+.offer { display: grid; row-gap: 24px; }
 
 /* a fourth element, and only three rows */
 .more {

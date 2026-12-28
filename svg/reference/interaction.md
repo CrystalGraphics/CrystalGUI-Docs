@@ -257,6 +257,8 @@ public final class MapPage extends UIElement {
 
 ```css
 .map-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -355,6 +357,8 @@ public final class ForecastPage extends UIElement {
 
 ```css
 .forecast-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -444,6 +448,8 @@ public final class CurvePage extends UIElement {
 
 ```css
 .curve-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -591,6 +597,8 @@ public final class SignPage extends UIElement {
 
 ```css
 .sign-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;

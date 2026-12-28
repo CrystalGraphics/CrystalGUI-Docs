@@ -440,6 +440,7 @@ Six buttons need more room than one. In `buttons.css`, make them smaller. Change
 
 ```css
 .tool {
+    box-sizing: border-box;
     width: 96px;
     height: 96px;
     border: 1px solid #434a57;
@@ -448,6 +449,7 @@ Six buttons need more room than one. In `buttons.css`, make them smaller. Change
 }
 
 .tool svg {
+    box-sizing: border-box;
     width: 62px;
     height: 62px;
 }

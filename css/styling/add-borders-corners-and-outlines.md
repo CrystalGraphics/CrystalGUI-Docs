@@ -42,6 +42,9 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/daily-reward.css`:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 300px;
     margin: auto;
     padding: 20px;
@@ -59,6 +62,7 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/daily-reward.css`:
 }
 
 .item {
+    box-sizing: border-box;
     width: 64px;
     height: 64px;
     padding: 14px;
@@ -68,6 +72,7 @@ Put the styles in `src/main/resources/assets/mymod/ui/styles/daily-reward.css`:
 }
 
 .tip {
+    box-sizing: border-box;
     width: 100%;
     padding: 8px 12px;
     border-left: 4px solid #c9a15a;     /* a line on the left side only */
@@ -397,6 +402,7 @@ past the card's round ones. To stop that, add `overflow: hidden` to the card:
 }
 
 .title {
+    box-sizing: border-box;
     width: 100%;
     padding: 12px 20px;
     text-align: center;

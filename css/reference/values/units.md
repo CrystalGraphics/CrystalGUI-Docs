@@ -476,6 +476,7 @@ Each card is a `.sky` with its elements in it, as well as the CSS in its label:
 .strip:nth-child(4n + 3) { background: #4d96ff; }
 
 .town {
+    display: flex;
     flex-direction: row;
     align-items: flex-end;
 }

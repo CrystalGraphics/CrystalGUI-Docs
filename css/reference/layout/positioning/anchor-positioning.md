@@ -310,6 +310,8 @@ Leaving out the background and the captions:
     width: 330px; height: 180px;
 }
 .btn {
+    display: flex;
+    flex-direction: column;
     position: absolute; top: 110px;
     width: 110px; height: 52px;
     align-items: center; justify-content: center;
@@ -461,6 +463,8 @@ Leaving out the background and the captions:
     width: 100%; height: 100%;
 }
 .who {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 110px;
     width: 110px; height: 52px;
     align-items: center; justify-content: center;
@@ -562,6 +566,8 @@ Leaving out the background and the captions:
     width: 100%; height: 100%;
 }
 .who {
+    display: flex;
+    flex-direction: column;
     position: absolute; left: 110px; top: 164px;
     width: 110px; height: 46px;
     align-items: center; justify-content: center;
@@ -643,6 +649,8 @@ Leaving out the background and the captions:
 
 ```css
 .field {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 330px; height: 250px;
     justify-content: center;
@@ -711,6 +719,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 150px; height: 120px;
     align-items: center; justify-content: flex-end;
     padding-bottom: 12px;
@@ -914,6 +924,8 @@ Leaving out the text, the backgrounds and the button's round corners:
     anchor-name: --sort;
 }
 .menu {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     position-anchor: --sort; position-area: bottom;
     margin-top: 8px; padding: 10px; gap: 6px;

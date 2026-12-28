@@ -181,6 +181,8 @@ while the pointer is on the card:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 140px;
     height: 80px;
     align-items: center;

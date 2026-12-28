@@ -172,6 +172,8 @@ Once text can change style halfway through a sentence, a lot of game UI opens up
     font-size: 16px; white-space: normal;
 }
 .pic {
+    display: flex;
+    flex-direction: column;
     width: 92px; height: 92px;
     float: right; align-items: center; justify-content: center;
     margin: 0 0 6px 12px;
@@ -232,6 +234,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 220px;
     align-items: center; justify-content: center;
 }
@@ -291,6 +295,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 240px;
     align-items: center; justify-content: center;
 }
@@ -360,6 +366,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 200px;
     align-items: center; justify-content: center;
 }
@@ -465,6 +473,8 @@ Leaving out the background and the captions:
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 352px; height: 240px;
     align-items: center; justify-content: center;
 }

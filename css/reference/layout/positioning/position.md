@@ -101,6 +101,8 @@ that thing's edges.
 }
 .e { font-size: 72px; }
 .badge {
+    display: flex;
+    flex-direction: column;
     position: absolute; top: -14px; right: -14px;
     width: 52px; height: 52px;
     align-items: center; justify-content: center;
@@ -161,6 +163,8 @@ that thing's edges.
 
 ```css
 .game {
+    display: flex;
+    flex-direction: column;
     position: relative;
     width: 256px; height: 196px;
     align-items: center; justify-content: center;
@@ -299,7 +303,7 @@ Leaving out the background and the captions:
   [transform](../../motion/transforms.md), [filter](../../images/filters.md) or [backdrop-filter](../../images/filters.md) is
   what the edges are measured from, as on the web. That's how each panel above stands in for a screen.
 - **An element that both clips and has a [z-index](stacking.md#z-index)** still cuts it. That's different from the web.
-- **With no edge named,** it goes to the top left. On the web it stays where it would have been.
+- **With no edge named,** it stays where it would have been.
 
 ### sticky
 
@@ -436,10 +440,14 @@ Leaving out the background and the captions:
 
 /* offsets */
 .card {
+    display: flex;
+    flex-direction: column;
     width: 150px; height: 110px;
     align-items: center; justify-content: center;
 }
 .badge {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     align-items: center; justify-content: center;
     padding: 4px 10px;

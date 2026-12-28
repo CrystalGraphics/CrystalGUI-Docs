@@ -258,6 +258,8 @@ public final class CompassPage extends UIElement {
 
 ```css
 .compass-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -289,6 +291,7 @@ public final class CompassPage extends UIElement {
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 10px;
 }
@@ -354,6 +357,8 @@ public final class PricesPage extends UIElement {
 
 ```css
 .prices-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -497,6 +502,8 @@ public final class AtlasPage extends UIElement {
 
 ```css
 .atlas-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -511,6 +518,7 @@ public final class AtlasPage extends UIElement {
 }
 
 .buttons {
+    display: flex;
     flex-direction: row;
     gap: 10px;
 }
@@ -584,6 +592,8 @@ public final class LightsPage extends UIElement {
 
 ```css
 .lights-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -680,6 +690,8 @@ public final class NotePage extends UIElement {
 
 ```css
 .note-page {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     align-items: center;
@@ -699,6 +711,8 @@ public final class NotePage extends UIElement {
 }
 
 .note foreignobject {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 10px;

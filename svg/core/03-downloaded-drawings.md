@@ -488,6 +488,7 @@ These are the files you changed. The rest are the same as in the mod you started
 }
 
 .page {
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     width: 100%;

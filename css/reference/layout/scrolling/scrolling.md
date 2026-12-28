@@ -157,6 +157,7 @@ sideways:
 
 ```css
 .pack {
+    display: flex;
     flex-direction: row;
 }
 ```
@@ -174,6 +175,7 @@ Leaving out the background and the captions:
     border: 2px solid #7f8da5;
 }
 .list {
+    display: flex;
     width: 280px; height: 74px;
     flex-direction: row; align-items: flex-start;
 }

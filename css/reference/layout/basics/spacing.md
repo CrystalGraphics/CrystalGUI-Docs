@@ -62,6 +62,8 @@ Here's one quest card, four times. The elements and the colours never change. On
 .title { font-size: 21px; font-weight: bold; }
 .body { color: #aab6cb; font-size: 17px; }
 .btn {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     border-radius: 12px; background: #3f8f5f;
 }
@@ -71,6 +73,8 @@ Here's one quest card, four times. The elements and the colours never change. On
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 232px;
     gap: 12px;
     padding: 18px;
@@ -79,6 +83,8 @@ Here's one quest card, four times. The elements and the colours never change. On
 .title { font-size: 21px; font-weight: bold; }
 .body { color: #aab6cb; font-size: 17px; }
 .btn {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     border-radius: 12px; background: #3f8f5f;
 }
@@ -88,6 +94,8 @@ Here's one quest card, four times. The elements and the colours never change. On
 
 ```css
 .card {
+    display: flex;
+    flex-direction: column;
     width: 232px;
     gap: 10px;
     padding: 18px;
@@ -96,6 +104,8 @@ Here's one quest card, four times. The elements and the colours never change. On
 .title { font-size: 21px; font-weight: bold; }
 .body { color: #aab6cb; font-size: 17px; }
 .btn {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     margin-top: 14px; padding: 10px;
     border-radius: 12px; background: #3f8f5f;
@@ -427,6 +437,8 @@ Leaving out the background and the captions:
 
 ```css
 .inner {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     padding: 6px 10px;
 }
@@ -471,6 +483,8 @@ Leaving out the background and the captions:
 
 ```css
 .inner {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     padding: 6px 10px;
 }
@@ -515,6 +529,8 @@ Leaving out the background and the captions:
 
 ```css
 .inner {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     padding: 6px 10px;
 }
@@ -557,6 +573,8 @@ Leaving out the background and the captions:
 
 ```css
 .inner {
+    display: flex;
+    flex-direction: column;
     align-items: center; justify-content: center;
     padding: 6px 10px;
 }

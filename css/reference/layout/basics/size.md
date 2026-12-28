@@ -699,6 +699,8 @@ Leaving out the background and the captions:
 ```css
 /* zoom */
 .card {
+    display: flex;
+    flex-direction: column;
     width: 80px; height: 40px;
     align-items: center; justify-content: center;
 }

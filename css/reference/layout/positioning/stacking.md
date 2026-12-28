@@ -105,6 +105,8 @@ A surprising amount of nice-looking UI is just things overlapping in the right o
     border-radius: 18px; background: #1d2431;
 }
 .b {
+    display: flex;
+    flex-direction: column;
     height: 42px;
     align-items: center; justify-content: center;
     border-radius: 11px; background: #3b475c;
@@ -188,6 +190,8 @@ Leaving out the background and the captions:
     isolation: isolate;
 }
 .c {
+    display: flex;
+    flex-direction: column;
     position: absolute;
     width: 74px; height: 74px;
     align-items: center; justify-content: center;
@@ -263,8 +267,15 @@ Leaving out the background and the captions:
     align-items: flex-start;
     padding: 6px 10px;
 }
-.a { left: 10px; top: 14px; }
+.a {
+    display: flex;
+    flex-direction: column;
+    left: 10px;
+    top: 14px;
+}
 .b {
+    display: flex;
+    flex-direction: column;
     left: 66px; top: 46px; z-index: 2;
     align-items: flex-end; justify-content: flex-end;
 }
@@ -343,6 +354,8 @@ Leaving out the background and the captions:
     align-items: center; justify-content: center;
 }
 .tray {
+    display: flex;
+    flex-direction: column;
     width: 160px; height: 90px;
     align-items: center; justify-content: center;
 }

@@ -70,7 +70,7 @@ Once you have those lines, you have most of a game's UI. All four of these are f
 <p><img src="../../../../images/css/reference/layout/basics/flexbox/make.avif" alt="Four UIs made with flexbox. A pause menu with three buttons stacked. A hotbar of four item slots in a row. A title bar with a back arrow at the left, the word Settings in the middle and a close button at the right. A player row with a fox avatar, the name Efe taking the room, and a green ping at the end" width="880"></p>
 
 - **A pause menu:** `display: flex` and `flex-direction: column`. The buttons stretch to the menu's width by themselves.
-- **A hotbar:** `flex-direction: row` and a `gap`. That's the whole thing.
+- **A hotbar:** `display: flex` and a `gap`. That's the whole thing.
 - **A title bar:** `justify-content: space-between` puts the first at one end, the last at the other, and the title between them.
 - **A player row:** the name has `flex-grow: 1`, so it takes all the room that's left and pushes the ping to the far end.
 
@@ -82,6 +82,8 @@ Once you have those lines, you have most of a game's UI. All four of these are f
 ```css
 .menu { display: flex; flex-direction: column; box-sizing: border-box; width: 230px; gap: 12px; }
 .b {
+    display: flex;
+    flex-direction: column;
     height: 48px;
     align-items: center; justify-content: center;
     border-radius: 12px; background: #3b475c;
@@ -94,6 +96,7 @@ Once you have those lines, you have most of a game's UI. All four of these are f
 
 ```css
 .bar {
+    display: flex;
     flex-direction: row; gap: 7px;
     padding: 8px;
     border-radius: 16px; background: #1d2431;
@@ -114,6 +117,7 @@ Once you have those lines, you have most of a game's UI. All four of these are f
 
 ```css
 .bar {
+    display: flex;
     width: 254px;
     flex-direction: row; align-items: center; justify-content: space-between;
     padding: 9px;
@@ -184,6 +188,8 @@ Leaving out the background and the captions:
     flex-direction: row; gap: 6px; align-items: flex-start;
 }
 .k {
+    display: flex;
+    flex-direction: column;
     width: 120px; height: 150px;
     gap: 6px; align-items: flex-start;
 }
@@ -219,6 +225,7 @@ Chooses which way the elements inside run.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row;
 }
 ```
@@ -235,6 +242,8 @@ Leaving out the background and the captions:
 ```css
 .a, .b, .c, .d { display: flex; }
 .hold {
+    display: flex;
+    flex-direction: column;
     width: 150px; height: 150px;
     gap: 4px; align-items: flex-start;
 }
@@ -269,6 +278,7 @@ Spreads the elements along the line, using the room that's left over.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
 }
@@ -340,6 +350,7 @@ Lines the elements up across the line.
 
 ```css
 .toolbar {
+    display: flex;
     flex-direction: row;
     align-items: center;
 }
@@ -369,6 +380,7 @@ Leaving out the background and the captions:
 .a3 { align-items: flex-end; }
 .a4 { align-items: baseline; }
 .hold, .loose {
+    display: flex;
     width: 190px; height: 120px;
     flex-direction: row; gap: 6px; justify-content: center;
 }
@@ -382,6 +394,7 @@ Leaving out the background and the captions:
 
 /* align items column */
 .hold, .loose {
+    display: flex;
     width: 190px; height: 140px;
     flex-direction: column;
     gap: 6px;
@@ -507,6 +520,7 @@ Leaving out the background and the captions:
 .c5 { align-content: space-around; }
 .c6 { align-content: space-evenly; }
 .hold {
+    display: flex;
     width: 150px; height: 140px;
     flex-direction: row; flex-wrap: wrap; gap: 4px;
 }
@@ -549,6 +563,7 @@ Leaves room between the elements, and none before the first or after the last.
 
 ```css
 .inventory {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 8px;
@@ -572,6 +587,7 @@ Leaving out the background and the captions:
 /* gap axes */
 .pad { border: 2px dashed #7f8da5; padding: 6px; }
 .grid {
+    display: flex;
     width: 260px; height: 104px;
     flex-wrap: wrap; align-content: flex-start; gap: 16px 40px;
 }
@@ -588,6 +604,7 @@ Leaving out the background and the captions:
 
 /* gap */
 .hold {
+    display: flex;
     width: 146px;
     flex-direction: row; flex-wrap: wrap;
 }
@@ -643,6 +660,7 @@ Chooses whether elements that don't fit go onto another line.
 
 ```css
 .inventory {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
 }
@@ -660,6 +678,7 @@ Leaving out the background and the captions:
 ```css
 /* wrap */
 .hold {
+    display: flex;
     width: 196px;
     flex-direction: row; gap: 4px;
 }
@@ -701,6 +720,7 @@ Sets the fewest lines that a container with [flex-wrap](#flex-wrap): `balance` m
 
 ```css
 .inventory {
+    display: flex;
     flex-direction: row;
     flex-wrap: balance;
     flex-line-count: 2;
@@ -848,6 +868,8 @@ Leaving out the background and the captions:
 /* shrink numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
@@ -940,6 +962,8 @@ Leaving out the background and the captions:
 /* basis numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
@@ -1027,6 +1051,8 @@ Leaving out the background and the captions:
 /* flex numbers */
 .bar { display: flex; flex-direction: row; }
 .spare {
+    display: flex;
+    flex-direction: column;
     width: 300px; height: 42px;
     align-items: center; justify-content: center;
 }
