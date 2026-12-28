@@ -46,7 +46,8 @@ The next picture shows it on a property that is.)
 | `revert` | CrystalGUI's default CSS rules, called built-in styles, as if your own stylesheets hadn't set it | `padding: revert` |
 
 `color` is inherited, so `unset` takes the container's value there. Here the panel's text is gold, and a rule makes the
-text inside it tomato red. Each card adds one more line for the text's colour:
+text inside it tomato red. Each card adds one more line for the text's colour. `color` starts black, so the `initial` card has a pale
+panel behind it, to make it readable:
 
 ```css
 .scene {
@@ -59,10 +60,10 @@ text inside it tomato red. Each card adds one more line for the text's colour:
 }
 ```
 
-<p><img src="../../../images/css/reference/values/inherit-initial-unset-revert/color.avif" alt="Four teal panels with the words Wolf den. With color tomato, they're tomato red. With inherit, gold, from the panel. With initial, white, color's own default value. With unset, gold again, because color is inherited" width="880"></p>
+<p><img src="../../../images/css/reference/values/inherit-initial-unset-revert/color.avif" alt="Four teal panels with the words Wolf den. With color tomato, they're tomato red. With inherit, gold, from the panel. With initial, black, color's own default value, on a pale panel so you can read it. With unset, gold again, because color is inherited" width="880"></p>
 
-`revert` gives gold here too: CrystalGUI's built-in styles don't set a colour for text, so without your rule it inherits
-the panel's.
+`revert` gives gold here too: CrystalGUI's built-in styles don't set a colour on the text itself, so
+without your rule it inherits the panel's.
 
 - **`initial` gives CrystalGUI's default, which sometimes differs from a web browser's.** For example,
   `font-family: initial` is CrystalGUI's own font, not a browser's.

@@ -500,8 +500,11 @@ in a window, the built-in styles make the page as tall as the window. Choosing a
 effect. If you choose a taller one, the page is taller than the window.
 
 **Not every property has a built-in style.** If neither your rules nor the built-in ones set a property, the element
-inherits its value or uses the property's **default value**. The property's entry says which. For example, text is white
-when no rule gives it a colour, and it doesn't inherit one.
+inherits its value or uses the property's **default value**. The property's entry says which. For example, an element has
+no padding until a rule gives it some.
+
+**Text starts white** because of a built-in rule: it sets `color: white` on the root element, and everything inside
+inherits it. In a window, text starts with your theme's text colour instead.
 
 **Most built-in colours come from the theme,** like the buttons' greys. That's the player's theme, unless you give your
 app, or part of it, [a theme of its own](15-themes.md). The built-in colours for item

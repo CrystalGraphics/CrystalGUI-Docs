@@ -412,12 +412,14 @@ also what `currentcolor` means, on this element and everything that inherits it.
 the text and the shadows, unless they have their own colour. It also changes borders and outlines on the element that
 use `currentcolor`.
 
+- **Text in your app still starts white,** because CrystalGUI's built-in styles set `color: white` on the root element, and
+  everything inherits it. Inside a window, text starts with your theme's text colour instead.
 - **Buttons, dropdowns, tabs, text boxes, the code editor, dialogs, popovers and menus** have a `color` from the built-in
   styles, so they don't inherit one. Put the colour on them, or on the text inside them.
 - **In a theme**, use `color: var(--fg)` to get the theme's text colour. [The general theme
   variables](../values/theme-variables.md) lists the others.
 
-**Default:** `#FFFFFF`, which is white, even in a light theme · **Inherited:** yes · **Animates:** yes
+**Default:** `#000000`, which is black · **Inherited:** yes · **Animates:** yes
 
 **Used in:** [Write your first rules](../../introduction/03-write-your-first-rules.md) · [Choose colours and
 sizes](../../introduction/04-choose-colours-and-sizes.md) · [Inheritance: pass styles down to what's inside](../../core/07-inheritance.md)
