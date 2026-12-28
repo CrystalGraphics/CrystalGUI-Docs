@@ -214,7 +214,7 @@ Makes a container lay the elements inside it out in lanes. The lanes themselves 
 | `grid-lanes` | the container is laid out in lanes | `display: grid-lanes` |
 | `inline-grid-lanes` | the same, for a container that sits in a [paragraph](../flow/inline-and-floats.md) | `display: inline-grid-lanes` |
 
-**Default:** [display](display-and-visibility.md#display) starts as `flex` · **Inherited:** no · **Animates:** no
+**Default:** [display](display-and-visibility.md#display) starts as `block` · **Inherited:** no · **Animates:** no
 
 ### A card in more than one lane
 
