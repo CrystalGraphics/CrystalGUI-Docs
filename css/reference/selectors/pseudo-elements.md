@@ -20,7 +20,7 @@ Each of these cards holds one piece of text. The dollar sign, the star, the arro
 |---|---|
 | [::before and ::after](#before-and-after) | text or a small box added before or after what an element holds |
 | [::placeholder](#placeholder) | the hint an empty text box shows |
-| [::selection](#selection) | the part of a text box's text that's selected |
+| [::selection](#selection) | the text a player has selected |
 | [::backdrop](#backdrop) | the sheet that dims everything behind a modal dialog |
 
 Two others have their own pages: [::part() styles the parts an element is made from](../../core/11-parts.md),
@@ -238,11 +238,12 @@ textfield::placeholder {
 
 ## ::selection
 
-Colours the text a player has selected in a text box, and the band behind it.
+Colours the text a player has selected, in a text box or anywhere else that
+[user-select](../text/text-boxes.md#user-select) lets them select it.
 
 The built-in look, then a gold band with dark letters:
 
-<p><img src="../../../images/css/reference/selectors/pseudo-elements/selection.avif" alt="Two dark text boxes with the words Feed the wolves selected. In the first, white letters sit on a green band. In the second, dark letters sit on a gold band" width="560"></p>
+<p><img src="../../../images/css/reference/selectors/pseudo-elements/selection.avif" alt="Two dark text boxes with the words Feed the wolves selected. In the first, white letters sit on a blue band. In the second, dark letters sit on a gold band" width="560"></p>
 
 ```css
 textfield::selection {
@@ -253,11 +254,18 @@ textfield::selection {
 
 **It takes**
 
-| Property | What it colours | Try |
+| Property | What it changes | Try |
 |---|---|---|
-| [background-color](../images/backgrounds.md#background-color) | the band. Without it, the band has the colour in [selection-color](../text/text-boxes.md#selection-color) | `background-color: #c0392baa` |
-| [color](../text/effects.md#color) | the selected letters. Without it, they keep their own | `color: white` |
+| [background-color](../images/backgrounds.md#background-color) | the band behind the selected letters | `background-color: #c0392baa` |
+| [color](../text/effects.md#color) | the selected letters | `color: white` |
+| [text-shadow](../text/effects.md#text-shadow) | adds a shadow to the selected letters. Its blur is left out | `text-shadow: 2px 2px black` |
+| [text-decoration](../text/lines-and-wrapping.md#text-decoration-line) | draws a line under, over or through them | `text-decoration: underline` |
 
+- **With no rule, the band has the theme's selection colour,** and turns grey while the window is behind another.
+- **Set the two colours together.** A rule that sets `color` and no `background-color` gives the letters no band.
+- **A rule also reaches the text inside the element,** so `.quest-note::selection` colours all the selected text in the
+  note.
+- **A text box only takes `background-color` and `color`.**
 - **At the moment, the code editor doesn't use `::selection`.**
 
 **Used in:** no guides at the moment

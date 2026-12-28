@@ -154,7 +154,6 @@ text inside it:
 | `text-offset` | `text-offset: 0px 1px;` | moves text right, then down, without moving its element. A negative length moves it the other way. If you only write one length, it only moves right or left |
 | `caret-color` | `caret-color: gold;` | in a `TextField`, sets the colour of the line that shows where players are typing |
 | `caret-width` | `caret-width: 2px;` | sets how thick that line is |
-| `selection-color` | `selection-color: #d9a93f80;` | in a `TextField`, sets the colour behind the text that players select. The `80` makes it see-through |
 | `cursor` | `cursor: pointer;` | changes the mouse pointer while it's over the element |
 
 **All the other properties aren't inherited**, including sizes, `padding`, `margin`, borders, backgrounds, `opacity` and

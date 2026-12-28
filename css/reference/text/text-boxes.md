@@ -1,6 +1,6 @@
 ---
 title: Text boxes: the caret and selection
-description: Every value for how a text box shows where players are typing, and the text they've selected.
+description: Every value for how a text box shows where players are typing, and for what text players can select.
 sidebar_position: 5
 kind: reference
 ---
@@ -9,7 +9,7 @@ kind: reference
 
 <!-- remake: python tools/studio/studio.py take css/reference/text/text-boxes -->
 
-These properties choose how a text box shows where players are typing.
+These properties choose how a text box shows where players are typing, and which text players can select.
 
 **They change three kinds of text:**
 
@@ -18,7 +18,7 @@ These properties choose how a text box shows where players are typing.
 - **The text players type in a text box** (`TextField`, type `textfield`).
 - **The text in the code editor** (`TextEditor`, type `texteditor`).
 
-**They're inherited.** So you can put them on a container, and all the text inside it uses them.
+**All of them but [user-select](#user-select) are inherited.** So you can put them on a container, and all the text inside it uses them.
 [Inheritance: pass styles down to what's inside](../../core/07-inheritance.md)
 explains how that works.
 
@@ -28,7 +28,7 @@ has no caret and no selection:
 
 | Properties | `UIText` | Text box | Code editor |
 |---|---|---|---|
-| [caret-color](#caret-color), [selection-color](#selection-color) | – | yes | no |
+| [caret-color](#caret-color) | – | yes | no |
 | [caret-width](#caret-width), [caret-shape](#caret-shape) | – | yes | yes |
 
 <details>
@@ -60,9 +60,9 @@ textfield {
 | [caret-animation](#caret-animation) | stops the caret blinking |
 | [caret](#caret) | sets its colour, shape and blinking at once |
 | [field-sizing](#field-sizing) | makes a text box as wide as its text, or a set width |
-| [selection-color](#selection-color) | sets the colour behind the text players select |
-| [user-select](#user-select) | sets what players can select with the mouse |
+| [user-select](#user-select) | sets which text players can select and copy |
 
+- **The colours of selected text** come from [::selection](../selectors/pseudo-elements.md#selection).
 - **`currentcolor`** means the element's own [color](effects.md#color).
 
 For lengths and colours, see [Units](../values/units.md) and [Colours](../values/colours.md).
@@ -274,47 +274,39 @@ its container, so you only see this in a row or with [align-self](../layout/basi
 
 ---
 
-### selection-color
+### user-select
 
-Sets the colour behind the text that players select in a text box.
+Sets which text players can select with the mouse, and then copy.
 
-All the words selected, behind the default see-through green, then see-through gold:
+**In an app, players can't select text until you say so.** CrystalGUI's default CSS rules set `user-select: none` on the
+whole app, so dragging over a label or a button does nothing. **Text boxes, web and Markdown pages, and the text in SVG
+pictures can be selected already.**
 
-<p><img src="../../../images/css/reference/text/text-boxes/selection-color.avif" alt="Two dark text boxes with a blue edge and the words Feed the wolves. Behind the words is a green background in the first, and a gold one in the second" width="560"></p>
+The same drag, from one label to the next:
+
+<p><img src="../../../images/css/reference/text/text-boxes/user-select-text.avif" alt="Two dark panels, each with the lines Wolf den and Feed the wolves before dark. In the first, the drag has put a coloured background behind words on both lines. In the second, neither line has one" width="560"></p>
 
 ```css
-textfield {
-    selection-color: #d9a93f80;
+.quest-note {
+    user-select: text;
 }
 ```
 
-This puts see-through gold behind the selected letters. The `80` at the end makes it see-through.
+`.quest-note` is a panel your Java made, with the two labels in it:
 
-**Values**
+```java
+UIElement note = new UIElement();
+note.addClass("quest-note");
+note.append(new UIText("Wolf den"));
+note.append(new UIText("Feed the wolves before dark"));
+```
 
-| Value | What it does | Try |
-|---|---|---|
-| A colour | colours the space behind the selected letters. A see-through one lets the text box's background show through | `selection-color: #3c8527` |
+Players can now drag across the note, double click a word, click three times for a paragraph, and copy it with Ctrl+C or
+the right-click menu. With the keys, Ctrl+A takes all the text they can select there, and Shift with the arrows, Home or End moves the end of
+the selection.
 
-**How it combines:** only the space behind the letters changes. **The selected letters keep their own [color](effects.md#color).** The
-selection only shows while the text box has focus, which means it gets the player's key presses.
-
-- **Web CSS's `::selection` works too:** `textfield::selection { background-color: #d9a93f80; }` does the same, and
-  wins over `selection-color`. At the moment, `::selection` can't change the selected letters' colour.
-- **At the moment, the code editor doesn't use `selection-color`.** It draws its selection in its own colour.
-
-**Default:** `#3C852780`, a see-through green · **Inherited:** yes · **Animates:** yes
-
-
-**Used in:** no guides at the moment
-
----
-
-### user-select
-
-Sets what players can select with the mouse in a text box.
-
-The same drag, from the middle of the words to their start, with each value:
+**In a text box, the value changes what a drag or a click takes.** The same drag, from the middle of the words to their
+start:
 
 <p><img src="../../../images/css/reference/text/text-boxes/user-select.avif" alt="Three dark text boxes with the words Feed the wolves after the same drag. With auto, the words the mouse crossed have a coloured background. With all, every word has it. With none, no word does, and a thin line stands where the drag began" width="560"></p>
 
@@ -330,17 +322,19 @@ One click selects the whole code, so players can copy it.
 
 | Value | What it does | Try |
 |---|---|---|
-| `auto` | players can drag across any part of the text, and double click a word | `user-select: auto` |
-| `all` | a click selects all of it | `user-select: all` |
-| `none` | a click puts the caret there, and dragging selects nothing | `user-select: none` |
-| `text`, `contain` | the same as `auto` | `user-select: text` |
+| `text` | players can select it. A drag can start in it and run on into other text they can select | `user-select: text` |
+| `contain` | players can select it, and a drag that starts inside it stays inside it | `user-select: contain` |
+| `all` | one click selects the whole element | `user-select: all` |
+| `none` | dragging over it selects nothing. In a text box, a click still puts the caret there | `user-select: none` |
+| `auto` | `all` or `none` if the element around it has that value, and `text` if not | `user-select: auto` |
 
 **How it combines:**
 
-- **Keys still select** with `none`, such as Shift with an arrow, so players can still copy.
-- **It only changes text boxes.** Players can't select the text of a `UIText`.
+- **A text box isn't stopped by the app's `none`.** Players can select what they type unless you set `none` on the box or
+  on something around it.
+- **Keys still select in a text box with `none`,** such as Shift with an arrow, so players can still copy.
 
-**Default:** `auto` · **Inherited:** yes · **Animates:** no
+**Default:** `auto` · **Inherited:** no · **Animates:** no
 
 **Used in:** no guides at the moment
 

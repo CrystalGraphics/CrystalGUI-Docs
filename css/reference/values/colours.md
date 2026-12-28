@@ -387,8 +387,7 @@ uses `currentcolor`, it uses its **own** `color`, not its parent's.
 - `drop-shadow()` in [filter](../images/filters.md#filter)
 - [color](../text/effects.md#color), where it means the colour the element would inherit
 - [background](../images/backgrounds.md#background), [background-color](../images/backgrounds.md#background-color),
-  [background-tint](../images/backgrounds.md#background-tint), [overlay-tint](../images/overlays.md#overlay-tint) and
-  [selection-color](../text/text-boxes.md#selection-color)
+  [background-tint](../images/backgrounds.md#background-tint) and [overlay-tint](../images/overlays.md#overlay-tint)
 
 Other properties don't, such as a gradient's colours. In `@keyframes` and in a style set from Java, it's black on the
 properties in the last two lines.
