@@ -745,5 +745,5 @@ Leaving out the background and the captions:
 **How it combines:** it's inherited, so a rule on a window colours the bars of every `ScrollerView` inside. The thumb
 keeps its colour while players point at it or drag it.
 
-**Default:** `auto` · **Inherited:** yes · **Animates:** no
+**Default:** `auto` · **Inherited:** yes · **Animates:** yes
 
