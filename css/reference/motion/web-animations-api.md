@@ -132,7 +132,7 @@ shows where it began until you `play()` or `cancel()` it.
 | `playbackRate()` | how fast it runs. `1` is normal |
 | `playbackRate(2)` | runs it twice as fast, from where it is. A negative number runs it backwards, and `0` holds it still while it still counts as running |
 | `updatePlaybackRate(2)` | the same from the next frame. Until then, `playbackRate()` gives the old speed |
-| `overallProgress()` | how far through it is, from `0` to `1`. `null` if it repeats for ever |
+| `overallProgress()` | how far through it is, from `0` to `1`. It stays at `0` if it repeats for ever |
 
 **To line two animations up,** give the second one the first one's start: `ring.ready().thenRun(() -> glow.startTime(ring.startTime()))`.
 
