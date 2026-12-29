@@ -130,9 +130,9 @@ shows where it began until you `play()` or `cancel()` it.
 | `startTime()` | when it started, on the document's clock. `null` while it's paused, or waiting to start |
 | `startTime(ms)` | runs it as if it had started then. `startTime(null)` holds it |
 | `playbackRate()` | how fast it runs. `1` is normal |
-| `playbackRate(2)` | runs it twice as fast, from where it is. A negative number runs it backwards. `0` throws `IllegalArgumentException`: use `pause()` |
+| `playbackRate(2)` | runs it twice as fast, from where it is. A negative number runs it backwards, and `0` holds it still while it still counts as running |
 | `updatePlaybackRate(2)` | the same from the next frame. Until then, `playbackRate()` gives the old speed |
-| `overallProgress()` | how far through it is, from `0` to `1`. `null` if it repeats for ever |
+| `overallProgress()` | how far through it is, from `0` to `1`. It stays at `0` if it repeats for ever |
 
 **To line two animations up,** give the second one the first one's start: `ring.ready().thenRun(() -> glow.startTime(ring.startTime()))`.
 
@@ -329,12 +329,12 @@ What happens when the element already has a value of its own. Here, the CSS move
 | Name | What it is |
 |---|---|
 | `localTime()` | how far into the animation you are |
-| `progress()` | how far through this play, from `0` to `1` |
+| `progress()` | how far through this play, from `0` to `1`, after its direction and easing |
 | `currentIteration()` | which play it's on. The first is `0` |
 | `activeDuration()` | how long all its plays take, without the delays |
 | `endTime()` | the same with the delays |
 
-`localTime()` is `null` until it plays, and `progress()` and `currentIteration()` until its delay is over. It's a `Computed`.
+`localTime()` is `null` until it plays. `progress()` and `currentIteration()` are also `null` while the animation shows nothing, such as during a delay without a backwards fill. It's a `Computed`.
 
 ---
 

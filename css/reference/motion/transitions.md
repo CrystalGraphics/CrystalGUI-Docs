@@ -577,6 +577,8 @@ panel.onTransition.connect(event -> {
 
 - **A transition turned around** is cancelled and a new one runs from where the value is now, so you get `CANCEL`, then `RUN`.
 - **A transition with no delay** sends `RUN` and `START` together.
+- **`event.elapsedTime()`** is how far into its duration the transition is, in milliseconds, not counting its delay:
+  `0` as it starts, the whole duration as it ends, and at a `CANCEL` how far it had got.
 
 To hold a transition, seek it, or cancel it, see the [Web Animations API](web-animations-api.md): a transition is an
 `Animation` there.

@@ -86,7 +86,7 @@ look at the letters alone: `[rarity*="ar"]` takes *Crown* too, because *legendar
 - **Add an `i` to ignore capital letters,** as in `[rarity="rare" i]`, which also chooses `Rare`.
 - **The value is compared as text.** A `Boolean` is `true` or `false`, and an `enum` constant such as `VERY_RARE` is
   written `very-rare`.
-- **For a class or an id, write `.name` or `#name`.** `[class]` and `[id]` aren't accepted.
+- **For a class or an id, `.name` or `#name` is shorter.** `[class]` and `[id]` work too.
 - **An attribute your Java never declared** is chosen by no selector.
 - **It counts as much as a class** when two rules disagree: see
   [the cascade](../../core/06-cascade.md).

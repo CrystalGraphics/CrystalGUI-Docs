@@ -1228,12 +1228,16 @@ toast.onAnimation.connect(event -> {
 an animation is taken away before it finishes, such as when its class is removed, or when its element leaves the document.
 One that has finished is not cancelled.
 
+`event.elapsedTime()` is how far into the animation the event happens, in milliseconds, not counting its delay. It's `0` as
+the animation starts, its whole length as it ends, and at a `CANCEL`, how far it had got.
+
 If an element only has to fade out before it goes, as here, there's a shorter way:
 [Let an element finish leaving](#let-an-element-finish-leaving).
 
 An animation on `::view-transition-group(card)` or one of the other [view transition](view-transitions.md) pseudo-elements
 tells the element the transition runs on, and `event.pseudoElement()` says which, such as `::view-transition-old(card)`.
 It is `null` for an animation on the element itself.
+Animations on an element's `::before`, `::after` and `::marker` are heard on the element the same way.
 
 To play, pause, seek or cancel an animation, or to start one from Java, see the [Web Animations API](web-animations-api.md).
 
