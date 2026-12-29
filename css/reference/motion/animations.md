@@ -1237,6 +1237,7 @@ If an element only has to fade out before it goes, as here, there's a shorter wa
 An animation on `::view-transition-group(card)` or one of the other [view transition](view-transitions.md) pseudo-elements
 tells the element the transition runs on, and `event.pseudoElement()` says which, such as `::view-transition-old(card)`.
 It is `null` for an animation on the element itself.
+Animations on an element's `::before`, `::after` and `::marker` are heard on the element the same way.
 
 To play, pause, seek or cancel an animation, or to start one from Java, see the [Web Animations API](web-animations-api.md).
 
