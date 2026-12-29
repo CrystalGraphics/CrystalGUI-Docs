@@ -21,6 +21,23 @@
     initial-value: 0%;
 }
 
+/* Every element is a column measured to its border, unless a rule below says otherwise */
+:where(.desk, .desk *) {
+    box-sizing: border-box;
+    position: relative;
+    flex-shrink: 0;
+}
+
+:where(.desk, .desk element) {
+    display: flex;
+    flex-direction: column;
+}
+
+:where(.desk, .desk element, .desk text) {
+    min-width: 0;
+    min-height: 0;
+}
+
 /* Every colour is written once, for the day and for the night. `color-scheme` picks the side */
 .desk {
     color-scheme: light;

@@ -32,6 +32,23 @@
     initial-value: 0px;
 }
 
+/* Every element is a column measured to its border, unless a rule below says otherwise */
+:where(.page, .page *) {
+    box-sizing: border-box;
+    position: relative;
+    flex-shrink: 0;
+}
+
+:where(.page, .page element) {
+    display: flex;
+    flex-direction: column;
+}
+
+:where(.page, .page element, .page text, .page scrollerview) {
+    min-width: 0;
+    min-height: 0;
+}
+
 .page {
     position: relative;
     container-type: size;

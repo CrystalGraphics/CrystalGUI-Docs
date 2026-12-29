@@ -17,6 +17,23 @@
     src: url("afterglow:ui/fonts/TiltNeon.ttf");
 }
 
+/* Every element is a column measured to its border, unless a rule below says otherwise */
+:where(.editor, .editor *) {
+    box-sizing: border-box;
+    position: relative;
+    flex-shrink: 0;
+}
+
+:where(.editor, .editor element) {
+    display: flex;
+    flex-direction: column;
+}
+
+:where(.editor, .editor element, .editor text) {
+    min-width: 0;
+    min-height: 0;
+}
+
 .editor {
     position: relative;
     width: 100%;
