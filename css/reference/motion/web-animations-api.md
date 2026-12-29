@@ -329,12 +329,12 @@ What happens when the element already has a value of its own. Here, the CSS move
 | Name | What it is |
 |---|---|
 | `localTime()` | how far into the animation you are |
-| `progress()` | how far through this play, from `0` to `1` |
+| `progress()` | how far through this play, from `0` to `1`, after its direction and easing |
 | `currentIteration()` | which play it's on. The first is `0` |
 | `activeDuration()` | how long all its plays take, without the delays |
 | `endTime()` | the same with the delays |
 
-`localTime()` is `null` until it plays, and `progress()` and `currentIteration()` until its delay is over. It's a `Computed`.
+`localTime()` is `null` until it plays. `progress()` and `currentIteration()` are also `null` while the animation shows nothing, such as during a delay without a backwards fill. It's a `Computed`.
 
 ---
 
