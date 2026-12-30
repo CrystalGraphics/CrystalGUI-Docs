@@ -235,6 +235,8 @@ one. You write the same name for both, and CrystalGUI chooses.
 | <img src="../../../images/css/reference/images/icons/actions-fold.avif" alt="A small arrow that points down" width="48"> | `crystalgui:actions/fold` | a small arrow that points down | fold a block of code |
 | <img src="../../../images/css/reference/images/icons/actions-unfold.avif" alt="A small arrow that points right" width="48"> | `crystalgui:actions/unfold` | a small arrow that points right | unfold it |
 | <img src="../../../images/css/reference/images/icons/actions-fit.avif" alt="A frame with two corners inside" width="48"> | `crystalgui:actions/fit` | a frame with two corners inside | fit a picture into view |
+| <img src="../../../images/css/reference/images/icons/actions-full-screen.avif" alt="Four corners that point out" width="48"> | `crystalgui:actions/full-screen` | four corners that point out | fill the screen |
+| <img src="../../../images/css/reference/images/icons/actions-exit-full-screen.avif" alt="Four corners that point in" width="48"> | `crystalgui:actions/exit-full-screen` | four corners that point in | leave full screen |
 | <img src="../../../images/css/reference/images/icons/actions-actual-size.avif" alt="The ratio 1:1" width="48"> | `crystalgui:actions/actual-size` | the ratio 1:1 | show a picture at its own size |
 | <img src="../../../images/css/reference/images/icons/actions-zoom-in.avif" alt="A plus in a circle" width="48"> | `crystalgui:actions/zoom-in` | a plus in a circle | zoom in |
 | <img src="../../../images/css/reference/images/icons/actions-zoom-out.avif" alt="A minus in a circle" width="48"> | `crystalgui:actions/zoom-out` | a minus in a circle | zoom out |
@@ -270,6 +272,8 @@ one. You write the same name for both, and CrystalGUI chooses.
 | <img src="../../../images/css/reference/images/icons/actions-stop.avif" alt="A square" width="48"> | `crystalgui:actions/stop` | a square | stop |
 | <img src="../../../images/css/reference/images/icons/actions-restart.avif" alt="An arrow that curves clockwise" width="48"> | `crystalgui:actions/restart` | an arrow that curves clockwise | play again from the start |
 | <img src="../../../images/css/reference/images/icons/actions-loop.avif" alt="Two arrows that chase each other" width="48"> | `crystalgui:actions/loop` | two arrows that chase each other | play again and again |
+| <img src="../../../images/css/reference/images/icons/actions-volume.avif" alt="A speaker with sound waves" width="48"> | `crystalgui:actions/volume` | a speaker with sound waves | turn the sound off |
+| <img src="../../../images/css/reference/images/icons/actions-muted.avif" alt="A speaker with a cross" width="48"> | `crystalgui:actions/muted` | a speaker with a cross | turn the sound back on |
 | <img src="../../../images/css/reference/images/icons/actions-refresh.avif" alt="Two arrows that make a circle" width="48"> | `crystalgui:actions/refresh` | two arrows that make a circle | load the newest version |
 | <img src="../../../images/css/reference/images/icons/actions-rerun.avif" alt="A circular arrow with a green triangle" width="96"> | `crystalgui:actions/rerun` | a circular arrow with a green triangle | run a program again |
 | <img src="../../../images/css/reference/images/icons/actions-rerun-disabled.avif" alt="The same arrow and triangle in one colour" width="48"> | `crystalgui:actions/rerun-disabled` | the same arrow and triangle in one colour | run again, while players can't |
@@ -437,6 +441,7 @@ element's `color`.
 | <img src="../../../images/css/reference/images/icons/elements-arraycontrol.avif" alt="A list with a plus" width="48"> | `crystalgui:elements/arraycontrol` | a list with a plus | a list you can add to |
 | <img src="../../../images/css/reference/images/icons/elements-classchips.avif" alt="Four pills, one of them a plus" width="48"> | `crystalgui:elements/classchips` | four pills, one of them a plus | a list of names, such as an element's classes |
 | <img src="../../../images/css/reference/images/icons/elements-assetcontrol.avif" alt="A picture in a frame" width="48"> | `crystalgui:elements/assetcontrol` | a picture in a frame | the path of a file, such as a picture |
+| <img src="../../../images/css/reference/images/icons/elements-picturecontrol.avif" alt="A picture frame" width="48"> | `crystalgui:elements/picturecontrol` | a picture | a setting that holds a picture |
 
 ---
 
