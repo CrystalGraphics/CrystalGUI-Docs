@@ -447,6 +447,9 @@ the start. That's what lets a card fade out and then disappear:
 }
 ```
 
+**To fade it back in too,** give its start in [@starting-style](#starting-style): an element coming out of
+`display: none` has no earlier style to change from.
+
 **Values**
 
 | Value | What it does | Try |
