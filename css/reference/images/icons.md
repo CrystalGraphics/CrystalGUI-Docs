@@ -302,7 +302,7 @@ Here, the errors have `color: #ff6b5e`, the warning has `#ffc84a` and `info` has
 
 ## files
 
-**What a file is.** Crystal Editor chooses one of these from the end of each file's name. They have colours of their own, except `text`, `font`
+**What a file is.** Crystal chooses one of these from the end of each file's name. They have colours of their own, except `text`, `font`
 and `config`, which use the element's `color`.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Icon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | What it looks like | The files it's for |
@@ -335,7 +335,7 @@ and `config`, which use the element's `color`.
 
 ## symbols
 
-**What a name in code is.** Crystal Editor shows these beside the names in your code. They have colours of their own. `static-mark`, `final-mark`
+**What a name in code is.** Crystal shows these beside the names in your code. They have colours of their own. `static-mark`, `final-mark`
 and `runnable-mark` are small, because they go on top of another symbol. To put one on top, list it first:
 `overlay: icon("crystalgui:symbols/static-mark"), icon("crystalgui:symbols/method")`.
 
@@ -447,7 +447,7 @@ element's `color`.
 
 ## meshes
 
-**A 3D shape.** These choose the shape that a shader is shown on in Crystal Editor. They use the element's `color`.
+**A 3D shape.** These choose the shape that a shader is shown on in Crystal. They use the element's `color`.
 
 | Icon | Name | What it looks like | What it stands for |
 |---|---|---|---|
@@ -462,7 +462,7 @@ element's `color`.
 
 ## panels
 
-**A panel in an editor.** These open the panels at the sides of Crystal Editor. They use the element's `color`.
+**A panel in an editor.** These open the panels at the sides of Crystal. They use the element's `color`.
 
 | Icon | Name | What it looks like | What it opens |
 |---|---|---|---|
@@ -497,7 +497,7 @@ players can tell it apart.
 | Icon | Name | What it looks like | What it's for |
 |---|---|---|---|
 | <img src="../../../images/css/reference/images/icons/apps-launcher.avif" alt="A C with a gem" width="48"> | `crystalgui:apps/launcher` | a *C* with a gem | the Start button on CrystalGUI's taskbar |
-| <img src="../../../images/css/reference/images/icons/apps-crystal-editor.avif" alt="A C with a gem, on a blue and pink tile" width="48"> | `crystalgui:apps/crystal-editor` | a *C* with a gem, on a blue and pink tile | Crystal Editor |
+| <img src="../../../images/css/reference/images/icons/apps-crystal.avif" alt="A C with a gem, on a blue and pink tile" width="48"> | `crystalgui:apps/crystal` | a *C* with a gem, on a blue and pink tile | Crystal |
 | <img src="../../../images/css/reference/images/icons/apps-vfx-lab.avif" alt="A glowing star with rings around it" width="48"> | `crystalgui:apps/vfx-lab` | a glowing star with rings around it | VFX Lab |
 | <img src="../../../images/css/reference/images/icons/apps-cue-selector.avif" alt="An orange spark" width="48"> | `crystalgui:apps/cue-selector` | an orange spark | Cue Selector |
 | <img src="../../../images/css/reference/images/icons/apps-frame-profiler.avif" alt="A green, yellow and red bar chart" width="48"> | `crystalgui:apps/frame-profiler` | a green, yellow and red bar chart | Frame Profiler |
