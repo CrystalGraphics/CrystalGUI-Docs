@@ -252,8 +252,6 @@ diagonal of about `223.6`, and `223.6 ÷ 1.414` is about `158`. So `r: 50%` is `
 - **With a [stroke](fill-and-stroke.md):** half of the stroke's width goes outside the radius. With `r: 30px` and
   `stroke-width: 10px`, the circle reaches `35` units from its middle.
 - **On an `ellipse` or a `rect`:** nothing happens. They use [rx and ry](#rx).
-- **At the moment, two kinds of value don't work:** an `em` length, and a `calc()` that takes a length away from a
-  percentage, such as `calc(50% - 20px)`. CrystalGUI skips the line, and says so in the log.
 - **In Java:** `dot.r(24)`.
 
 **Default:** `0`, so nothing is drawn · **Inherited:** no · **Animates:** yes
@@ -341,8 +339,6 @@ This `rect` starts as `50` units wide and `30` tall:
 | A percentage | is part of the `viewBox`: its width for `width`, and its height for `height`. In a `viewBox` 120 wide, this is `60` units | `width: 50%` |
 | `0` or `auto` | draws nothing | `width: 0` |
 
-- **At the moment, `calc()`, `min()` and `max()` draw nothing when they mix a percentage with a length**, such as
-  `width: calc(50% - 10px)`. If they only use lengths, such as `calc(20px + 10px)`, they work.
 - **[min-width](../../css/reference/layout/basics/size.md#min-width) and the other limits do nothing** to a shape.
 - **In Java:** `bar.width(80).height(12)`.
 
@@ -407,8 +403,6 @@ direction. So the oval is twice `rx` wide and twice `ry` tall:
 - **With [border-radius](../../css/reference/borders/borders-and-corners.md#border-radius):** a shape doesn't have a border, so it only uses `rx` and `ry`.
 - **An `ellipse` with only an `rx` attribute** draws nothing, because a missing `ry` attribute counts as `0`. Write both, or set `ry: auto` in
   CSS.
-- **At the moment, two kinds of value don't work:** an `em` length, and a `calc()` that takes a length away from a
-  percentage. CrystalGUI skips the line, and says so in the log.
 - **In Java:** `tile.corners(12, 12)` for a `rect`, and `oval.rx(40).ry(20)` for an `ellipse`.
 
 **Default:** `auto` · **Inherited:** no · **Animates:** yes
