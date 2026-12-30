@@ -144,6 +144,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -310,6 +311,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -457,6 +459,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -595,6 +598,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -751,6 +755,7 @@ This picture, and the others on cards like it, have this CSS as well as the CSS 
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -839,6 +844,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -1005,6 +1011,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -1060,6 +1067,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -1215,6 +1223,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
@@ -1269,6 +1278,7 @@ The pictures here have this CSS, as well as the CSS in their labels:
 
 ```css
 .card {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
