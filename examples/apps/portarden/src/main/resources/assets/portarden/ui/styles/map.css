@@ -7,6 +7,23 @@
     font-stretch: 75% 100%;
 }
 
+/* Every element is a column measured to its border, unless a rule below says otherwise */
+:where(.city, .city *) {
+    box-sizing: border-box;
+    position: relative;
+    flex-shrink: 0;
+}
+
+:where(.city, .city element) {
+    display: flex;
+    flex-direction: column;
+}
+
+:where(.city, .city element, .city text) {
+    min-width: 0;
+    min-height: 0;
+}
+
 .city {
     --land: #1c232d;
     --shore: #2e3947;

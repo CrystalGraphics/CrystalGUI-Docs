@@ -224,6 +224,7 @@
 /* 3. A shimmer */
 
 .ghosts {
+    position: relative;
     overflow: hidden;
 }
 
