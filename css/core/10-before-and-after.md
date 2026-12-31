@@ -497,7 +497,7 @@ They're written in the same way, and don't need any `content`:
 | `::before`, `::after` | the two you add | [Pseudo-elements](../reference/selectors/pseudo-elements.md#before-and-after) |
 | `::placeholder` | the grey hint in an empty text box | [Pseudo-elements](../reference/selectors/pseudo-elements.md#placeholder) |
 | `::selection` | the letters a player has selected in a text box | [Pseudo-elements](../reference/selectors/pseudo-elements.md#selection) |
-| `::backdrop` | the sheet that dims everything behind a dialog that has to be answered | [Pseudo-elements](../reference/selectors/pseudo-elements.md#backdrop) |
+| `::backdrop` | the sheet behind a dialog that has to be answered | [Pseudo-elements](../reference/selectors/pseudo-elements.md#backdrop) |
 | `::marker` | the bullet or number of a list item | [Lists](../reference/layout/flow/lists.md#marker-pseudo-element) |
 | `::highlight()` | a range of text that your Java marks and names, such as search matches. The name goes in the brackets | [Use ::highlight() to style some of the words in a text](../styling/style-some-words-with-highlight.md) |
 | `::part()` | a part of one of CrystalGUI's elements | [Lesson 11, Parts: style the pieces inside an element](11-parts.md) |

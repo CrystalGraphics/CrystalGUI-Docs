@@ -21,7 +21,7 @@ Each of these cards holds one piece of text. The dollar sign, the star, the arro
 | [::before and ::after](#before-and-after) | text or a small box added before or after what an element holds |
 | [::placeholder](#placeholder) | the hint an empty text box shows |
 | [::selection](#selection) | the text a player has selected |
-| [::backdrop](#backdrop) | the sheet that dims everything behind a modal dialog |
+| [::backdrop](#backdrop) | the sheet behind a modal dialog |
 
 Two others have their own pages: [::part() styles the parts an element is made from](../../core/11-parts.md),
 and `::highlight()` styles ranges of text that Java marks. After `::part()`, you can go on to `::before`, `::after`,
@@ -275,7 +275,8 @@ textfield::selection {
 ## ::backdrop
 
 A **modal dialog** is a dialog that has to be answered before the player can use anything else, which Java opens with
-`showModal()`. Behind it, CrystalGUI puts a sheet that dims the rest. `::backdrop` chooses that sheet.
+`showModal()`. Behind it, CrystalGUI puts a sheet, which you can't see unless you give it a colour. `::backdrop`
+chooses that sheet. For the usual dimming, call `dialog.dimBackdrop()` before `showModal()`.
 
 ```java
 Dialog dialog = new Dialog("Abandon the quest?");
