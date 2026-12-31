@@ -258,6 +258,7 @@ one. You write the same name for both, and CrystalGUI chooses.
 | <img src="../../../images/css/reference/images/icons/actions-dropdown-corner.avif" alt="A small triangle in the bottom-right corner" width="48"> | `crystalgui:actions/dropdown-corner` | a small triangle in the bottom-right corner | say that a button also opens a menu |
 | <img src="../../../images/css/reference/images/icons/actions-close.avif" alt="An X" width="48"> | `crystalgui:actions/close` | an X | close something |
 | <img src="../../../images/css/reference/images/icons/actions-settings.avif" alt="A cog" width="48"> | `crystalgui:actions/settings` | a cog | open the settings |
+| <img src="../../../images/css/reference/images/icons/actions-info.avif" alt="An i in a circle" width="48"> | `crystalgui:actions/info` | an i in a circle | show details about something |
 | <img src="../../../images/css/reference/images/icons/actions-link.avif" alt="Two links of a chain" width="48"> | `crystalgui:actions/link` | two links of a chain | keep two values the same as each other |
 | <img src="../../../images/css/reference/images/icons/actions-pin.avif" alt="A pin" width="48"> | `crystalgui:actions/pin` | a pin | keep a window in front of the others |
 | <img src="../../../images/css/reference/images/icons/actions-pin-hover.avif" alt="The same pin, half filled in" width="48"> | `crystalgui:actions/pin-hover` | the same pin, half filled in | the pin while the mouse is over it |
