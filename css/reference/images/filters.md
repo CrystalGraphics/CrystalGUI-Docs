@@ -662,8 +662,9 @@ see-through background is drawn on top of the glass, then the elements on the pa
   the game or other windows, because CrystalGUI draws the app into a picture of its own, without them. Where the app has
   drawn nothing behind the element, the filter has nothing to blur or recolour. There, you can see the window's
   background, the page's glass or the game through the element, and any `tint()` is drawn over them.
-- **An element in a popup,** which opens in front of the page, like a menu: the filter changes whatever the app's popups
-  have drawn behind that element. Where they've drawn nothing, you get the [fallback colour](#the-fallback-colour).
+- **An element in a popup,** which opens in front of the page, like a menu or a dialog: the filter changes whatever is
+  behind the popup, including the page. An element inside such a popup also sees the popup's own glass, but not the
+  popup's background, text or pictures.
 - **An element inside another element that has a [filter](#filter):** `backdrop-filter` only changes what's behind
   this element inside the one with the `filter`. It can't change anything outside. Where there's nothing behind this
   element, there's nothing to blur or recolour, but any `tint()` is still drawn.
@@ -971,12 +972,70 @@ Two different materials cross-fade here too. As the pointer reaches this card, t
 
 ---
 
+### `through()` shows what's behind the glass underneath
+
+Put a piece of glass on a card that's already glass, and the piece looks through the card: it shows the card's blurred,
+tinted view, changed once more. Add `through()` and it skips the card's glass. It shows what the card's glass was looking
+at, as if a window had been cut in the card.
+
+```css
+.card { backdrop-filter: blur(10px) tint(#1f1f23cc); }   /* looks at what's behind the card */
+.hole { backdrop-filter: blur(3px) through(); }          /* on the card, and looks at the same thing */
+```
+
+Every card here has that glass, with a white-bordered `.hole` on it. The first hole has no `through()`, so all it can
+show is the dark card. The others look past it:
+
+<img src="../../../images/css/reference/images/filters/backdrop-filter-through.avif" alt="Eight dark glass cards in front of a rotunda, each with a small white-bordered window. The first window has no through() and is as dark as its card. The other seven show the rotunda past the card: sharp, slightly blurred, gold, grey, in opposite colours, with strong colours, and bent along its edges" width="880">
+
+<details>
+<summary>The rest of the CSS in this picture</summary>
+
+```css
+.card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    width: 150px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    backdrop-filter: blur(10px) tint(#1f1f23cc);
+}
+
+.hole {
+    width: 104px;
+    height: 62px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+}
+```
+
+</details>
+
+It's good for a part of a card that should feel open, such as a text box or a preview. A part that should look like it's
+resting on the card, such as a highlight, is better without it.
+
+- **It takes no value**, and you can write it anywhere in the list. In Java, it's `through(true)` on a
+  `CgBackdropFilter`.
+- **It skips one piece of glass:** the closest one that the element lies completely inside. With a glass card, a glass
+  panel on it and a `through()` element in the panel, the element shows what the panel looks at, which includes the card.
+- **Everything drawn on that glass is skipped too**, inside the element: the card's tint, background and text stop at its
+  edges. If the element has text of its own, give it a `tint()` that keeps the text easy to read.
+- **With no glass underneath, it does nothing.** It also does nothing on an element inside another element that has a
+  [filter](#filter), or together with `material()` on a page in a window.
+- **At the moment, it can't skip the glass of an open page that fills its window.** Put the glass on a card on the page
+  instead.
+- **CSS doesn't have it.** It's CrystalGUI's own, so a web browser would skip the whole filter.
+
+---
+
 ### The fallback colour
 
 `fallback(colour)` sets the flat colour that CrystalGUI uses where there's nothing for the glass to show. For an open
-page that fills its window, that's in small pictures of the window, such as its taskbar preview. For an element in a
-popup, it's wherever the app's popups have drawn nothing behind that element. Other glass in an app doesn't use this
-colour. Without `fallback()`, the colour is `#2b2d30`. Try `blur(8px) fallback(#2b2118)`.
+page that fills its window, that's in small pictures of the window, such as its taskbar preview. Other glass in an app
+doesn't use this colour. Without `fallback()`, the colour is `#2b2d30`. Try `blur(8px) fallback(#2b2118)`.
 
 **After `none`, it's the only colour the element gets**: `none fallback(#2b2118)` fills it with solid brown, and nothing
 behind it is blurred. That's for a filter that comes from a theme, as in `var(--glass) fallback(#2b2118)`. In a theme that
@@ -1003,7 +1062,8 @@ adds the light from `glow` and `edge`, then the grain from `noise`.
 
   <img src="../../../images/css/reference/images/filters/backdrop-filter-order.avif" alt="Two cards. With grayscale(1) first, the card is gold. With tint(#ffd25780) first, it's grey" width="582">
 
-- **The order of the bezel, light and grain functions doesn't matter**, and you can write `fallback` anywhere. If you
+- **The order of the bezel, light and grain functions doesn't matter**, and you can write `fallback` and
+  [through()](#through-shows-whats-behind-the-glass-underneath) anywhere. If you
   write one of these functions twice, including `fallback`, CrystalGUI uses the last one.
 - **Two blurs with no `material()` between them make one bigger blur**, but you can't add their lengths together.
   `blur(3px) blur(4px)` is the same as `blur(5px)`.
