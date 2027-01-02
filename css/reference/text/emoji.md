@@ -216,9 +216,9 @@ emoji:
 
 With an `emoji` list, only the emoji in it are in the pack.
 
-**Each picture has to fit Discord's limits,** so your art works there too: PNG, APNG, JPEG, GIF or WebP, at most
-128×128 pixels and 256 KB. The icon can be bigger, up to 1024×1024, and is shrunk. A pack holds at most 2000 emoji and
-64 MB. A picture that doesn't fit is left out, and the log says which and why.
+**Each picture can be a PNG, APNG, JPEG, GIF or WebP,** at most 128×128 pixels and 2 MB. Discord stops at 256 KB, so a
+bigger file works here but not there. The icon can be up to 1024×1024, and is shrunk. A pack holds at most 2000 emoji
+and 64 MB. A picture that doesn't fit is left out, and the log says which and why.
 
 Once a pack is loaded, the picker has a section for it. Here the pointer is on the paw, so the footer names it and its
 pack:
